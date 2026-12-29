@@ -1,0 +1,8 @@
+{
+  "name": "Hanyu",
+  "description": "Aplikasi belajar bahasa Mandarin gamified dari Zero Beginner hingga HSK 4 bersama Living Panda Mascot, Bao Laoshi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

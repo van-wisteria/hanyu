@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm Playful EdTech Palette */
+  --color-bamboo-50: #eef9f2;
+  --color-bamboo-100: #d5f2df;
+  --color-bamboo-200: #aee4c3;
+  --color-bamboo-300: #7dd59e;
+  --color-bamboo-400: #4cc279;
+  --color-bamboo-500: #2e9e5b;
+  --color-bamboo-600: #228249;
+  --color-bamboo-700: #1a683a;
+
+  --color-cream-50: #fffdf8;
+  --color-cream-100: #fbf6eb;
+  --color-cream-200: #f4ede0;
+  --color-cream-300: #e8dfcf;
+  --color-cream-400: #d8ccb8;
+
+  --color-honey-50: #fffbeb;
+  --color-honey-100: #fef3c7;
+  --color-honey-200: #fde68a;
+  --color-honey-300: #fcd34d;
+  --color-honey-400: #fbbf24;
+  --color-honey-500: #f5b700;
+  --color-honey-600: #c99200;
+  --color-honey-700: #9a6e00;
+
+  --color-coral-50: #fff1f2;
+  --color-coral-100: #ffe1e3;
+  --color-coral-200: #fec5c7;
+  --color-coral-300: #fda4a8;
+  --color-coral-400: #ff7a7f;
+  --color-coral-500: #ff5a5f;
+  --color-coral-600: #d63e43;
+  --color-coral-700: #b02b30;
+
+  --color-ink-900: #1f2b24;
+  --color-ink-700: #39483f;
+  --color-ink-500: #617066;
+  --color-ink-400: #87968c;
+
+  /* Typography */
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-hanzi: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: var(--color-cream-200);
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-cream-200);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-hanzi {
+  font-family: var(--font-hanzi);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly on horizontal chip rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

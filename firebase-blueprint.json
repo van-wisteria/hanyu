@@ -1,0 +1,213 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Profil pembelajar Hanyu yang menyimpan XP, Hearts, Streak, progres unit, dan mode Gradual Pinyin Fading.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID pemilik profil."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "description": "Nama tampilan pengguna."
+        },
+        "email": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 254,
+          "format": "email",
+          "description": "Alamat email pengguna (PII, hanya dapat dibaca pemilik)."
+        },
+        "xp": {
+          "type": "integer",
+          "description": "Total XP terkumpul (0..1000000)."
+        },
+        "hearts": {
+          "type": "integer",
+          "description": "Sisa Hearts aktif (0..10)."
+        },
+        "maxHearts": {
+          "type": "integer",
+          "description": "Kapasitas maksimum Hearts (1..10)."
+        },
+        "streak": {
+          "type": "integer",
+          "description": "Jumlah hari belajar beruntun (0..36500)."
+        },
+        "lastActiveDate": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "description": "Tanggal aktivitas terakhir dalam format YYYY-MM-DD."
+        },
+        "completedNodes": {
+          "type": "array",
+          "description": "Daftar ID unit/node yang telah diselesaikan (maksimal 100 elemen)."
+        },
+        "pinyinMode": {
+          "type": "string",
+          "enum": ["always_show", "tap_to_reveal", "hanzi_only"],
+          "description": "Preferensi tampilan Gradual Pinyin Fading."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp pembuatan profil."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp pembaruan terakhir."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "email",
+        "xp",
+        "hearts",
+        "maxHearts",
+        "streak",
+        "lastActiveDate",
+        "completedNodes",
+        "pinyinMode",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SrsItem": {
+      "title": "SrsItem",
+      "description": "Item kosakata/Hanzi pada dek Spaced Repetition System (SM-2) milik pengguna.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "ID unik item SRS."
+        },
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID pemilik item SRS."
+        },
+        "unitId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "ID unit asal kosakata/Hanzi."
+        },
+        "hanzi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 32,
+          "description": "Karakter Hanzi."
+        },
+        "pinyin": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "Transkripsi Pinyin bernada."
+        },
+        "meaningId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "description": "Arti dalam bahasa Indonesia."
+        },
+        "radical": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 64,
+          "description": "Radikal penyusun utama."
+        },
+        "phoneticComponent": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 64,
+          "description": "Komponen fonetik/semantik."
+        },
+        "mnemonic": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 500,
+          "description": "Jembatan keledai visual."
+        },
+        "interval": {
+          "type": "number",
+          "description": "Interval hari SM-2 (0..3650)."
+        },
+        "repetition": {
+          "type": "integer",
+          "description": "Jumlah repetisi sukses beruntun SM-2 (0..1000)."
+        },
+        "easeFactor": {
+          "type": "number",
+          "description": "Faktor kemudahan SM-2 (1.3..5.0)."
+        },
+        "nextReviewDate": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 40,
+          "description": "ISO timestamp jadwal ulangan berikutnya."
+        },
+        "lastReviewedAt": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 40,
+          "description": "ISO timestamp terakhir diulang."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp pembuatan item."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp pembaruan terakhir."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "unitId",
+        "hanzi",
+        "pinyin",
+        "meaningId",
+        "radical",
+        "phoneticComponent",
+        "mnemonic",
+        "interval",
+        "repetition",
+        "easeFactor",
+        "nextReviewDate",
+        "lastReviewedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Dokumen profil privat milik setiap pengguna (mengandung PII email; hanya dapat diakses pemiliknya)."
+    },
+    "/users/{userId}/srsItems/{itemId}": {
+      "schema": { "$ref": "#/entities/SrsItem" },
+      "description": "Sub-koleksi kartu Spaced Repetition System (SM-2) milik pengguna."
+    }
+  }
+}

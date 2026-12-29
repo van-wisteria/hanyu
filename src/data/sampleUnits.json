@@ -1,0 +1,1016 @@
+[
+  {
+    "unitId": "m0-u01",
+    "unitCode": "Modul 0 · Unit 1",
+    "level": "Zero Beginner",
+    "title": "4 Nada & Fondasi Pinyin",
+    "subtitle": "Kenali kontur 4 nada utama + nada netral agar arti kata tidak pernah tertukar",
+    "recommendedMood": "teacher",
+    "estimatedMinutes": 5,
+    "baseXpReward": 30,
+    "stagesOverview": [
+      "1. Kosakata Inti & Pemecahan Radikal (妈, 马, 好, 你)",
+      "2. Teacher Talk: Rahasia 4 Nada & Perubahan Nada 你好",
+      "3. Guided Recognition (Audio Choice & Pembeda Nada)",
+      "4. Controlled Production (Rakit Kalimat, Error Spotting & Tulis Hanzi)",
+      "5. Video Immersion & Checkpoint Percakapan (Boss Level)"
+    ],
+    "vocabulary": [
+      {
+        "id": "vocab_ma1",
+        "hanzi": "妈",
+        "pinyin": "mā",
+        "toneNumbers": [1],
+        "toneLabel": "Nada 1 (Datar Tinggi)",
+        "meaningId": "ibu, mama",
+        "radical": "女 (perempuan)",
+        "phoneticComponent": "马 (mǎ — bunyi 'ma')",
+        "mnemonic": "Terdiri dari radikal perempuan (女) di kiri dan penanda bunyi kuda (马) di kanan. Perempuan yang bunyinya 'mā' adalah ibu!",
+        "strokes": 6,
+        "audioUrl": "/audio/vocab/ma1.mp3",
+        "exampleSentence": {
+          "hanzi": "妈妈好！",
+          "pinyin": "Māma hǎo!",
+          "meaningId": "Halo, Mama!",
+          "audioUrl": "/audio/sentences/mamahao.mp3"
+        }
+      },
+      {
+        "id": "vocab_ma3",
+        "hanzi": "马",
+        "pinyin": "mǎ",
+        "toneNumbers": [3],
+        "toneLabel": "Nada 3 (Turun-Naik)",
+        "meaningId": "kuda",
+        "radical": "马 (radikal kuda)",
+        "phoneticComponent": "Piktograf murni",
+        "mnemonic": "Bentuknya menyerupai siluet kepala, surai, dan punggung kuda yang melengkung dengan garis datar panjang di bawah sebagai kakinya.",
+        "strokes": 3,
+        "audioUrl": "/audio/vocab/ma3.mp3",
+        "exampleSentence": {
+          "hanzi": "这是马。",
+          "pinyin": "Zhè shì mǎ.",
+          "meaningId": "Ini adalah kuda.",
+          "audioUrl": "/audio/sentences/zheshima.mp3"
+        }
+      },
+      {
+        "id": "vocab_ni",
+        "hanzi": "你",
+        "pinyin": "nǐ",
+        "toneNumbers": [3],
+        "toneLabel": "Nada 3 (Turun-Naik)",
+        "meaningId": "kamu, Anda (akrab)",
+        "radical": "亻 (orang)",
+        "phoneticComponent": "尔 (ěr — kuno: kamu)",
+        "mnemonic": "Radikal orang berdiri (亻) di sisi kiri menunjuk langsung ke lawan bicara di depanmu.",
+        "strokes": 7,
+        "audioUrl": "/audio/vocab/ni.mp3",
+        "exampleSentence": {
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaningId": "Halo! (Harfiah: kamu baik)",
+          "audioUrl": "/audio/sentences/nihao.mp3"
+        }
+      },
+      {
+        "id": "vocab_hao",
+        "hanzi": "好",
+        "pinyin": "hǎo",
+        "toneNumbers": [3],
+        "toneLabel": "Nada 3 (Turun-Naik)",
+        "meaningId": "baik, bagus",
+        "radical": "女 (ibu / perempuan)",
+        "phoneticComponent": "子 (anak)",
+        "mnemonic": "Gabungan ibu (女) dan anak (子) berdampingan—simbol kehangatan keluarga yang sangat baik dan bahagia.",
+        "strokes": 6,
+        "audioUrl": "/audio/vocab/hao.mp3",
+        "exampleSentence": {
+          "hanzi": "我很好。",
+          "pinyin": "Wǒ hěn hǎo.",
+          "meaningId": "Saya sangat baik.",
+          "audioUrl": "/audio/sentences/wohenhao.mp3"
+        }
+      },
+      {
+        "id": "vocab_xiexie",
+        "hanzi": "谢谢",
+        "pinyin": "xièxie",
+        "toneNumbers": [4, 0],
+        "toneLabel": "Nada 4 + Nada Netral",
+        "meaningId": "terima kasih",
+        "radical": "讠 (ucapan / kata)",
+        "phoneticComponent": "射 (shè — memanah/memberi)",
+        "mnemonic": "Diawali radikal ucapan (讠) karena rasa terima kasih selalu diungkapkan lewat kata-kata sopan. Suku kata kedua dibaca ringan!",
+        "strokes": 12,
+        "audioUrl": "/audio/vocab/xiexie.mp3",
+        "exampleSentence": {
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaningId": "Terima kasih padamu!",
+          "audioUrl": "/audio/sentences/xiexieni.mp3"
+        }
+      }
+    ],
+    "teacherTalk": {
+      "title": "Rahasia 4 Nada Mandarin Tanpa Salah Panggil Ibu Jadi Kuda",
+      "episodeLabel": "Teacher Talk · Episode 01",
+      "podcastAudioUrl": "/audio/teachertalk/m0_u01.mp3",
+      "durationSeconds": 180,
+      "podcastScript": "Halo teman-teman! Selamat datang di episode pertama Teacher Talk bersama Bao Laoshi. Banyak pemula Indonesia takut belajar Mandarin gara-gara nada. Tenang, nada Mandarin sebenarnya mirip melodi lagu! Nada 1 itu datar dan tinggi seperti saat dokter meminta kita bilang Aaaa, contohnya mā yang artinya ibu. Nada 2 naik tegas seperti saat kamu kaget bertanya Hah?, contohnya má. Nada 3 turun rendah lalu sedikit memantul, contohnya mǎ artinya kuda. Nada 4 turun tajam dan cepat seperti perintah tegas, contohnya mà artinya memarahi. Nah, ada satu trik rahasia yang jarang langsung dijelaskan: ketika dua Nada 3 bertemu berurutan, seperti Nǐ hǎo, nada pertama otomatis berubah menjadi Nada 2 saat diucapkan! Jadi lidah kita jauh lebih santai mengucapkannya sebagai Ní hǎo, meskipun di tulisan Pinyin tetap ditulis Nǐ hǎo. Hati-hati juga untuk tidak memanjangkan nada keempat, karena Nada 4 harus pendek, tegas, dan langsung jatuh. Yuk praktik di kuis setelah ini!",
+      "visualPosterBlocks": [
+        {
+          "type": "hook_header",
+          "kicker": "Fondasi Suara · Pinyin & Nada",
+          "headline": "Beda Nada, Beda Arti Total!",
+          "subheadline": "Dalam bahasa Mandarin, tinggi-rendah suara bukan sekadar emosi—melainkan bagian inti dari arti kata."
+        },
+        {
+          "type": "formula_box",
+          "label": "Peta 4 Nada + Aturan Rahasia Nada 3",
+          "formula": "Nada 3 + Nada 3  →  Dibaca Nada 2 + Nada 3",
+          "explanation": "Saat dua kata bernada 3 bertemu (seperti 你好 nǐ hǎo), suku kata pertama diucapkan naik (ní hǎo) agar lidah mengalir natural.",
+          "examples": [
+            { "hanzi": "妈 (mā) · Nada 1", "pinyin": "Datar tinggi ─────", "meaningId": "ibu / mama" },
+            { "hanzi": "马 (mǎ) · Nada 3", "pinyin": "Turun-naik ╲╱", "meaningId": "kuda" },
+            { "hanzi": "你好 (nǐ hǎo)", "pinyin": "Dibaca: ní hǎo", "meaningId": "Halo!" }
+          ]
+        },
+        {
+          "type": "comic_dialogue",
+          "scenario": "Sapaan pertama di depan kelas",
+          "lines": [
+            {
+              "speaker": "A",
+              "speakerName": "Lina",
+              "hanzi": "你好！",
+              "pinyin": "Nǐ hǎo! (dibaca: Ní hǎo!)",
+              "meaningId": "Halo!"
+            },
+            {
+              "speaker": "B",
+              "speakerName": "Bao Laoshi",
+              "hanzi": "你好！谢谢你！",
+              "pinyin": "Nǐ hǎo! Xièxie nǐ!",
+              "meaningId": "Halo! Terima kasih ya!"
+            }
+          ]
+        },
+        {
+          "type": "common_pitfall",
+          "warningTitle": "Jebakan Orang Indonesia!",
+          "wrongExample": "Memanggil Ibu dengan Nada 3 (mǎ)",
+          "wrongPinyin": "mǎ = kuda (bukan ibu!)",
+          "rightExample": "妈妈 (māma)",
+          "rightPinyin": "Nada 1 datar tinggi + nada netral ringan",
+          "correction": "Jangan turunkan suara saat menyebut 妈 (mā). Tahan suara tetap datar dan tinggi di suku kata pertama, lalu lepaskan ringan di suku kata kedua."
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "m0u1-ex1",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Dengarkan audio dengan saksama. Kata apa yang diucapkan?",
+        "spokenText": "妈",
+        "spokenPinyin": "mā",
+        "audioUrl": "/audio/vocab/ma1.mp3",
+        "options": [
+          { "label": "Ibu / Mama", "sublabel": "妈 (mā · Nada 1)" },
+          { "label": "Kuda", "sublabel": "马 (mǎ · Nada 3)" },
+          { "label": "Halo", "sublabel": "你好 (nǐ hǎo)" }
+        ],
+        "correctIndex": 0,
+        "mascotHint": "Dengar suaranya: datar dan tinggi (Nada 1) berarti Ibu!",
+        "explanation": "妈 (mā) menggunakan Nada 1 yang datar dan tinggi, artinya ibu.",
+        "vocabId": "vocab_ma1"
+      },
+      {
+        "id": "m0u1-ex2",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Dengarkan audio berikut lalu pilih arti yang tepat:",
+        "spokenText": "马",
+        "spokenPinyin": "mǎ",
+        "audioUrl": "/audio/vocab/ma3.mp3",
+        "options": [
+          { "label": "Terima kasih", "sublabel": "谢谢 (xièxie)" },
+          { "label": "Kuda", "sublabel": "马 (mǎ · Nada 3)" },
+          { "label": "Baik / Bagus", "sublabel": "好 (hǎo · Nada 3)" }
+        ],
+        "correctIndex": 1,
+        "mascotHint": "Perhatikan nada turun rendah lalu memantul (Nada 3) pada 'mǎ'.",
+        "explanation": "马 (mǎ) adalah piktograf kuda dengan Nada 3 (turun-naik).",
+        "vocabId": "vocab_ma3"
+      },
+      {
+        "id": "m0u1-ex3",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Ungkapan sopan apa yang baru saja kamu dengar?",
+        "spokenText": "谢谢你",
+        "spokenPinyin": "Xièxie nǐ",
+        "audioUrl": "/audio/sentences/xiexieni.mp3",
+        "options": [
+          { "label": "Halo, Mama!", "sublabel": "妈妈好！" },
+          { "label": "Saya sangat baik", "sublabel": "我很好" },
+          { "label": "Terima kasih padamu", "sublabel": "谢谢你" }
+        ],
+        "correctIndex": 2,
+        "mascotHint": "Suku kata pertama jatuh tajam (Nada 4), lalu ringan (Nada Netral).",
+        "explanation": "谢谢你 (Xièxie nǐ) berarti 'Terima kasih padamu'. Suku kata kedua 'xie' diucapkan ringan.",
+        "vocabId": "vocab_xiexie"
+      },
+      {
+        "id": "m0u1-ex4",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Bagaimana sapaan ini diucapkan secara natural (Tone Sandhi)?",
+        "spokenText": "你好",
+        "spokenPinyin": "Nǐ hǎo",
+        "audioUrl": "/audio/sentences/nihao.mp3",
+        "options": [
+          { "label": "Dibaca ní hǎo (Nada 2 + Nada 3)", "sublabel": "Aturan dua Nada 3 berurutan" },
+          { "label": "Dibaca nī hāo (Nada 1 + Nada 1)", "sublabel": "Datar tinggi keduanya" },
+          { "label": "Dibaca nì hào (Nada 4 + Nada 4)", "sublabel": "Turun tajam keduanya" }
+        ],
+        "correctIndex": 0,
+        "mascotHint": "Ingat rumus Teacher Talk: Nada 3 + Nada 3 berubah jadi Nada 2 + Nada 3!",
+        "explanation": "Saat dua Nada 3 berdekatan seperti 你好 (nǐ hǎo), nada pertama berubah menjadi Nada 2 (ní hǎo).",
+        "vocabId": "vocab_ni"
+      },
+      {
+        "id": "m0u1-ex5",
+        "stage": "4_controlled_production",
+        "type": "sentence_builder",
+        "prompt": "Susun blok kata menjadi sapaan: 'Halo, Mama!'",
+        "targetMeaningId": "Halo, Mama!",
+        "spokenText": "妈妈好！",
+        "spokenPinyin": "Māma hǎo!",
+        "wordBank": [
+          { "id": "t1", "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+          { "id": "t2", "hanzi": "妈妈", "pinyin": "māma", "meaningId": "mama" },
+          { "id": "t3", "hanzi": "！", "pinyin": "!", "meaningId": "tanda seru" }
+        ],
+        "correctOrder": ["妈妈", "好", "！"],
+        "mascotHint": "Pola sapaan Mandarin: [Orang yang disapa] + 好 (hǎo)!",
+        "explanation": "Untuk menyapa seseorang, sebut orangnya dulu lalu ikuti dengan 好: 妈妈好！(Māma hǎo!).",
+        "vocabId": "vocab_ma1"
+      },
+      {
+        "id": "m0u1-ex6",
+        "stage": "4_controlled_production",
+        "type": "sentence_builder",
+        "prompt": "Susun blok kata menjadi: 'Terima kasih padamu!'",
+        "targetMeaningId": "Terima kasih padamu!",
+        "spokenText": "谢谢你！",
+        "spokenPinyin": "Xièxie nǐ!",
+        "wordBank": [
+          { "id": "t1", "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" },
+          { "id": "t2", "hanzi": "！", "pinyin": "!", "meaningId": "tanda seru" },
+          { "id": "t3", "hanzi": "谢谢", "pinyin": "xièxie", "meaningId": "terima kasih" }
+        ],
+        "correctOrder": ["谢谢", "你", "！"],
+        "mascotHint": "Urutannya sama persis dengan bahasa Indonesia: Terima kasih + kamu.",
+        "explanation": "谢谢你！(Xièxie nǐ!) menempatkan objek 你 (kamu) tepat setelah kata kerja 谢谢.",
+        "vocabId": "vocab_xiexie"
+      },
+      {
+        "id": "m0u1-ex7",
+        "stage": "4_controlled_production",
+        "type": "error_spotting",
+        "prompt": "Seseorang ingin menyapa 'Halo, Mama!', tapi salah memilih karakter. Ketuk bagian yang salah lalu perbaiki!",
+        "targetMeaningId": "Halo, Mama!",
+        "segments": [
+          { "hanzi": "马", "pinyin": "mǎ" },
+          { "hanzi": "好", "pinyin": "hǎo" },
+          { "hanzi": "！", "pinyin": "!" }
+        ],
+        "errorSegmentIndex": 0,
+        "correctionOptions": [
+          { "label": "Ganti menjadi 妈妈 (māma — Mama)", "hanziDisplay": "妈妈", "pinyinDisplay": "māma" },
+          { "label": "Ganti menjadi 谢谢 (xièxie — Terima kasih)", "hanziDisplay": "谢谢", "pinyinDisplay": "xièxie" },
+          { "label": "Hapus karakter ini", "hanziDisplay": "Hapus", "isDelete": true }
+        ],
+        "correctOptionIndex": 0,
+        "correctedSentenceHanzi": "妈妈好！",
+        "correctedSentencePinyin": "Māma hǎo!",
+        "mascotHint": "马 (mǎ) artinya kuda! Untuk Mama, kita butuh radikal perempuan 女 di depannya.",
+        "explanation": "马 (mǎ) berarti kuda, sedangkan 妈妈 (māma) menggunakan radikal perempuan 女 dan Nada 1 untuk arti Mama.",
+        "vocabId": "vocab_ma1"
+      },
+      {
+        "id": "m0u1-ex8",
+        "stage": "4_controlled_production",
+        "type": "error_spotting",
+        "prompt": "Urutan sapaan 'Halo!' di bawah ini terbalik. Ketuk kata yang salah tempat dan perbaiki!",
+        "targetMeaningId": "Halo! (Kamu baik!)",
+        "segments": [
+          { "hanzi": "好", "pinyin": "hǎo" },
+          { "hanzi": "你", "pinyin": "nǐ" },
+          { "hanzi": "！", "pinyin": "!" }
+        ],
+        "errorSegmentIndex": 0,
+        "correctionOptions": [
+          { "label": "Awali dengan 你 lalu 好 (你好！)", "hanziDisplay": "你好", "pinyinDisplay": "Nǐ hǎo" },
+          { "label": "Ganti 好 menjadi 马 (马你！)", "hanziDisplay": "马", "pinyinDisplay": "mǎ" },
+          { "label": "Hapus tanda seru saja", "hanziDisplay": "Hapus ！", "isDelete": true }
+        ],
+        "correctOptionIndex": 0,
+        "correctedSentenceHanzi": "你好！",
+        "correctedSentencePinyin": "Nǐ hǎo!",
+        "mascotHint": "Dalam sapaan Mandarin, subjek (你) selalu mendahului kata sifat (好).",
+        "explanation": "Sapaan yang tepat adalah 你好 (Nǐ hǎo), subjek 你 di depan diikuti 好.",
+        "vocabId": "vocab_hao"
+      },
+      {
+        "id": "m0u1-ex9",
+        "stage": "4_controlled_production",
+        "type": "hanzi_stroke_practice",
+        "prompt": "Latihan menulis Hanzi: tuliskan karakter 马 (mǎ — kuda) sesuai urutan 3 goresan!",
+        "character": "马",
+        "pinyin": "mǎ",
+        "meaningId": "kuda",
+        "radical": "马 (radikal kuda)",
+        "phoneticComponent": "Piktograf murni",
+        "mnemonic": "Bentuknya menyerupai kepala, punggung melengkung, lalu garis datar panjang di bawah sebagai kaki kuda.",
+        "strokes": 3,
+        "mascotHint": "Mulai dari garis belok atas, lalu lekuk badan kuda, terakhir garis mendatar di bawah!",
+        "explanation": "马 (mǎ) hanya terdiri dari 3 goresan dan menjadi komponen bunyi penting di banyak karakter seperti 妈 dan 吗.",
+        "vocabId": "vocab_ma3"
+      },
+      {
+        "id": "m0u1-ex10",
+        "stage": "4_controlled_production",
+        "type": "hanzi_stroke_practice",
+        "prompt": "Latihan menulis Hanzi: tuliskan karakter 好 (hǎo — baik) dengan radikal perempuan 女 + anak 子!",
+        "character": "好",
+        "pinyin": "hǎo",
+        "meaningId": "baik, bagus",
+        "radical": "女 (ibu / perempuan)",
+        "phoneticComponent": "子 (anak)",
+        "mnemonic": "Tulis sisi kiri 女 (ibu) lebih dulu dalam 3 goresan, lalu sisi kanan 子 (anak) dalam 3 goresan.",
+        "strokes": 6,
+        "mascotHint": "Ingat aturan dasar kaligrafi Mandarin: tulis bagian kiri (女) dulu, baru bagian kanan (子)!",
+        "explanation": "好 (hǎo) mengikuti urutan kiri-ke-kanan: radikal 女 (3 goresan) diikuti 子 (3 goresan).",
+        "vocabId": "vocab_hao"
+      }
+    ],
+    "videoImmersion": {
+      "title": "Sapaan Hangat di Depan Kelas Bambu",
+      "settingLabel": "Taman Bambu · Pagi Hari",
+      "settingDescription": "Lina bertemu Bao Laoshi dan ibunya di depan kelas Mandarin pertama mereka.",
+      "partnerName": "Lina",
+      "partnerRole": "Teman Belajar",
+      "videoUrl": "",
+      "durationSeconds": 24,
+      "dialogue": [
+        {
+          "id": "m0-line-1",
+          "start": 0,
+          "end": 4,
+          "speaker": "A",
+          "speakerName": "Lina",
+          "speakerRole": "Pelajar Baru",
+          "hanzi": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "meaningId": "Halo!",
+          "tokens": [
+            { "hanzi": "你", "pinyin": "nǐ (dibaca ní)", "meaningId": "kamu (berubah ke Nada 2 sebelum 好)" },
+            { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik, bagus" }
+          ]
+        },
+        {
+          "id": "m0-line-2",
+          "start": 4,
+          "end": 8,
+          "speaker": "B",
+          "speakerName": "Bao Laoshi",
+          "speakerRole": "Guru Panda",
+          "hanzi": "你好！妈妈好！",
+          "pinyin": "Nǐ hǎo! Māma hǎo!",
+          "meaningId": "Halo! Halo juga, Mama!",
+          "mood": "happy",
+          "tokens": [
+            { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+            { "hanzi": "妈妈", "pinyin": "māma", "meaningId": "mama, ibu (Nada 1 + netral)" },
+            { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik (sapaan)" }
+          ]
+        },
+        {
+          "id": "m0-line-3",
+          "start": 8,
+          "end": 12,
+          "speaker": "A",
+          "speakerName": "Lina",
+          "speakerRole": "Pelajar Baru",
+          "hanzi": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "meaningId": "Terima kasih banyak padamu!",
+          "tokens": [
+            { "hanzi": "谢谢", "pinyin": "xièxie", "meaningId": "terima kasih (Nada 4 + netral)" },
+            { "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" }
+          ]
+        },
+        {
+          "id": "m0-line-4",
+          "start": 12,
+          "end": 16,
+          "speaker": "B",
+          "speakerName": "Bao Laoshi",
+          "speakerRole": "Guru Panda",
+          "hanzi": "这是马，不是妈！",
+          "pinyin": "Zhè shì mǎ, bú shì mā!",
+          "meaningId": "Ini adalah kuda, bukan ibu!",
+          "mood": "teacher",
+          "tokens": [
+            { "hanzi": "这", "pinyin": "zhè", "meaningId": "ini" },
+            { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+            { "hanzi": "马", "pinyin": "mǎ", "meaningId": "kuda (Nada 3)" },
+            { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" },
+            { "hanzi": "妈", "pinyin": "mā", "meaningId": "ibu, mama (Nada 1)" }
+          ]
+        },
+        {
+          "id": "m0-line-5",
+          "start": 16,
+          "end": 20,
+          "speaker": "A",
+          "speakerName": "Lina",
+          "speakerRole": "Pelajar Baru",
+          "hanzi": "哈哈，我很好！谢谢你！",
+          "pinyin": "Hāhā, wǒ hěn hǎo! Xièxie nǐ!",
+          "meaningId": "Haha, aku sangat baik! Terima kasih!",
+          "tokens": [
+            { "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya, aku" },
+            { "hanzi": "很", "pinyin": "hěn", "meaningId": "sangat" },
+            { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+            { "hanzi": "谢谢", "pinyin": "xièxie", "meaningId": "terima kasih" },
+            { "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" }
+          ]
+        },
+        {
+          "id": "m0-line-6",
+          "start": 20,
+          "end": 24,
+          "speaker": "B",
+          "speakerName": "Bao Laoshi",
+          "speakerRole": "Guru Panda",
+          "hanzi": "很好！妈妈好，你好！",
+          "pinyin": "Hěn hǎo! Māma hǎo, nǐ hǎo!",
+          "meaningId": "Bagus sekali! Halo Mama, halo juga!",
+          "mood": "happy",
+          "tokens": [
+            { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat bagus" },
+            { "hanzi": "妈妈", "pinyin": "māma", "meaningId": "mama, ibu" },
+            { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" }
+          ]
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "m0-cp-1",
+          "pauseAtSeconds": 8,
+          "question": "Siapa saja yang baru disapa oleh Bao Laoshi di kalimat “你好！妈妈好！”?",
+          "options": [
+            "Lina dan ibunya (Mama)",
+            "Seekor kuda di taman",
+            "Guru kelas sebelah"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bao Laoshi menyapa Lina dengan 你好 (halo) dan ibunya dengan 妈妈好 (halo Mama, Nada 1)."
+        },
+        {
+          "id": "m0-cp-2",
+          "pauseAtSeconds": 16,
+          "question": "Mengapa Bao Laoshi mengingatkan perbedaan 马 (mǎ) dan 妈 (mā)?",
+          "options": [
+            "Keduanya punya arti yang sama",
+            "Beda nada mengubah arti total: mǎ = kuda, mā = ibu",
+            "马 hanya dipakai untuk menyapa guru"
+          ],
+          "correctIndex": 1,
+          "explanation": "Dalam bahasa Mandarin, perubahan nada membedakan arti secara total: 马 (Nada 3) adalah kuda, sedangkan 妈 (Nada 1) adalah ibu."
+        }
+      ]
+    }
+  },
+  {
+    "unitId": "hsk1-u01",
+    "unitCode": "HSK 1 · Unit 1",
+    "level": "HSK 1",
+    "title": "Bertanya Tanpa Panik dengan 吗",
+    "subtitle": "Ubah kalimat pernyataan menjadi kalimat tanya cukup dengan satu partikel di ujung",
+    "recommendedMood": "happy",
+    "estimatedMinutes": 6,
+    "baseXpReward": 40,
+    "stagesOverview": [
+      "1. Kosakata Inti & Radikal (吗, 是, 老师, 什么, 学生)",
+      "2. Teacher Talk: No Inversion, No Stress dengan 吗",
+      "3. Guided Recognition (Audio Kalimat Tanya & Pernyataan)",
+      "4. Controlled Production (Rakit Kalimat, Jebakan 什么 + 吗 & Tulis Hanzi)",
+      "5. Video Immersion & Checkpoint Percakapan (Boss Level)"
+    ],
+    "vocabulary": [
+      {
+        "id": "vocab_ma0",
+        "hanzi": "吗",
+        "pinyin": "ma",
+        "toneNumbers": [0],
+        "toneLabel": "Nada Netral",
+        "meaningId": "partikel tanya (apakah)",
+        "radical": "口 (mulut)",
+        "phoneticComponent": "马 (mǎ — kuda)",
+        "mnemonic": "Terdiri dari radikal mulut (口) di kiri dan kuda (马) di kanan. Bayangkan mulut seseorang yang bertanya heran sambil melihat kuda lewat!",
+        "strokes": 6,
+        "audioUrl": "/audio/vocab/ma.mp3",
+        "exampleSentence": {
+          "hanzi": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "meaningId": "Apa kabarmu?",
+          "audioUrl": "/audio/sentences/nihaoma.mp3"
+        }
+      },
+      {
+        "id": "vocab_shi",
+        "hanzi": "是",
+        "pinyin": "shì",
+        "toneNumbers": [4],
+        "toneLabel": "Nada 4 (Turun Tajam)",
+        "meaningId": "adalah (kata kerja penghubung)",
+        "radical": "日 (matahari)",
+        "phoneticComponent": "疋 (langkah lurus)",
+        "mnemonic": "Matahari (日) yang bersinar lurus ke bawah menunjukkan kebenaran—sesuatu itu benar-benar 'adalah' fakta.",
+        "strokes": 9,
+        "audioUrl": "/audio/vocab/shi.mp3",
+        "exampleSentence": {
+          "hanzi": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "meaningId": "Saya adalah pelajar.",
+          "audioUrl": "/audio/sentences/woshixuesheng.mp3"
+        }
+      },
+      {
+        "id": "vocab_laoshi",
+        "hanzi": "老师",
+        "pinyin": "lǎoshī",
+        "toneNumbers": [3, 1],
+        "toneLabel": "Nada 3 + Nada 1",
+        "meaningId": "guru, pengajar",
+        "radical": "耂 (berpengalaman / tua)",
+        "phoneticComponent": "师 (ahli / pembimbing)",
+        "mnemonic": "老 melambangkan orang bijak berpengalaman, dan 师 berarti pembimbing—maka 老师 adalah guru yang dihormati seperti Bao Laoshi!",
+        "strokes": 12,
+        "audioUrl": "/audio/vocab/laoshi.mp3",
+        "exampleSentence": {
+          "hanzi": "他是老师吗？",
+          "pinyin": "Tā shì lǎoshī ma?",
+          "meaningId": "Apakah dia seorang guru?",
+          "audioUrl": "/audio/sentences/tashilaoshima.mp3"
+        }
+      },
+      {
+        "id": "vocab_xuesheng",
+        "hanzi": "学生",
+        "pinyin": "xuésheng",
+        "toneNumbers": [2, 0],
+        "toneLabel": "Nada 2 + Nada Netral",
+        "meaningId": "pelajar, siswa",
+        "radical": "子 (anak)",
+        "phoneticComponent": "学 (belajar) + 生 (tumbuh)",
+        "mnemonic": "Karakter 学 menunjukkan anak (子) di bawah atap sekolah dengan percikan ilmu di atasnya. 生 berarti bertumbuh.",
+        "strokes": 13,
+        "audioUrl": "/audio/vocab/xuesheng.mp3",
+        "exampleSentence": {
+          "hanzi": "你是学生吗？",
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "meaningId": "Apakah kamu seorang pelajar?",
+          "audioUrl": "/audio/sentences/nishixueshengma.mp3"
+        }
+      },
+      {
+        "id": "vocab_shenme",
+        "hanzi": "什么",
+        "pinyin": "shénme",
+        "toneNumbers": [2, 0],
+        "toneLabel": "Nada 2 + Nada Netral",
+        "meaningId": "apa (kata tanya)",
+        "radical": "亻 (orang)",
+        "phoneticComponent": "什 (sepuluh / beragam) + 么 (partikel)",
+        "mnemonic": "Seseorang (亻) melihat sepuluh (十) benda berbeda sekaligus lalu bertanya: 'Ini APA saja?'",
+        "strokes": 7,
+        "audioUrl": "/audio/vocab/shenme.mp3",
+        "exampleSentence": {
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "meaningId": "Siapa namamu?",
+          "audioUrl": "/audio/sentences/nijiaoshenmemingzi.mp3"
+        }
+      }
+    ],
+    "teacherTalk": {
+      "title": "No Inversion, No Stress: Membuat Kalimat Tanya dengan 吗",
+      "episodeLabel": "Teacher Talk · Episode 02",
+      "podcastAudioUrl": "/audio/teachertalk/hsk1_u01.mp3",
+      "durationSeconds": 210,
+      "podcastScript": "Halo semuanya! Kembali lagi di Teacher Talk bersama Bao Laoshi. Hari ini kita bahas kabar paling menggembirakan di tata bahasa Mandarin: membuat kalimat tanya ya atau tidak itu super simpel! Di bahasa Inggris, kamu harus repot membalik urutan kata seperti You are a teacher menjadi Are you a teacher. Di Mandarin? Tidak ada pembalikan kata sama sekali! Ambil kalimat pernyataan biasa, misalnya Nǐ shì lǎoshī yang berarti Kamu adalah guru, lalu tempelkan satu partikel ajaib di ujungnya: 吗 dibaca ma dengan nada netral. Langsung berubah menjadi Nǐ shì lǎoshī ma? Apakah kamu seorang guru? Namun perhatikan satu jebakan yang paling sering menjerat pemula! Partikel 吗 hanya boleh dipakai untuk pertanyaan ya atau tidak. Jangan pernah menggabungkan 吗 dengan kata tanya lain seperti 什么 yang artinya apa, atau 谁 yang artinya siapa. Jadi kalimat Nǐ jiào shénme míngzi ma? itu SALAH besar! Cukup Nǐ jiào shénme míngzi? tanpa 吗 di belakang. Mudah diingat, bukan? Mari langsung kita uji di latihan interaktif!",
+      "visualPosterBlocks": [
+        {
+          "type": "hook_header",
+          "kicker": "Tata Bahasa Inti · HSK 1",
+          "headline": "Tanpa Pembalikan Kata: Bertanya dalam Bahasa Mandarin",
+          "subheadline": "Lupakan aturan rumit bahasa Inggris (Do you / Are you). Urutan kata tetap tenang di tempatnya!"
+        },
+        {
+          "type": "formula_box",
+          "label": "Rumus Ajaib Kalimat Tanya Ya / Tidak",
+          "formula": "Kalimat Pernyataan  +  吗 (ma)  +  ？",
+          "explanation": "Urutan Subjek–Predikat–Objek tidak berubah sedikit pun. Cukup tempelkan 吗 di ujung kalimat berita.",
+          "examples": [
+            { "hanzi": "你是老师。", "pinyin": "Nǐ shì lǎoshī.", "meaningId": "Kamu adalah guru." },
+            { "hanzi": "你是老师吗？", "pinyin": "Nǐ shì lǎoshī ma?", "meaningId": "Apakah kamu adalah guru?" }
+          ]
+        },
+        {
+          "type": "comic_dialogue",
+          "scenario": "Kenalan baru di kedai teh bambu",
+          "lines": [
+            {
+              "speaker": "A",
+              "speakerName": "Budi",
+              "hanzi": "你好，你是王老师吗？",
+              "pinyin": "Nǐ hǎo, nǐ shì Wáng lǎoshī ma?",
+              "meaningId": "Halo, apakah Anda Guru Wang?"
+            },
+            {
+              "speaker": "B",
+              "speakerName": "Bao Laoshi",
+              "hanzi": "我是包老师！你是学生吗？",
+              "pinyin": "Wǒ shì Bāo lǎoshī! Nǐ shì xuésheng ma?",
+              "meaningId": "Aku Bao Laoshi! Apakah kamu pelajar?"
+            }
+          ]
+        },
+        {
+          "type": "common_pitfall",
+          "warningTitle": "Jebakan Kesalahan Umum!",
+          "wrongExample": "你叫什么名字吗？",
+          "wrongPinyin": "Nǐ jiào shénme míngzi ma?",
+          "rightExample": "你叫什么名字？",
+          "rightPinyin": "Nǐ jiào shénme míngzi?",
+          "correction": "JANGAN pernah gabungkan partikel 吗 dengan kata tanya lain seperti 什么 (apa) atau 谁 (siapa). Satu kalimat cukup satu penanda tanya!"
+        }
+      ]
+    },
+    "exercises": [
+      {
+        "id": "hsk1u1-ex1",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Dengarkan audio dan pilih arti yang tepat:",
+        "spokenText": "你好吗？",
+        "spokenPinyin": "Nǐ hǎo ma?",
+        "audioUrl": "/audio/sentences/nihaoma.mp3",
+        "options": [
+          { "label": "Apa kabarmu?", "sublabel": "你好吗？" },
+          { "label": "Siapa namamu?", "sublabel": "你叫什么名字？" },
+          { "label": "Apakah kamu guru?", "sublabel": "你是老师吗？" }
+        ],
+        "correctIndex": 0,
+        "mascotHint": "Perhatikan partikel ringan 'ma' di ujung 你好!",
+        "explanation": "你好吗？(Nǐ hǎo ma?) secara harfiah 'Kamu baik + apakah?', digunakan untuk menanyakan kabar.",
+        "vocabId": "vocab_ma0"
+      },
+      {
+        "id": "hsk1u1-ex2",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Dengarkan audio berikut. Kalimat ini pernyataan atau pertanyaan?",
+        "spokenText": "我是学生。",
+        "spokenPinyin": "Wǒ shì xuésheng.",
+        "audioUrl": "/audio/sentences/woshixuesheng.mp3",
+        "options": [
+          { "label": "Apakah saya pelajar?", "sublabel": "Kalimat tanya" },
+          { "label": "Saya adalah pelajar.", "sublabel": "Kalimat pernyataan (tanpa 吗)" },
+          { "label": "Dia adalah guru.", "sublabel": "Kalimat pernyataan" }
+        ],
+        "correctIndex": 1,
+        "mascotHint": "Dengar baik-baik bagian akhirnya: apakah ada partikel 'ma'?",
+        "explanation": "Tidak ada 吗 di akhir, sehingga 我是学生 berarti pernyataan 'Saya adalah pelajar.'",
+        "vocabId": "vocab_xuesheng"
+      },
+      {
+        "id": "hsk1u1-ex3",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Dengarkan pertanyaan ini lalu pilih terjemahan yang paling akurat:",
+        "spokenText": "他是老师吗？",
+        "spokenPinyin": "Tā shì lǎoshī ma?",
+        "audioUrl": "/audio/sentences/tashilaoshima.mp3",
+        "options": [
+          { "label": "Apakah kamu seorang pelajar?", "sublabel": "你是学生吗？" },
+          { "label": "Dia bukan guru.", "sublabel": "他不是老师。" },
+          { "label": "Apakah dia seorang guru?", "sublabel": "他是老师吗？" }
+        ],
+        "correctIndex": 2,
+        "mascotHint": "他 (tā) = dia, 是 (shì) = adalah, 老师 (lǎoshī) = guru.",
+        "explanation": "他是老师吗？(Tā shì lǎoshī ma?) menanyakan 'Apakah dia seorang guru?'.",
+        "vocabId": "vocab_laoshi"
+      },
+      {
+        "id": "hsk1u1-ex4",
+        "stage": "3_guided_recognition",
+        "type": "audio_choice",
+        "prompt": "Dengarkan audio. Profesi apa yang disebutkan?",
+        "spokenText": "你是学生吗？",
+        "spokenPinyin": "Nǐ shì xuésheng ma?",
+        "audioUrl": "/audio/sentences/nishixueshengma.mp3",
+        "options": [
+          { "label": "Pelajar / Siswa", "sublabel": "学生 (xuésheng)" },
+          { "label": "Guru / Pengajar", "sublabel": "老师 (lǎoshī)" },
+          { "label": "Ibu / Mama", "sublabel": "妈妈 (māma)" }
+        ],
+        "correctIndex": 0,
+        "mascotHint": "Tangkap kata 'xuésheng' sebelum partikel 'ma'!",
+        "explanation": "你是学生吗？(Nǐ shì xuésheng ma?) menanyakan apakah lawan bicara seorang pelajar (学生).",
+        "vocabId": "vocab_xuesheng"
+      },
+      {
+        "id": "hsk1u1-ex5",
+        "stage": "4_controlled_production",
+        "type": "sentence_builder",
+        "prompt": "Susun menjadi: 'Apakah dia guru?'",
+        "targetMeaningId": "Apakah dia guru?",
+        "spokenText": "他是老师吗？",
+        "spokenPinyin": "Tā shì lǎoshī ma?",
+        "wordBank": [
+          { "id": "w1", "hanzi": "老师", "pinyin": "lǎoshī", "meaningId": "guru" },
+          { "id": "w2", "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" },
+          { "id": "w3", "hanzi": "他", "pinyin": "tā", "meaningId": "dia" },
+          { "id": "w4", "hanzi": "？", "pinyin": "?", "meaningId": "tanda tanya" },
+          { "id": "w5", "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" }
+        ],
+        "correctOrder": ["他", "是", "老师", "吗", "？"],
+        "mascotHint": "Susun pernyataan 'Dia adalah guru' dulu, lalu tempel 吗 di ujung!",
+        "explanation": "Rumusnya: 他 (dia) + 是 (adalah) + 老师 (guru) + 吗 (apakah) + ？",
+        "vocabId": "vocab_laoshi"
+      },
+      {
+        "id": "hsk1u1-ex6",
+        "stage": "4_controlled_production",
+        "type": "sentence_builder",
+        "prompt": "Susun menjadi: 'Apakah kamu seorang pelajar?'",
+        "targetMeaningId": "Apakah kamu seorang pelajar?",
+        "spokenText": "你是学生吗？",
+        "spokenPinyin": "Nǐ shì xuésheng ma?",
+        "wordBank": [
+          { "id": "w1", "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+          { "id": "w2", "hanzi": "？", "pinyin": "?", "meaningId": "tanda tanya" },
+          { "id": "w3", "hanzi": "学生", "pinyin": "xuésheng", "meaningId": "pelajar" },
+          { "id": "w4", "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" },
+          { "id": "w5", "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" }
+        ],
+        "correctOrder": ["你", "是", "学生", "吗", "？"],
+        "mascotHint": "Ingat: Tidak perlu membalik 你 dan 是!",
+        "explanation": "你是学生吗？ mempertahankan urutan Subjek (你) + 是 + Predikat (学生) + 吗.",
+        "vocabId": "vocab_shi"
+      },
+      {
+        "id": "hsk1u1-ex7",
+        "stage": "4_controlled_production",
+        "type": "error_spotting",
+        "prompt": "Temukan & perbaiki kesalahan tata bahasa pada kalimat: 'Siapa namamu?'",
+        "targetMeaningId": "Siapa namamu?",
+        "segments": [
+          { "hanzi": "你", "pinyin": "nǐ" },
+          { "hanzi": "叫", "pinyin": "jiào" },
+          { "hanzi": "什么", "pinyin": "shénme" },
+          { "hanzi": "名字", "pinyin": "míngzi" },
+          { "hanzi": "吗", "pinyin": "ma" },
+          { "hanzi": "？", "pinyin": "?" }
+        ],
+        "errorSegmentIndex": 4,
+        "correctionOptions": [
+          { "label": "Hapus 吗 (karena sudah ada kata tanya 什么)", "hanziDisplay": "Hapus 吗", "isDelete": true },
+          { "label": "Ganti 吗 menjadi 是 (shì)", "hanziDisplay": "是", "pinyinDisplay": "shì" },
+          { "label": "Ganti 吗 menjadi 好 (hǎo)", "hanziDisplay": "好", "pinyinDisplay": "hǎo" }
+        ],
+        "correctOptionIndex": 0,
+        "correctedSentenceHanzi": "你叫什么名字？",
+        "correctedSentencePinyin": "Nǐ jiào shénme míngzi?",
+        "mascotHint": "Ingat peringatan Teacher Talk! Ada kata tanya 什么 di kalimat ini.",
+        "explanation": "Karena sudah ada kata tanya 什么 (apa), partikel 吗 tidak boleh dipakai dan harus dihapus.",
+        "vocabId": "vocab_shenme"
+      },
+      {
+        "id": "hsk1u1-ex8",
+        "stage": "4_controlled_production",
+        "type": "error_spotting",
+        "prompt": "Kalimat 'Apakah kamu guru?' ini memakai urutan terbalik ala bahasa Inggris. Perbaiki bagian yang salah!",
+        "targetMeaningId": "Apakah kamu guru?",
+        "segments": [
+          { "hanzi": "是", "pinyin": "shì" },
+          { "hanzi": "你", "pinyin": "nǐ" },
+          { "hanzi": "老师", "pinyin": "lǎoshī" },
+          { "hanzi": "吗", "pinyin": "ma" },
+          { "hanzi": "？", "pinyin": "?" }
+        ],
+        "errorSegmentIndex": 0,
+        "correctionOptions": [
+          { "label": "Urutan yang benar: 你是 (Subjek + 是)", "hanziDisplay": "你是", "pinyinDisplay": "Nǐ shì" },
+          { "label": "Hapus 吗 di ujung kalimat", "hanziDisplay": "Hapus 吗", "isDelete": true },
+          { "label": "Ganti 是 menjadi 什么", "hanziDisplay": "什么", "pinyinDisplay": "shénme" }
+        ],
+        "correctOptionIndex": 0,
+        "correctedSentenceHanzi": "你是老师吗？",
+        "correctedSentencePinyin": "Nǐ shì lǎoshī ma?",
+        "mascotHint": "Mandarin tidak pernah membalik 是 ke depan subjek 你!",
+        "explanation": "Kalimat tanya dengan 吗 tidak pernah melakukan inversi: subjek 你 tetap berada di depan kata kerja 是.",
+        "vocabId": "vocab_shi"
+      },
+      {
+        "id": "hsk1u1-ex9",
+        "stage": "4_controlled_production",
+        "type": "hanzi_stroke_practice",
+        "prompt": "Latihan menulis Hanzi: tuliskan partikel tanya 吗 (ma) — gabungan mulut 口 + kuda 马!",
+        "character": "吗",
+        "pinyin": "ma",
+        "meaningId": "partikel tanya (apakah)",
+        "radical": "口 (mulut)",
+        "phoneticComponent": "马 (mǎ — kuda)",
+        "mnemonic": "Tulis kotak mulut 口 di sisi kiri (3 goresan) lalu karakter kuda 马 di sisi kanan (3 goresan).",
+        "strokes": 6,
+        "mascotHint": "Tulis 口 (kiri) lebih dulu dengan garis vertikal, sudut kanan-atas, lalu tutup bawah—baru lanjut 马!",
+        "explanation": "吗 (ma) menggabungkan radikal mulut 口 di kiri sebagai penanda ucapan tanya dan 马 di kanan sebagai penanda bunyi.",
+        "vocabId": "vocab_ma0"
+      },
+      {
+        "id": "hsk1u1-ex10",
+        "stage": "4_controlled_production",
+        "type": "hanzi_stroke_practice",
+        "prompt": "Latihan menulis Hanzi: tuliskan kata kerja penghubung 是 (shì — adalah) dari atas ke bawah!",
+        "character": "是",
+        "pinyin": "shì",
+        "meaningId": "adalah",
+        "radical": "日 (matahari)",
+        "phoneticComponent": "疋 (langkah lurus)",
+        "mnemonic": "Awali dengan matahari 日 di bagian atas (4 goresan), lalu garis datar tengah dan kaki penyangga di bawah.",
+        "strokes": 9,
+        "mascotHint": "Aturan atas-ke-bawah: selesaikan 日 di atas dulu, baru garis datar tengah dan bagian kaki bawah!",
+        "explanation": "是 (shì) terdiri dari 9 goresan berurutan dari atas ke bawah—fondasi penting untuk kalimat identitas HSK 1.",
+        "vocabId": "vocab_shi"
+      }
+    ],
+    "videoImmersion": {
+      "title": "Kenalan Baru di Kedai Teh Bambu",
+      "settingLabel": "Kedai Teh Bambu · Sore Hari",
+      "settingDescription": "Budi menyapa Bao Laoshi di kedai teh dan berlatih bertanya menggunakan partikel 吗 serta kata tanya 什么.",
+      "partnerName": "Budi",
+      "partnerRole": "Pelajar HSK 1",
+      "videoUrl": "",
+      "durationSeconds": 24,
+      "dialogue": [
+        {
+          "id": "hsk1-line-1",
+          "start": 0,
+          "end": 4,
+          "speaker": "A",
+          "speakerName": "Budi",
+          "speakerRole": "Pelajar HSK 1",
+          "hanzi": "你好！你好吗？",
+          "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+          "meaningId": "Halo! Apa kabarmu?",
+          "tokens": [
+            { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+            { "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" },
+            { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+            { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya (apakah)" }
+          ]
+        },
+        {
+          "id": "hsk1-line-2",
+          "start": 4,
+          "end": 8,
+          "speaker": "B",
+          "speakerName": "Bao Laoshi",
+          "speakerRole": "Guru Panda",
+          "hanzi": "我很好！你是学生吗？",
+          "pinyin": "Wǒ hěn hǎo! Nǐ shì xuésheng ma?",
+          "meaningId": "Aku sangat baik! Apakah kamu seorang pelajar?",
+          "mood": "happy",
+          "tokens": [
+            { "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya, aku" },
+            { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat baik" },
+            { "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" },
+            { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+            { "hanzi": "学生", "pinyin": "xuésheng", "meaningId": "pelajar, siswa" },
+            { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya (apakah)" }
+          ]
+        },
+        {
+          "id": "hsk1-line-3",
+          "start": 8,
+          "end": 12,
+          "speaker": "A",
+          "speakerName": "Budi",
+          "speakerRole": "Pelajar HSK 1",
+          "hanzi": "我是学生。你是老师吗？",
+          "pinyin": "Wǒ shì xuésheng. Nǐ shì lǎoshī ma?",
+          "meaningId": "Saya adalah pelajar. Apakah Anda seorang guru?",
+          "tokens": [
+            { "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya" },
+            { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+            { "hanzi": "学生", "pinyin": "xuésheng", "meaningId": "pelajar" },
+            { "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu / Anda" },
+            { "hanzi": "老师", "pinyin": "lǎoshī", "meaningId": "guru" },
+            { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya (apakah)" }
+          ]
+        },
+        {
+          "id": "hsk1-line-4",
+          "start": 12,
+          "end": 16,
+          "speaker": "B",
+          "speakerName": "Bao Laoshi",
+          "speakerRole": "Guru Panda",
+          "hanzi": "我是包老师！你叫什么名字？",
+          "pinyin": "Wǒ shì Bāo lǎoshī! Nǐ jiào shénme míngzi?",
+          "meaningId": "Aku Bao Laoshi! Siapa namamu?",
+          "mood": "teacher",
+          "tokens": [
+            { "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya, aku" },
+            { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+            { "hanzi": "包老师", "pinyin": "Bāo lǎoshī", "meaningId": "Guru Bao (Bao Laoshi)" },
+            { "hanzi": "叫", "pinyin": "jiào", "meaningId": "dipanggil, bernama" },
+            { "hanzi": "什么", "pinyin": "shénme", "meaningId": "apa (kata tanya)" },
+            { "hanzi": "名字", "pinyin": "míngzi", "meaningId": "nama" }
+          ]
+        },
+        {
+          "id": "hsk1-line-5",
+          "start": 16,
+          "end": 20,
+          "speaker": "A",
+          "speakerName": "Budi",
+          "speakerRole": "Pelajar HSK 1",
+          "hanzi": "谢谢老师！他是老师吗？",
+          "pinyin": "Xièxie lǎoshī! Tā shì lǎoshī ma?",
+          "meaningId": "Terima kasih, Guru! Apakah dia seorang guru?",
+          "tokens": [
+            { "hanzi": "谢谢", "pinyin": "xièxie", "meaningId": "terima kasih" },
+            { "hanzi": "老师", "pinyin": "lǎoshī", "meaningId": "guru" },
+            { "hanzi": "他", "pinyin": "tā", "meaningId": "dia (laki-laki)" },
+            { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+            { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya (apakah)" }
+          ]
+        },
+        {
+          "id": "hsk1-line-6",
+          "start": 20,
+          "end": 24,
+          "speaker": "B",
+          "speakerName": "Bao Laoshi",
+          "speakerRole": "Guru Panda",
+          "hanzi": "他是学生，不是老师！",
+          "pinyin": "Tā shì xuésheng, bú shì lǎoshī!",
+          "meaningId": "Dia seorang pelajar, bukan guru!",
+          "mood": "happy",
+          "tokens": [
+            { "hanzi": "他", "pinyin": "tā", "meaningId": "dia" },
+            { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+            { "hanzi": "学生", "pinyin": "xuésheng", "meaningId": "pelajar" },
+            { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" },
+            { "hanzi": "老师", "pinyin": "lǎoshī", "meaningId": "guru" }
+          ]
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "hsk1-cp-1",
+          "pauseAtSeconds": 8,
+          "question": "Apa yang baru ditanyakan Bao Laoshi dengan “你是学生吗？”?",
+          "options": [
+            "Apakah kamu seorang pelajar?",
+            "Siapa nama gurumu?",
+            "Apakah kamu suka kuda?"
+          ],
+          "correctIndex": 0,
+          "explanation": "你是学生 (kamu adalah pelajar) + 吗 di akhir mengubah pernyataan menjadi pertanyaan ya/tidak: 'Apakah kamu seorang pelajar?'."
+        },
+        {
+          "id": "hsk1-cp-2",
+          "pauseAtSeconds": 16,
+          "question": "Mengapa pertanyaan “你叫什么名字？” TIDAK memakai partikel 吗 di akhir?",
+          "options": [
+            "Karena kalimat itu bukan pertanyaan",
+            "Karena sudah ada kata tanya 什么 (apa), jadi 吗 tidak boleh dipakai",
+            "Karena 名字 hanya bisa dipakai oleh guru"
+          ],
+          "correctIndex": 1,
+          "explanation": "Ingat aturan Teacher Talk: jangan pernah menggabungkan kata tanya 什么 dengan 吗. Satu kalimat cukup satu penanda tanya!"
+        }
+      ]
+    }
+  }
+]
