@@ -1,0 +1,892 @@
+{
+  "unitId": "m0-u01",
+  "unitCode": "Modul 0 · Unit 1",
+  "level": "Pre-A1 · Modul 0",
+  "cefrLevel": "Pre-A1",
+  "hsk3Band": 0,
+  "blockId": "m0-b01",
+  "title": "4 Nada Utama & Nada Netral",
+  "subtitle": "Kenali kontur datar tinggi, naik, turun-naik, jatuh tajam, dan ringan",
+  "recommendedMood": "teacher",
+  "estimatedMinutes": 16,
+  "baseXpReward": 40,
+  "canDoObjectives": [
+    "Membedakan mā, má, mǎ, mà, dan nada netral saat mendengar audio.",
+    "Menirukan audio pelafalan dengan jeda dan kontur nada yang konsisten."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G0-01",
+    "G0-02"
+  ],
+  "syllablesIntroduced": [
+    "ma",
+    "mai",
+    "ni",
+    "hao"
+  ],
+  "spiralReviewRatio": 0,
+  "spiralSourceUnitIds": [],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Seri Nada ma (妈麻马骂吗)",
+    "Sesi 2 · Kosakata B: Pasangan 买/卖 & Sapaan 你好",
+    "Sesi 3 · Teacher Talk: Rahasia 4 Nada & Sandhi 3+3",
+    "Sesi 4 · Latihan Terpadu: 16 Soal (50/30/20)",
+    "Sesi 5 · Dialog Immersion & Roleplay Sapaan Pertama"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Seri Nada ma (N1–N4 & Netral)",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u01-v01",
+        "m0u01-v02",
+        "m0u01-v03",
+        "m0u01-v04",
+        "m0u01-v05"
+      ]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Kontras 买/卖 & Sapaan Sandhi 你好",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u01-v06",
+        "m0u01-v07",
+        "m0u01-v08",
+        "m0u01-v09",
+        "m0u01-v10"
+      ]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: Melodi Nada & Sandhi 3+3",
+      "estimatedMinutes": 3,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 16 Soal (50/30/20)",
+      "estimatedMinutes": 4,
+      "exerciseIds": [
+        "m0u01-ex01",
+        "m0u01-ex02",
+        "m0u01-ex03",
+        "m0u01-ex04",
+        "m0u01-ex05",
+        "m0u01-ex06",
+        "m0u01-ex07",
+        "m0u01-ex08",
+        "m0u01-ex09",
+        "m0u01-ex10",
+        "m0u01-ex11",
+        "m0u01-ex12",
+        "m0u01-ex13",
+        "m0u01-ex14",
+        "m0u01-ex15",
+        "m0u01-ex16"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Dialog Kedai Teh & Roleplay Can-Do",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "m0u01-v01",
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 (Datar Tinggi 5-5)",
+      "meaningId": "ibu",
+      "radical": "女 (Perempuan)",
+      "phoneticComponent": "马 (mǎ — penunjuk bunyi)",
+      "mnemonic": "Radikal perempuan (女) di kiri memberi arti, kuda (马) di kanan memberi bunyi 'ma'. Ibu itu penuh kasih.",
+      "strokes": 6,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "妈妈", "pinyin": "māma", "meaningId": "ibu / mama" },
+        { "hanzi": "你好，妈妈", "pinyin": "nǐ hǎo, māma", "meaningId": "halo, ibu" }
+      ],
+      "commonMistakeNoteId": "Jangan jatuhkan suara di akhir mā; tahan datar setinggi senandung panjang.",
+      "exampleSentence": {
+        "hanzi": "妈妈好！",
+        "pinyin": "Māma hǎo!",
+        "meaningId": "Halo ibu / Semoga ibu sehat!"
+      }
+    },
+    {
+      "id": "m0u01-v02",
+      "hanzi": "麻",
+      "pinyin": "má",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 (Naik Tajam 3-5)",
+      "meaningId": "rami / kebas",
+      "radical": "麻 (Rami / Serat)",
+      "phoneticComponent": "林 (lín — dua pohon di bawah atap)",
+      "mnemonic": "Dua batang tanaman serat (林) dijemur di bawah atap (广). Bunyinya naik seperti orang kaget bilang 'Hah?'.",
+      "strokes": 11,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n/adj",
+      "collocations": [
+        { "hanzi": "芝麻", "pinyin": "zhīma", "meaningId": "wijen" },
+        { "hanzi": "麻烦", "pinyin": "máfan", "meaningId": "merepotkan" }
+      ],
+      "exampleSentence": {
+        "hanzi": "有点儿麻。",
+        "pinyin": "Yǒudiǎnr má.",
+        "meaningId": "Agak kebas / kesemutan sedikit."
+      }
+    },
+    {
+      "id": "m0u01-v03",
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (Turun-Naik 2-1-4)",
+      "meaningId": "kuda",
+      "radical": "马 (Kuda)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Bentuknya menyerupai punggung kuda yang melengkung dan garis kaki mendatar di bawah.",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "骑马", "pinyin": "qí mǎ", "meaningId": "menunggang kuda" },
+        { "hanzi": "马上", "pinyin": "mǎshàng", "meaningId": "segera / sebentar lagi" }
+      ],
+      "commonMistakeNoteId": "Saat berdiri sendiri turunkan suara dalam lalu naik sedikit; di dalam kalimat cepat sering cukup nada rendah datar.",
+      "exampleSentence": {
+        "hanzi": "妈妈买马吗？",
+        "pinyin": "Māma mǎi mǎ ma?",
+        "meaningId": "Apakah ibu membeli kuda?"
+      }
+    },
+    {
+      "id": "m0u01-v04",
+      "hanzi": "骂",
+      "pinyin": "mà",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (Jatuh Tajam 5-1)",
+      "meaningId": "memarahi",
+      "radical": "口 (Mulut)",
+      "phoneticComponent": "马 (mǎ — penunjuk bunyi)",
+      "mnemonic": "Dua mulut (口口) di atas kuda (马) seolah berteriak keras ke bawah — Nada 4 jatuh cepat dan tegas!",
+      "strokes": 9,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "骂人", "pinyin": "mà rén", "meaningId": "memarahi orang" },
+        { "hanzi": "别骂我", "pinyin": "bié mà wǒ", "meaningId": "jangan marahi saya" }
+      ],
+      "exampleSentence": {
+        "hanzi": "妈妈骂马吗？",
+        "pinyin": "Māma mà mǎ ma?",
+        "meaningId": "Apakah ibu memarahi kuda?"
+      }
+    },
+    {
+      "id": "m0u01-v05",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "toneNumbers": [0],
+      "toneLabel": "Nada Netral (Ringan & Pendek)",
+      "meaningId": "apakah (partikel tanya)",
+      "radical": "口 (Mulut)",
+      "phoneticComponent": "马 (mǎ — penunjuk bunyi)",
+      "mnemonic": "Satu mulut (口) di samping kuda (马) untuk bertanya ringan di akhir kalimat. Tidak perlu diberi tanda nada.",
+      "strokes": 6,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "part",
+      "collocations": [
+        { "hanzi": "好吗？", "pinyin": "hǎo ma?", "meaningId": "baik / oke?" },
+        { "hanzi": "你好吗？", "pinyin": "nǐ hǎo ma?", "meaningId": "apa kabar?" }
+      ],
+      "commonMistakeNoteId": "Ucapkan pendek dan ringan tanpa tekanan keras agar tidak terdengar seperti 妈 (ibu) atau 马 (kuda).",
+      "exampleSentence": {
+        "hanzi": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "meaningId": "Apa kabar?"
+      }
+    },
+    {
+      "id": "m0u01-v06",
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (Turun-Naik 2-1-4)",
+      "meaningId": "membeli",
+      "radical": "头 (Kepala / Atas)",
+      "phoneticComponent": "Komponen tunggal",
+      "mnemonic": "Hurufnya lebih sederhana dari 卖 (tanpa tanda 十 di atas). Bayangkan masih kosong belum punya barang, makanya pergi MEMBELI!",
+      "strokes": 6,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "买茶", "pinyin": "mǎi chá", "meaningId": "membeli teh" },
+        { "hanzi": "买东西", "pinyin": "mǎi dōngxi", "meaningId": "berbelanja" }
+      ],
+      "commonMistakeNoteId": "Bandingkan 买 (mǎi = beli, Nada 3 turun-naik) dengan 卖 (mài = jual, Nada 4 jatuh tajam).",
+      "exampleSentence": {
+        "hanzi": "我买马。",
+        "pinyin": "Wǒ mǎi mǎ.",
+        "meaningId": "Saya membeli kuda."
+      }
+    },
+    {
+      "id": "m0u01-v07",
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (Jatuh Tajam 5-1)",
+      "meaningId": "menjual",
+      "radical": "十 (Sepuluh / Tambah)",
+      "phoneticComponent": "买 (mǎi — kemiripan bunyi)",
+      "mnemonic": "Ada tanda tambah 十 di atas 买: sudah punya stok barang berlebih (+), jadi siap MENJUAL dengan nada 4 tegas!",
+      "strokes": 8,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "卖茶", "pinyin": "mài chá", "meaningId": "menjual teh" },
+        { "hanzi": "买卖", "pinyin": "mǎimài", "meaningId": "jual beli / bisnis" }
+      ],
+      "exampleSentence": {
+        "hanzi": "妈妈卖茶。",
+        "pinyin": "Māma mài chá.",
+        "meaningId": "Ibu menjual teh."
+      }
+    },
+    {
+      "id": "m0u01-v08",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (Turun-Naik 2-1-4)",
+      "meaningId": "kamu",
+      "radical": "亻 (Orang)",
+      "phoneticComponent": "尔 (ěr — elemen kanan)",
+      "mnemonic": "Radikal orang berdiri (亻) di kiri menghadap seseorang di kanan — artinya langsung 'kamu'.",
+      "strokes": 7,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+        { "hanzi": "你好吗", "pinyin": "nǐ hǎo ma", "meaningId": "apa kabar" }
+      ],
+      "exampleSentence": {
+        "hanzi": "你好，你买吗？",
+        "pinyin": "Nǐ hǎo, nǐ mǎi ma?",
+        "meaningId": "Halo, apakah kamu membeli?"
+      }
+    },
+    {
+      "id": "m0u01-v09",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (Turun-Naik 2-1-4)",
+      "meaningId": "baik / bagus",
+      "radical": "女 (Perempuan)",
+      "phoneticComponent": "子 (zǐ — anak)",
+      "mnemonic": "Seorang ibu (女) memeluk anak (子) — lambang klasik kebaikan dan keharmonisan.",
+      "strokes": 6,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "好吗", "pinyin": "hǎo ma", "meaningId": "oke?" },
+        { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat baik" }
+      ],
+      "exampleSentence": {
+        "hanzi": "很好！",
+        "pinyin": "Hěn hǎo!",
+        "meaningId": "Sangat baik!"
+      }
+    },
+    {
+      "id": "m0u01-v10",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "toneNumbers": [3, 3],
+      "toneLabel": "Sandhi N3+N3 → dibaca ní hǎo",
+      "meaningId": "halo",
+      "radical": "亻 + 女",
+      "phoneticComponent": "Gabungan 2 karakter N3",
+      "mnemonic": "Walau Pinyin tertulis nǐ hǎo (dua Nada 3), lidah Mandarin otomatis mengangkat suku kata pertama menjadi Nada 2: ní hǎo!",
+      "strokes": 13,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "phrase",
+      "collocations": [
+        { "hanzi": "你好吗？", "pinyin": "nǐ hǎo ma?", "meaningId": "apa kabar?" },
+        { "hanzi": "你好，妈妈！", "pinyin": "nǐ hǎo, māma!", "meaningId": "halo, ibu!" }
+      ],
+      "commonMistakeNoteId": "Aturan G0-02: dua Nada 3 berurutan selalu dibaca N2 + N3 (ní hǎo), sementara ejaan Pinyin kamus tetap nǐ hǎo.",
+      "exampleSentence": {
+        "hanzi": "你好！你好吗？",
+        "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+        "meaningId": "Halo! Apa kabar?"
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Rahasia 4 Nada Mandarin & Trik Otomatis 你好",
+    "episodeLabel": "Teacher Talk · M0 Ep. 1",
+    "durationSeconds": 105,
+    "podcastScript": "Halo teman-teman! Selamat datang di episode pertama Teacher Talk bersama Bao Laoshi. Kalau di bahasa Indonesia kamu bilang 'mama' dengan nada datar, naik, atau membentak, artinya tetap ibu. Tapi di bahasa Mandarin, nada itu seperti bagian dari ejaan kata! Bayangkan empat melodi singkat: Nada satu itu seperti bersenandung datar di langit-langit tinggi, m-a, mā, artinya ibu. Nada dua itu seperti saat kamu kaget mendengar kabar teman lalu bilang 'Hah?', má, artinya rami atau kebas. Nada tiga itu turun dalam lalu naik sedikit di akhir seperti suara berat berpikir, mǎ, artinya kuda. Nada empat itu jatuh cepat dan tegas seperti perintah 'Turun!', mà, artinya memarahi. Lalu ada nada netral yang ringan dan pendek banget tanpa tanda nada, misalnya ma di akhir kalimat tanya. Nah, coba dengar pasangan yang paling sering bikin wisatawan tertukar: mǎi artinya membeli, sementara mài artinya menjual. Beda satu kontur nada saja, transaksi bisa terbalik! Terakhir, ada trik rahasia penutur asli: kalau dua nada tiga bertemu seperti nǐ hǎo, kita tidak bilang berat dua kali. Suku kata pertama otomatis diangkat menjadi nada dua, jadi terdengar ní hǎo. Enak banget diucapkan, kan? Yuk latihan membedakan nada di kuis setelah ini!",
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "Fonetik Inti G0-01 · Kontras Indonesia vs Mandarin",
+        "headline": "Satu suku kata 'ma', lima arti berbeda",
+        "subheadline": "Di bahasa Indonesia nada hanya mengubah emosi. Di Mandarin, tinggi-rendah nada mengubah arti kata."
+      },
+      {
+        "type": "formula_box",
+        "label": "Peta 4 Nada Utama + Netral (G0-01)",
+        "formula": "ā (5-5 Datar) · á (3-5 Naik) · ǎ (2-1-4 Turun-Naik) · à (5-1 Jatuh) · a (Ringan)",
+        "explanation": "Gunakan analogi emosi sederhana: N1 senandung datar tinggi, N2 'Hah?', N3 menukik rendah lalu naik tipis, N4 tegas cepat.",
+        "examples": [
+          { "hanzi": "妈 / 麻", "pinyin": "mā / má", "meaningId": "ibu (N1) / kebas-rami (N2)" },
+          { "hanzi": "马 / 骂 / 吗", "pinyin": "mǎ / mà / ma", "meaningId": "kuda (N3) / marahi (N4) / apakah (Netral)" },
+          { "hanzi": "买 / 卖", "pinyin": "mǎi / mài", "meaningId": "membeli (N3) / menjual (N4)" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "Aturan Sandhi Dua Nada 3 (G0-02)",
+        "formula": "N3 + N3  →  dibaca N2 + N3 (ejaan kamus tetap N3+N3)",
+        "explanation": "Dua Nada 3 berat sulit diucapkan beruntun. Penutur asli otomatis mengangkat suku kata pertama menjadi Nada 2.",
+        "examples": [
+          { "hanzi": "你好", "pinyin": "nǐ hǎo → dibaca ní hǎo", "meaningId": "halo" },
+          { "hanzi": "很好", "pinyin": "hěn hǎo → dibaca hén hǎo", "meaningId": "sangat baik" }
+        ]
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Di depan kedai teh pagi",
+        "lines": [
+          {
+            "speaker": "A",
+            "speakerName": "Lina",
+            "hanzi": "你好！你买茶吗？",
+            "pinyin": "Nǐ hǎo! Nǐ mǎi chá ma?",
+            "meaningId": "Halo! Apakah kamu membeli teh?"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Bao Laoshi",
+            "hanzi": "你好！妈妈买，我卖。",
+            "pinyin": "Nǐ hǎo! Māma mǎi, wǒ mài.",
+            "meaningId": "Halo! Ibu yang membeli, saya yang menjual."
+          }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Jebakan Umum Penutur Indonesia",
+        "wrongExample": "你好妈？ (nǐ hǎo mā?)",
+        "wrongPinyin": "nǐ hǎo mā? — salah nada & karakter!",
+        "rightExample": "你好吗？ (nǐ hǎo ma?)",
+        "rightPinyin": "ní hǎo ma? — partikel tanya netral pendek",
+        "correction": "Jangan memanjangkan dan menahan suara tinggi di akhir kalimat tanya 吗. Jaga pendek dan ringan supaya tidak terdengar memanggil 妈 (ibu)."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "m0u01-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan audio lalu bedakan kontur Nada 1 vs Nada 3!",
+      "spokenText": "马",
+      "spokenPinyin": "mǎ",
+      "contrastLabel": "Nada 1 (mā) vs Nada 3 (mǎ)",
+      "pairOptions": [
+        { "hanzi": "妈", "pinyin": "mā", "meaningId": "ibu (Nada 1 datar tinggi)" },
+        { "hanzi": "马", "pinyin": "mǎ", "meaningId": "kuda (Nada 3 turun-naik)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Perhatikan apakah suaranya datar tinggi atau turun dalam rendah.",
+      "explanation": "Audio mengucapkan 马 (mǎ, Nada 3) yang turun rendah lalu sedikit naik, berbeda dari 妈 (mā, Nada 1) yang datar tinggi.",
+      "vocabId": "m0u01-v03"
+    },
+    {
+      "id": "m0u01-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Apakah pembeli ingin 'membeli' atau 'menjual'? Dengarkan nadanya!",
+      "spokenText": "卖",
+      "spokenPinyin": "mài",
+      "contrastLabel": "Nada 3 (mǎi) vs Nada 4 (mài)",
+      "pairOptions": [
+        { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli (Nada 3)" },
+        { "hanzi": "卖", "pinyin": "mài", "meaningId": "menjual (Nada 4)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Nada 4 jatuh tajam dan cepat seperti perintah singkat.",
+      "explanation": "卖 (mài) jatuh tajam (Nada 4) berarti 'menjual', sedangkan 买 (mǎi) turun dalam lalu naik (Nada 3) berarti 'membeli'.",
+      "vocabId": "m0u01-v07"
+    },
+    {
+      "id": "m0u01-ex03",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan suku kata berikut! Nada manakah yang terdengar?",
+      "spokenText": "麻",
+      "spokenPinyin": "má",
+      "options": [
+        { "label": "Nada 1 — Datar tinggi", "sublabel": "mā (妈 · ibu)" },
+        { "label": "Nada 2 — Naik tajam seperti 'Hah?'", "sublabel": "má (麻 · rami / kebas)" },
+        { "label": "Nada 3 — Turun dalam lalu naik", "sublabel": "mǎ (马 · kuda)" },
+        { "label": "Nada 4 — Jatuh cepat tegas", "sublabel": "mà (骂 · memarahi)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Tirukan bunyinya sambil mengangguk naik ke atas.",
+      "explanation": "麻 (má) memakai Nada 2 yang meluncur naik dari tengah ke tinggi seperti intonasi terkejut 'Hah?'.",
+      "vocabId": "m0u01-v02"
+    },
+    {
+      "id": "m0u01-ex04",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan ujung kalimat sapaan ini. Nada apa yang dipakai pada 吗?",
+      "spokenText": "你好吗",
+      "spokenPinyin": "nǐ hǎo ma",
+      "options": [
+        { "label": "Nada Netral — Ringan & pendek", "sublabel": "ma (partikel tanya)" },
+        { "label": "Nada 1 — Datar tinggi panjang", "sublabel": "mā (ibu)" },
+        { "label": "Nada 4 — Jatuh berat", "sublabel": "mà (memarahi)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Dengarkan suku kata paling terakhir: terdengar lembut dan cepat terputus.",
+      "explanation": "Partikel tanya 吗 (ma) selalu diucapkan dengan Nada Netral yang ringan, pendek, dan tanpa tekanan keras.",
+      "vocabId": "m0u01-v05"
+    },
+    {
+      "id": "m0u01-ex05",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Bedakan Nada 2 (naik) vs Nada 4 (jatuh tajam)!",
+      "spokenText": "骂",
+      "spokenPinyin": "mà",
+      "contrastLabel": "Nada 2 (má) vs Nada 4 (mà)",
+      "pairOptions": [
+        { "hanzi": "麻", "pinyin": "má", "meaningId": "rami / kebas (Nada 2)" },
+        { "hanzi": "骂", "pinyin": "mà", "meaningId": "memarahi (Nada 4)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Dengarkan arah ujung suaranya: menanjak ke atas atau langsung menukik ke bawah?",
+      "explanation": "骂 (mà) jatuh cepat ke bawah (Nada 4), sangat tegas seperti orang sedang memarahi.",
+      "vocabId": "m0u01-v04"
+    },
+    {
+      "id": "m0u01-ex06",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Tirukan sapaan 你好 dengan perubahan nada 3+3!",
+      "targetHanzi": "你好",
+      "targetPinyin": "nǐ hǎo (dibaca: ní hǎo)",
+      "meaningId": "Halo",
+      "prosodyFocus": "Angkat 你 menjadi Nada 2 naik, lalu turunkan 好 ke Nada 3 penuh.",
+      "stressTokens": ["ní", "hǎo"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan berhenti di antara 你 dan 好; sambung mulus seperti satu gelombang.",
+      "explanation": "Berdasarkan aturan sandhi G0-02, dua Nada 3 berurutan (nǐ hǎo) selalu dibaca N2 + N3 (ní hǎo).",
+      "vocabId": "m0u01-v10"
+    },
+    {
+      "id": "m0u01-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Ucapkan sapaan penuh dengan nada netral ringan!",
+      "targetHanzi": "妈妈好！",
+      "targetPinyin": "māma hǎo!",
+      "meaningId": "Halo ibu!",
+      "prosodyFocus": "Jaga 妈 pertama datar tinggi, 妈 kedua netral ringan, lalu 好 turun-naik.",
+      "stressTokens": ["mā", "ma", "hǎo"],
+      "recommendedSpeed": 1.0,
+      "mascotHint": "Turunkan volume pada suku kata kedua 'ma' supaya terdengar alami.",
+      "explanation": "Dalam kata panggilan keluarga ganda seperti 妈妈, suku kata kedua melunak menjadi nada netral.",
+      "vocabId": "m0u01-v01"
+    },
+    {
+      "id": "m0u01-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "prompt": "Pilih balasan yang paling alami dan sopan untuk sapaan ini!",
+      "scenarioContext": "Kamu berpapasan dengan Lina di depan kedai teh pagi.",
+      "register": "neutral",
+      "interlocutorName": "Lina",
+      "interlocutorLine": {
+        "hanzi": "你好！你好吗？",
+        "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+        "meaningId": "Halo! Apa kabar?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "你好！我很好。",
+          "pinyin": "Nǐ hǎo! Wǒ hěn hǎo.",
+          "meaningId": "Halo! Saya sangat baik.",
+          "appropriatenessNote": "Tepat dan ramah untuk menjawab sapaan dan pertanyaan kabar."
+        },
+        {
+          "hanzi": "我卖马。",
+          "pinyin": "Wǒ mài mǎ.",
+          "meaningId": "Saya menjual kuda.",
+          "appropriatenessNote": "Tidak nyambung dengan pertanyaan kabar."
+        },
+        {
+          "hanzi": "骂吗？",
+          "pinyin": "Mà ma?",
+          "meaningId": "Apakah memarahi?",
+          "appropriatenessNote": "Salah nada dan mengubah maksud kalimat menjadi aneh."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Balas salam dulu, lalu beri tahu bahwa kabarmu baik.",
+      "explanation": "Balasan alami untuk 你好吗？ adalah menyapa balik 你好！ lalu menjawab kabar seperti 我很好。",
+      "vocabId": "m0u01-v10"
+    },
+    {
+      "id": "m0u01-ex09",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "prompt": "Radikal manakah yang memberi petunjuk makna 'perempuan' pada karakter 妈?",
+      "targetChar": "妈",
+      "pinyin": "mā",
+      "meaningId": "ibu",
+      "options": [
+        { "radical": "女", "label": "Perempuan", "cue": "Keluarga pihak ibu / relasi" },
+        { "radical": "口", "label": "Mulut", "cue": "Suara / tanya / makan" },
+        { "radical": "马", "label": "Kuda", "cue": "Komponen fonetik (bunyi)" },
+        { "radical": "亻", "label": "Orang", "cue": "Tindakan manusia" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Radikal makna biasanya duduk di sisi kiri karakter.",
+      "explanation": "Pada 妈 (mā), sisi kiri 女 (perempuan) adalah radikal makna, sedangkan sisi kanan 马 hanya penunjuk bunyi 'ma'.",
+      "vocabId": "m0u01-v01"
+    },
+    {
+      "id": "m0u01-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 妈 (ibu) sesuai urutan kiri ke kanan!",
+      "character": "妈",
+      "pinyin": "mā",
+      "meaningId": "ibu",
+      "radical": "女 (Perempuan)",
+      "phoneticComponent": "马 (mǎ)",
+      "mnemonic": "Tulis radikal perempuan (女) di kiri lebih dulu, lalu lengkapi kuda (马) di kanan.",
+      "strokes": 6,
+      "mascotHint": "Selesaikan seluruh 3 goresan 女 sebelum berpindah ke 马.",
+      "explanation": "Aturan urutan goresan: dari kiri ke kanan (女 dulu baru 马).",
+      "vocabId": "m0u01-v01"
+    },
+    {
+      "id": "m0u01-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 马 (kuda) dengan 3 goresan mantap!",
+      "character": "马",
+      "pinyin": "mǎ",
+      "meaningId": "kuda",
+      "radical": "马 (Kuda)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Tiga goresan ringkas yang membentuk tubuh dan kaki kuda.",
+      "strokes": 3,
+      "mascotHint": "Tutup garis horizontal paling akhir dari kiri ke kanan.",
+      "explanation": "Karakter 马 hanya punya 3 goresan dan menjadi kunci bunyi untuk 妈, 吗, dan 骂!",
+      "vocabId": "m0u01-v03"
+    },
+    {
+      "id": "m0u01-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 买 (membeli) dari atas ke bawah!",
+      "character": "买",
+      "pinyin": "mǎi",
+      "meaningId": "membeli",
+      "radical": "头 (Atas)",
+      "phoneticComponent": "Komponen tunggal",
+      "mnemonic": "Tanpa tanda 十 di atas, bayangkan tas belanja yang masih kosong siap diisi.",
+      "strokes": 6,
+      "mascotHint": "Tarik bagian atas (横钩) dulu, dua titik miring, lalu tutup dengan 头.",
+      "explanation": "Ingat beda visualnya: 买 (6 goresan) = membeli, 卖 (8 goresan) = menjual.",
+      "vocabId": "m0u01-v06"
+    },
+    {
+      "id": "m0u01-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 卖 (menjual) dengan tanda 十 di atas!",
+      "character": "卖",
+      "pinyin": "mài",
+      "meaningId": "menjual",
+      "radical": "十 (Sepuluh / Tambah)",
+      "phoneticComponent": "买 (mǎi)",
+      "mnemonic": "Awali dengan 十 (horizontal dulu baru vertikal) di atas 买.",
+      "strokes": 8,
+      "mascotHint": "Goresan mendatar atas selalu mendahului garis tegak.",
+      "explanation": "Aturan mendatar dulu baru tegak berlaku pada komponen 十 di puncak karakter 卖.",
+      "vocabId": "m0u01-v07"
+    },
+    {
+      "id": "m0u01-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-01",
+      "prompt": "Temukan karakter yang salah pada pertanyaan 'Apa kabar?' berikut!",
+      "targetMeaningId": "Apa kabar?",
+      "segments": [
+        { "hanzi": "你", "pinyin": "nǐ" },
+        { "hanzi": "好", "pinyin": "hǎo" },
+        { "hanzi": "妈", "pinyin": "mā" }
+      ],
+      "errorSegmentIndex": 2,
+      "correctionOptions": [
+        { "label": "Ganti ke partikel tanya netral 吗 (ma)", "hanziDisplay": "吗", "pinyinDisplay": "ma" },
+        { "label": "Ganti ke 骂 (mà — memarahi)", "hanziDisplay": "骂", "pinyinDisplay": "mà" },
+        { "label": "Ganti ke 马 (mǎ — kuda)", "hanziDisplay": "马", "pinyinDisplay": "mǎ" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "你好吗？",
+      "correctedSentencePinyin": "nǐ hǎo ma?",
+      "mascotHint": "Karakter untuk partikel tanya punya radikal mulut (口), bukan perempuan (女).",
+      "explanation": "Pertanyaan ya/tidak memakai partikel 吗 (ma) bernada netral, bukan 妈 (mā) yang berarti ibu.",
+      "vocabId": "m0u01-v05"
+    },
+    {
+      "id": "m0u01-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-02",
+      "prompt": "Temukan panduan baca nada yang salah untuk sapaan 你好!",
+      "targetMeaningId": "Pembacaan alami 'nǐ hǎo' (sandhi 3+3)",
+      "segments": [
+        { "hanzi": "你 (nǐ · N3)", "pinyin": "diucapkan berat N3" },
+        { "hanzi": "好 (hǎo · N3)", "pinyin": "diucapkan N3" }
+      ],
+      "errorSegmentIndex": 0,
+      "correctionOptions": [
+        { "label": "Ubah cara baca 你 ke Nada 2 (ní)", "hanziDisplay": "ní hǎo", "pinyinDisplay": "N2 + N3" },
+        { "label": "Ubah cara baca 你 ke Nada 4 (nì)", "hanziDisplay": "nì hǎo", "pinyinDisplay": "N4 + N3" },
+        { "label": "Ubah cara baca 你 ke Nada Netral (ni)", "hanziDisplay": "ni hǎo", "pinyinDisplay": "N0 + N3" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "你好",
+      "correctedSentencePinyin": "dibaca ní hǎo (ejaan kamus: nǐ hǎo)",
+      "mascotHint": "Saat dua Nada 3 berdempetan, suku kata pertama naik ke Nada 2.",
+      "explanation": "Menurut aturan tone sandhi G0-02, N3 + N3 selalu diucapkan menjadi N2 + N3 (ní hǎo).",
+      "vocabId": "m0u01-v10"
+    },
+    {
+      "id": "m0u01-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G0-01",
+      "prompt": "Susun kalimat tanya Mandarin menggunakan partikel nada netral 吗!",
+      "targetMeaningId": "Apakah ibu baik-baik saja?",
+      "spokenText": "妈妈好吗",
+      "spokenPinyin": "māma hǎo ma",
+      "wordBank": [
+        { "id": "t1", "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" },
+        { "id": "t2", "hanzi": "妈妈", "pinyin": "māma", "meaningId": "ibu" },
+        { "id": "t3", "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+        { "id": "t4", "hanzi": "马", "pinyin": "mǎ", "meaningId": "kuda" }
+      ],
+      "correctOrder": ["妈妈", "好", "吗"],
+      "mascotHint": "Urutan Mandarin: Subjek + kata sifat + partikel tanya 吗 di paling akhir.",
+      "explanation": "Cukup tempelkan 吗 (nada netral) di akhir pernyataan 妈妈好 untuk membentuk pertanyaan ya/tidak.",
+      "vocabId": "m0u01-v05"
+    }
+  ],
+  "videoImmersion": {
+    "title": "Sapaan Pagi & Membeli Teh",
+    "settingLabel": "Depan Kedai Teh Bambu",
+    "settingDescription": "Lina menyapa Bao Laoshi di depan kedai teh dan mempraktikkan 4 nada dasar serta sandhi 你好.",
+    "partnerName": "Lina",
+    "partnerRole": "Teman Baru",
+    "durationSeconds": 28,
+    "dialogue": [
+      {
+        "id": "m0u01-d1",
+        "start": 0,
+        "end": 6,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Baru",
+        "hanzi": "你好！妈妈好吗？",
+        "pinyin": "Nǐ hǎo! Māma hǎo ma?",
+        "meaningId": "Halo! Apakah ibu baik-baik saja?",
+        "tokens": [
+          { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo (dibaca ní hǎo)" },
+          { "hanzi": "妈妈", "pinyin": "māma", "meaningId": "ibu" },
+          { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah (nada netral)" }
+        ]
+      },
+      {
+        "id": "m0u01-d2",
+        "start": 6,
+        "end": 13,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "你好！妈妈很好。你买什么？",
+        "pinyin": "Nǐ hǎo! Māma hěn hǎo. Nǐ mǎi shénme?",
+        "meaningId": "Halo! Ibu sangat baik. Kamu membeli apa?",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+          { "hanzi": "妈妈", "pinyin": "māma", "meaningId": "ibu" },
+          { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat baik (hén hǎo)" },
+          { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli (N3)" }
+        ]
+      },
+      {
+        "id": "m0u01-d3",
+        "start": 13,
+        "end": 20,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Baru",
+        "hanzi": "我买茶。你卖茶吗？",
+        "pinyin": "Wǒ mǎi chá. Nǐ mài chá ma?",
+        "meaningId": "Saya membeli teh. Apakah kamu menjual teh?",
+        "tokens": [
+          { "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya" },
+          { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli (N3)" },
+          { "hanzi": "茶", "pinyin": "chá", "meaningId": "teh" },
+          { "hanzi": "卖", "pinyin": "mài", "meaningId": "menjual (N4)" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" }
+        ]
+      },
+      {
+        "id": "m0u01-d4",
+        "start": 20,
+        "end": 28,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "卖！好茶，不骂你哦！",
+        "pinyin": "Mài! Hǎo chá, bú mà nǐ o!",
+        "meaningId": "Jual! Teh enak, tidak memarahimu kok!",
+        "mood": "teacher",
+        "tokens": [
+          { "hanzi": "卖", "pinyin": "mài", "meaningId": "menjual (N4)" },
+          { "hanzi": "好", "pinyin": "hǎo", "meaningId": "bagus / enak" },
+          { "hanzi": "茶", "pinyin": "chá", "meaningId": "teh" },
+          { "hanzi": "骂", "pinyin": "mà", "meaningId": "memarahi (N4)" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "m0u01-cp1",
+        "pauseAtSeconds": 13,
+        "question": "Di baris '妈妈很好', bagaimana aturan nada berlaku pada 你好 dan 很好?",
+        "options": [
+          "Suku kata pertama diangkat menjadi Nada 2 (ní hǎo, hén hǎo)",
+          "Kedua suku kata berubah menjadi Nada 1 datar tinggi",
+          "Suku kata kedua berubah menjadi Nada Netral"
+        ],
+        "correctIndex": 0,
+        "explanation": "Dua Nada 3 berurutan selalu dibaca N2 + N3 (G0-02): ní hǎo dan hén hǎo."
+      },
+      {
+        "id": "m0u01-cp2",
+        "pauseAtSeconds": 20,
+        "question": "Apa perbedaan arti antara 买 (mǎi) dan 卖 (mài) yang baru saja diucapkan Lina?",
+        "options": [
+          "买 (N3) = menjual, 卖 (N4) = membeli",
+          "买 (N3) = membeli, 卖 (N4) = menjual",
+          "Keduanya sama-sama berarti meminjam"
+        ],
+        "correctIndex": 1,
+        "explanation": "买 (mǎi, Nada 3) berarti membeli, sedangkan 卖 (mài, Nada 4) berarti menjual."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-m0-u01",
+      "title": "Misi Roleplay: Sapaan Pertama di Kedai Teh",
+      "settingLabel": "Depan Kedai Teh Bambu",
+      "userRole": "Pembeli yang baru datang",
+      "laoshiRole": "Bao Laoshi (Penjaga kedai teh ramah)",
+      "communicativeGoal": "Menyapa dengan pelafalan sandhi ní hǎo, menanyakan kabar dengan 吗 nada netral, dan memakai 买 (membeli) tanpa tertukar dengan 卖 (menjual).",
+      "register": "neutral",
+      "targetVocabIds": ["m0u01-v01", "m0u01-v05", "m0u01-v06", "m0u01-v07", "m0u01-v10"],
+      "targetGrammarIds": ["G0-01", "G0-02"],
+      "starterPrompt": {
+        "hanzi": "你好！欢迎光临，你买茶吗？",
+        "pinyin": "Nǐ hǎo! Huānyíng guānglín, nǐ mǎi chá ma?",
+        "meaningId": "Halo! Selamat datang, apakah kamu membeli teh?"
+      },
+      "suggestedOpeners": [
+        "你好！你好吗？",
+        "你好！我买茶。",
+        "妈妈好吗？"
+      ],
+      "canDoPassCriteria": [
+        "Menyapa menggunakan 你好 dengan pelafalan sandhi N2+N3 (ní hǎo).",
+        "Memakai partikel tanya 吗 dengan nada netral pendek dan tidak tertukar 妈.",
+        "Mengucapkan 买 (mǎi, N3) dan 卖 (mài, N4) secara jelas sesuai maksud kalimat."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

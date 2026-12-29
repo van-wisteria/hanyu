@@ -1,0 +1,915 @@
+{
+  "unitId": "m0-u06",
+  "unitCode": "Modul 0 · Unit 6",
+  "level": "Pre-A1 · Modul 0",
+  "cefrLevel": "Pre-A1",
+  "hsk3Band": 0,
+  "blockId": "m0-b02",
+  "title": "Anatomi Hanzi & 24 Radikal Produktif",
+  "subtitle": "8 goresan dasar, 7 aturan urutan tulis, dan radikal pembentuk makna",
+  "recommendedMood": "artist",
+  "estimatedMinutes": 16,
+  "baseXpReward": 40,
+  "canDoObjectives": [
+    "Mengenali 24 radikal utama dan mengikuti aturan urutan goresan dasar.",
+    "Menirukan audio pelafalan dengan jeda dan kontur nada yang konsisten."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G0-11",
+    "G0-12"
+  ],
+  "syllablesIntroduced": [
+    "ren",
+    "kou",
+    "xiao",
+    "guo",
+    "mu",
+    "ri",
+    "yue",
+    "shui",
+    "huo",
+    "xin"
+  ],
+  "spiralReviewRatio": 0.25,
+  "spiralSourceUnitIds": [
+    "m0-u01",
+    "m0-u02",
+    "m0-u03",
+    "m0-u05"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: 4 Karakter Tulis Berurutan (人, 口, 小, 国) + 木",
+    "Sesi 2 · Kosakata B: Radikal Alam & Tubuh (日, 月, 水, 火, 心)",
+    "Sesi 3 · Teacher Talk: 8 Goresan Dasar, 7 Aturan Urutan & 24 Radikal Produktif",
+    "Sesi 4 · Latihan Terpadu: 16 Soal (25% Spiral m0-u01–u05)",
+    "Sesi 5 · Dialog Immersion & Roleplay Klub Kaligrafi"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Aturan Urutan Tulis & 4 Karakter Inti",
+      "estimatedMinutes": 3,
+      "vocabIds": ["m0u06-v01", "m0u06-v02", "m0u06-v03", "m0u06-v04", "m0u06-v05"]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Klaster Radikal Alam, Waktu & Emosi",
+      "estimatedMinutes": 3,
+      "vocabIds": ["m0u06-v06", "m0u06-v07", "m0u06-v08", "m0u06-v09", "m0u06-v10"]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: 8 Goresan, 7 Aturan & 24 Radikal Inti",
+      "estimatedMinutes": 3,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 16 Soal (50/30/20 + Spiral)",
+      "estimatedMinutes": 4,
+      "exerciseIds": [
+        "m0u06-ex01", "m0u06-ex02", "m0u06-ex03", "m0u06-ex04",
+        "m0u06-ex05", "m0u06-ex06", "m0u06-ex07", "m0u06-ex08",
+        "m0u06-ex09", "m0u06-ex10", "m0u06-ex11", "m0u06-ex12",
+        "m0u06-ex13", "m0u06-ex14", "m0u06-ex15", "m0u06-ex16"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Dialog Immersion & Roleplay Klub Kaligrafi",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "m0u06-v01",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 (naik)",
+      "meaningId": "orang / manusia (radikal 亻)",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Aturan 2: miring kiri (撇) dulu, baru miring kanan (捺)—seperti dua kaki melangkah.",
+      "strokes": 2,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo (memakai 亻)" },
+        { "hanzi": "他们", "pinyin": "tāmen", "meaningId": "mereka (memakai 亻)" }
+      ],
+      "exampleSentence": {
+        "hanzi": "一个中国人。",
+        "pinyin": "Yí gè Zhōngguó rén.",
+        "meaningId": "Satu orang Tiongkok."
+      }
+    },
+    {
+      "id": "m0u06-v02",
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (rendah)",
+      "meaningId": "mulut (radikal 口)",
+      "radical": "口",
+      "phoneticComponent": "—",
+      "mnemonic": "Aturan 6: garis kiri dulu, belok atas-kanan, lalu tutup bawah terakhir seperti menutup pintu kotak.",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya" },
+        { "hanzi": "吃", "pinyin": "chī", "meaningId": "makan" }
+      ],
+      "commonMistakeNoteId": "口 terdiri dari tepat 3 goresan (bukan 4 kotak terpisah) karena bagian atas dan kanan ditarik dalam satu belokan 折.",
+      "exampleSentence": {
+        "hanzi": "三个口。",
+        "pinyin": "Sān gè kǒu.",
+        "meaningId": "Tiga buah karakter mulut."
+      }
+    },
+    {
+      "id": "m0u06-v03",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (rendah)",
+      "meaningId": "kecil",
+      "radical": "小",
+      "phoneticComponent": "—",
+      "mnemonic": "Aturan 7 (simetris): selesaikan poros tengah berkait (竖钩) dulu, baru titik kiri dan titik kanan.",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "大小", "pinyin": "dàxiǎo", "meaningId": "ukuran (besar-kecil)" },
+        { "hanzi": "小车", "pinyin": "xiǎochē", "meaningId": "mobil kecil" }
+      ],
+      "exampleSentence": {
+        "hanzi": "这个字很小。",
+        "pinyin": "Zhège zì hěn xiǎo.",
+        "meaningId": "Karakter ini sangat kecil."
+      }
+    },
+    {
+      "id": "m0u06-v04",
+      "hanzi": "国",
+      "pinyin": "guó",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 (naik)",
+      "meaningId": "negara",
+      "radical": "囗",
+      "phoneticComponent": "玉",
+      "mnemonic": "Aturan 6: tulis bingkai luar (kiri + atas-kanan), isi 玉 (giok berharga) di tengah, baru tutup garis bawah paling akhir!",
+      "strokes": 8,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "中国", "pinyin": "Zhōngguó", "meaningId": "Tiongkok" },
+        { "hanzi": "国家", "pinyin": "guójiā", "meaningId": "negara" }
+      ],
+      "commonMistakeNoteId": "Jangan pernah menutup garis paling bawah sebelum isi di dalam bingkai selesai ditulis!",
+      "exampleSentence": {
+        "hanzi": "我学中文，想去中国。",
+        "pinyin": "Wǒ xué Zhōngwén, xiǎng qù Zhōngguó.",
+        "meaningId": "Saya belajar Mandarin dan ingin pergi ke Tiongkok."
+      }
+    },
+    {
+      "id": "m0u06-v05",
+      "hanzi": "木",
+      "pinyin": "mù",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (tegas)",
+      "meaningId": "pohon / kayu (radikal 木)",
+      "radical": "木",
+      "phoneticComponent": "—",
+      "mnemonic": "Aturan 1: garis mendatar dahan dulu, baru tegak batang, lalu cabang kiri dan kanan.",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "杯子", "pinyin": "bēizi", "meaningId": "gelas" },
+        { "hanzi": "桌子", "pinyin": "zhuōzi", "meaningId": "meja" }
+      ],
+      "exampleSentence": {
+        "hanzi": "杯子有木。",
+        "pinyin": "Bēizi yǒu mù.",
+        "meaningId": "Karakter gelas memiliki radikal kayu."
+      }
+    },
+    {
+      "id": "m0u06-v06",
+      "hanzi": "日",
+      "pinyin": "rì",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (tegas)",
+      "meaningId": "matahari / hari (radikal 日)",
+      "radical": "日",
+      "phoneticComponent": "—",
+      "mnemonic": "Bentuk matahari berkotak dengan garis tengah—tanda waktu, tanggal, dan cuaca cerah.",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "明天", "pinyin": "míngtiān", "meaningId": "besok" },
+        { "hanzi": "时间", "pinyin": "shíjiān", "meaningId": "waktu" }
+      ],
+      "exampleSentence": {
+        "hanzi": "明天见！",
+        "pinyin": "Míngtiān jiàn!",
+        "meaningId": "Sampai jumpa besok!"
+      }
+    },
+    {
+      "id": "m0u06-v07",
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (tegas)",
+      "meaningId": "bulan / tubuh (radikal 月)",
+      "radical": "月",
+      "phoneticComponent": "—",
+      "mnemonic": "Aturan 5: bingkai sabit bulan ditulis dulu dari luar, baru dua garis di dalamnya.",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "朋友", "pinyin": "péngyou", "meaningId": "teman" },
+        { "hanzi": "星期", "pinyin": "xīngqī", "meaningId": "minggu" }
+      ],
+      "exampleSentence": {
+        "hanzi": "一月很冷。",
+        "pinyin": "Yīyuè hěn lěng.",
+        "meaningId": "Bulan Januari sangat dingin."
+      }
+    },
+    {
+      "id": "m0u06-v08",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (rendah)",
+      "meaningId": "air / cairan (radikal 氵)",
+      "radical": "水",
+      "phoneticComponent": "—",
+      "mnemonic": "Di sisi kiri berubah jadi tiga titik percikan air 氵 seperti pada 汉 (Han/Mandarin) dan 洗 (cuci).",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "汉字", "pinyin": "Hànzì", "meaningId": "karakter Hanzi" },
+        { "hanzi": "喝水", "pinyin": "hē shuǐ", "meaningId": "minum air" }
+      ],
+      "exampleSentence": {
+        "hanzi": "汉有水。",
+        "pinyin": "Hàn yǒu shuǐ.",
+        "meaningId": "Karakter 汉 memiliki radikal air."
+      }
+    },
+    {
+      "id": "m0u06-v09",
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 (rendah)",
+      "meaningId": "api / panas (radikal 灬)",
+      "radical": "火",
+      "phoneticComponent": "—",
+      "mnemonic": "Dua titik percikan api di samping orang; jika di bawah berubah jadi 4 titik bara 灬 (mis. 热 panas).",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "天气热", "pinyin": "tiānqì rè", "meaningId": "cuaca panas" },
+        { "hanzi": "电灯", "pinyin": "diàndēng", "meaningId": "lampu" }
+      ],
+      "exampleSentence": {
+        "hanzi": "今天很热。",
+        "pinyin": "Jīntiān hěn rè.",
+        "meaningId": "Hari ini sangat panas."
+      }
+    },
+    {
+      "id": "m0u06-v10",
+      "hanzi": "心",
+      "pinyin": "xīn",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 (datar)",
+      "meaningId": "hati / emosi (radikal 忄)",
+      "radical": "心",
+      "phoneticComponent": "—",
+      "mnemonic": "Di bawah tetap 心 (想 ingin), di sisi kiri berdiri tegak menjadi 忄 (怕 takut, 忙 sibuk).",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "想", "pinyin": "xiǎng", "meaningId": "ingin / berpikir" },
+        { "hanzi": "忙", "pinyin": "máng", "meaningId": "sibuk" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我很开心。",
+        "pinyin": "Wǒ hěn kāixīn.",
+        "meaningId": "Saya sangat senang."
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Peta Lengkap Anatomi Hanzi: 8 Goresan, 7 Aturan & 24 Radikal",
+    "episodeLabel": "Episode 06 · Penutup Modul 0",
+    "podcastScript": "Selamat! Kamu sudah tiba di unit penutup Modul 0! Hari ini kita tidak lagi menghafal Hanzi seperti gambar acak, melainkan membedah anatomi rahasianya. Semua karakter Mandarin yang jumlahnya ribuan dibangun dari 8 goresan dasar saja: héng (mendatar), shù (tegak), piě (miring kiri), nà (miring kanan), diǎn (titik), tí (naik kanan), zhé (belok siku), dan gōu (kait). Saat menggabungkannya, ada 7 aturan urutan tulis yang wajib kamu patuhi agar tulisanmu rapi dan mudah dikenali: mendatar dulu baru tegak seperti 十, miring kiri baru miring kanan seperti 人, atas ke bawah seperti 三, kiri ke kanan seperti 你, luar ke dalam seperti 月, masuk dulu baru tutup bawah seperti 口 dan 国, serta tengah dulu baru dua sisi untuk bentuk simetris seperti 小. Yang paling seru, kenali 24 radikal paling produktif di poster di bawah ini—mulai dari 人(亻) untuk orang, 口 untuk mulut, 水(氵) untuk air, 心(忄) untuk perasaan, hingga 艹 untuk tumbuhan dan 车 untuk kendaraan. Begitu kamu menguasai 24 keping Lego makna ini, menebak arti karakter baru di HSK 3.0 Level 1 akan terasa jauh lebih mudah dan menyenangkan. Siap lulus Pre-A1?",
+    "durationSeconds": 125,
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "Kunci Membaca & Menulis Hanzi",
+        "headline": "Hanzi bukan hafalan gambar acak — ia tersusun seperti balok Lego!",
+        "subheadline": "Kuasai 8 goresan dasar, 7 aturan urutan tulis, dan 24 radikal inti sebagai fondasi menuju HSK 3.0 Level 1."
+      },
+      {
+        "type": "formula_box",
+        "label": "8 Goresan Dasar Hanzi (G0-11)",
+        "formula": "横 · 竖 · 撇 · 捺 · 点 · 提 · 折 · 钩",
+        "explanation": "Setiap goresan selalu dimulai dengan arah mantap sesuai panah kaligrafi.",
+        "examples": [
+          { "hanzi": "横 一", "pinyin": "héng", "meaningId": "Mendatar kiri → kanan" },
+          { "hanzi": "竖 十", "pinyin": "shù", "meaningId": "Tegak atas → bawah" },
+          { "hanzi": "撇 人", "pinyin": "piě", "meaningId": "Miring turun ke kiri" },
+          { "hanzi": "捺 大", "pinyin": "nà", "meaningId": "Miring turun ke kanan" },
+          { "hanzi": "点 六", "pinyin": "diǎn", "meaningId": "Titik / tetes singkat" },
+          { "hanzi": "提 冰", "pinyin": "tí", "meaningId": "Sentak naik ke kanan" },
+          { "hanzi": "折 口", "pinyin": "zhé", "meaningId": "Belok / siku tanpa angkat" },
+          { "hanzi": "钩 小", "pinyin": "gōu", "meaningId": "Kait kecil tajam di ujung" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "7 Aturan Urutan Tulis Wajib (G0-11)",
+        "formula": "Urutan = Kerapian + Memori Otot",
+        "explanation": "Selalu ikuti tujuh kaidah berikut saat menulis di kanvas Hanzi:",
+        "examples": [
+          { "hanzi": "1. 十", "pinyin": "héng → shù", "meaningId": "Mendatar dulu, baru tegak" },
+          { "hanzi": "2. 人", "pinyin": "piě → nà", "meaningId": "Miring kiri dulu, baru kanan" },
+          { "hanzi": "3. 三", "pinyin": "shàng → xià", "meaningId": "Dari atas ke bawah" },
+          { "hanzi": "4. 你", "pinyin": "zuǒ → yòu", "meaningId": "Dari kiri ke kanan" },
+          { "hanzi": "5. 月", "pinyin": "wài → nèi", "meaningId": "Dari luar ke dalam" },
+          { "hanzi": "6. 国", "pinyin": "jìn → fēng", "meaningId": "Masuk dulu, baru tutup bawah" },
+          { "hanzi": "7. 小", "pinyin": "zhōng → biān", "meaningId": "Tengah dulu, baru kedua sisi" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "24 Radikal Produktif · Bagian 1 (1–12) (G0-12)",
+        "formula": "人 口 女 水 火 木 日 月 手 心 言 土",
+        "explanation": "Kelompok radikal inti untuk manusia, alam dasar, tubuh, dan komunikasi.",
+        "examples": [
+          { "hanzi": "人 (亻)", "pinyin": "rén", "meaningId": "Orang · 你 他" },
+          { "hanzi": "口", "pinyin": "kǒu", "meaningId": "Mulut · 吗 吃" },
+          { "hanzi": "女", "pinyin": "nǚ", "meaningId": "Perempuan · 妈 好" },
+          { "hanzi": "水 (氵)", "pinyin": "shuǐ", "meaningId": "Air · 汉 洗" },
+          { "hanzi": "火 (灬)", "pinyin": "huǒ", "meaningId": "Api / panas · 热 灯" },
+          { "hanzi": "木", "pinyin": "mù", "meaningId": "Pohon / kayu · 杯 桌" },
+          { "hanzi": "日", "pinyin": "rì", "meaningId": "Matahari / hari · 明 时" },
+          { "hanzi": "月", "pinyin": "yuè", "meaningId": "Bulan / tubuh · 期 朋" },
+          { "hanzi": "手 (扌)", "pinyin": "shǒu", "meaningId": "Tangan · 打 找" },
+          { "hanzi": "心 (忄)", "pinyin": "xīn", "meaningId": "Hati / emosi · 想 忙" },
+          { "hanzi": "言 (讠)", "pinyin": "yán", "meaningId": "Ucapan · 说 谢" },
+          { "hanzi": "土", "pinyin": "tǔ", "meaningId": "Tanah / tempat · 地 坐" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "24 Radikal Produktif · Bagian 2 (13–24) (G0-12)",
+        "formula": "子 门 宀 辶 目 足 金 食 草 衣 车 雨",
+        "explanation": "Kelompok radikal untuk tempat, aktivitas, makanan, benda harian, dan cuaca.",
+        "examples": [
+          { "hanzi": "子", "pinyin": "zǐ", "meaningId": "Anak / belajar · 学 字" },
+          { "hanzi": "门", "pinyin": "mén", "meaningId": "Pintu · 问 开" },
+          { "hanzi": "宀", "pinyin": "mián", "meaningId": "Atap / rumah · 家 安" },
+          { "hanzi": "辶", "pinyin": "chuò", "meaningId": "Berjalan / rute · 这 远" },
+          { "hanzi": "目", "pinyin": "mù", "meaningId": "Mata · 看 睡" },
+          { "hanzi": "足", "pinyin": "zú", "meaningId": "Kaki / langkah · 跑 路" },
+          { "hanzi": "金 (钅)", "pinyin": "jīn", "meaningId": "Logam / uang · 钱 银" },
+          { "hanzi": "食 (饣)", "pinyin": "shí", "meaningId": "Makanan · 饭 饿" },
+          { "hanzi": "草 (艹)", "pinyin": "cǎo", "meaningId": "Tumbuhan · 茶 菜" },
+          { "hanzi": "衣 (衤)", "pinyin": "yī", "meaningId": "Pakaian · 衣 裤" },
+          { "hanzi": "车", "pinyin": "chē", "meaningId": "Kendaraan · 车 轻" },
+          { "hanzi": "雨", "pinyin": "yǔ", "meaningId": "Hujan / cuaca · 雨 雪" }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Menutup Kotak Terlalu Cepat",
+        "wrongExample": "国 ditutup garis bawah sebelum 玉 ditulis",
+        "wrongPinyin": "salah urutan",
+        "rightExample": "Bingkai → Isi (玉) → Tutup Bawah",
+        "rightPinyin": "aturan ke-6",
+        "correction": "Selalu isi bagian dalam karakter kotak seperti 国, 回, dan 日 sebelum menarik garis penutup paling bawah!"
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Budi kagum bisa menebak arti karakter baru dari radikalnya",
+        "lines": [
+          { "speaker": "A", "speakerName": "Budi", "hanzi": "这个字有水，是饮料吗？", "pinyin": "Zhège zì yǒu shuǐ, shì yǐnliào ma?", "meaningId": "Karakter ini punya radikal air, apakah itu minuman?" },
+          { "speaker": "B", "speakerName": "Bao Laoshi", "hanzi": "对！你的观察很好！", "pinyin": "Duì! Nǐ de guānchá hěn hǎo!", "meaningId": "Betul! Pengamatanmu bagus sekali!" }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "m0u06-ex01",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan nama radikal ini. Apa artinya dalam bahasa Indonesia?",
+      "spokenText": "水",
+      "spokenPinyin": "shuǐ",
+      "options": [
+        { "label": "Air / cairan (radikal 氵)", "sublabel": "shuǐ" },
+        { "label": "Api / panas (radikal 灬)", "sublabel": "huǒ" },
+        { "label": "Pohon / kayu (radikal 木)", "sublabel": "mù" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Bunyinya diawali retrofleks sh lalu diftong ui.",
+      "explanation": "水 (shuǐ) berarti air/cairan dan sering muncul di sisi kiri sebagai tiga titik 氵.",
+      "vocabId": "m0u06-v08"
+    },
+    {
+      "id": "m0u06-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan dengan teliti! Mana yang diucapkan: 日 (matahari/hari) atau 月 (bulan)?",
+      "spokenText": "月",
+      "spokenPinyin": "yuè",
+      "contrastLabel": "rì vs yuè",
+      "pairOptions": [
+        { "hanzi": "日", "pinyin": "rì", "meaningId": "matahari / hari" },
+        { "hanzi": "月", "pinyin": "yuè", "meaningId": "bulan / tubuh" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Bibir membulat pada bunyi 'yuè' (vokal ü + e).",
+      "explanation": "月 (yuè) memiliki vokal bulat üe, kontras dengan 日 (rì) yang memakai vokal dengung retrofleks.",
+      "vocabId": "m0u06-v07"
+    },
+    {
+      "id": "m0u06-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-05",
+      "prompt": "Ulasan spiral angka s vs sh! Pilih karakter yang terdengar pada audio.",
+      "spokenText": "四",
+      "spokenPinyin": "sì",
+      "contrastLabel": "s vs sh (retrofleks)",
+      "pairOptions": [
+        { "hanzi": "四", "pinyin": "sì", "meaningId": "empat" },
+        { "hanzi": "十", "pinyin": "shí", "meaningId": "sepuluh" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Bunyi s datar di depan gigi + Nada 4 jatuh.",
+      "explanation": "四 (sì) memakai s dental datar dan Nada 4, berbeda dengan 十 (shí) yang retrofleks dan Nada 2."
+    },
+    {
+      "id": "m0u06-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-09",
+      "prompt": "Ulasan spiral sandhi 不! Dengarkan apakah 不 terdengar Nada 4 atau Nada 2.",
+      "spokenText": "不去",
+      "spokenPinyin": "bú qù",
+      "contrastLabel": "bù vs bú (sandhi)",
+      "pairOptions": [
+        { "hanzi": "不好", "pinyin": "bù hǎo", "meaningId": "tidak baik" },
+        { "hanzi": "不去", "pinyin": "bú qù", "meaningId": "tidak pergi" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "去 adalah Nada 4 sehingga 不 otomatis naik ke bú.",
+      "explanation": "不去 dilafalkan bú qù (N2+N4) mengikuti aturan sandhi 不 sebelum Nada 4."
+    },
+    {
+      "id": "m0u06-ex05",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "Ulasan spiral kosakata dasar! Dengarkan frasa ini dan pilih artinya.",
+      "spokenText": "大车",
+      "spokenPinyin": "dà chē",
+      "options": [
+        { "label": "Kendaraan / mobil besar", "sublabel": "dà chē" },
+        { "label": "Pohon kecil", "sublabel": "xiǎo mù" },
+        { "label": "Air panas", "sublabel": "rè shuǐ" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Perhatikan bunyi d tanpa aspirasi + Nada 4 pada dà.",
+      "explanation": "大车 (dà chē) menggabungkan 大 (besar) dan radikal kendaraan 车 (chē)."
+    },
+    {
+      "id": "m0u06-ex06",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-11",
+      "prompt": "Tirukan kalimat penutup Modul 0 ini dengan ritme santai dan jelas!",
+      "targetHanzi": "这个字很小，我学会了！",
+      "targetPinyin": "Zhège zì hěn xiǎo, wǒ xuéhuì le!",
+      "meaningId": "Karakter ini sangat kecil, saya sudah menguasainya!",
+      "prosodyFocus": "Tekan retrofleks zh pada zhège, desis z pada zì, dan jaga vokal bulat pada xué.",
+      "stressTokens": ["这个字", "很小", "学会"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Berikan jeda singkat di koma sebelum bagian kedua.",
+      "explanation": "Latihan penutup ini menggabungkan z/zh, vokal ü pada xué, dan sandhi kecil pada kata harian."
+    },
+    {
+      "id": "m0u06-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-01",
+      "prompt": "Ulasan spiral 4 nada! Tirukan kalimat sederhana tentang keluarga dan huruf.",
+      "targetHanzi": "妈妈看汉字，爸爸喝水。",
+      "targetPinyin": "Māma kàn Hànzì, bàba hē shuǐ.",
+      "meaningId": "Ibu melihat Hanzi, Ayah minum air.",
+      "prosodyFocus": "Jaga Nada 1 datar māma, Nada 4 tegas kàn Hànzì, dan Nada 3 rendah pada shuǐ.",
+      "stressTokens": ["妈妈", "汉字", "喝水"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan lupa vokal e Mandarin pada 喝 (hē).",
+      "explanation": "Kalimat ini merangkum nada utama Modul 0 sekaligus dua radikal penting: 水 (氵) di 汉 dan 水."
+    },
+    {
+      "id": "m0u06-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-12",
+      "prompt": "Temanmu menunjuk karakter 洗 (mencuci) yang punya 氵 di kiri. Pilih tanggapan paling tepat!",
+      "scenarioContext": "Di kelas klub kaligrafi bersama Bao Laoshi.",
+      "register": "spoken",
+      "interlocutorName": "Budi",
+      "interlocutorLine": {
+        "hanzi": "这个字有水，它是什么意思？",
+        "pinyin": "Zhège zì yǒu shuǐ, tā shì shénme yìsi?",
+        "meaningId": "Karakter ini punya radikal air, kira-kira artinya apa ya?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "有水，可能跟洗或饮料有关！",
+          "pinyin": "Yǒu shuǐ, kěnéng gēn xǐ huò yǐnliào yǒuguān!",
+          "meaningId": "Ada radikal air, kemungkinan berhubungan dengan mencuci atau minuman!",
+          "appropriatenessNote": "Tepat! Menggunakan petunjuk radikal semantik dengan cerdas."
+        },
+        {
+          "hanzi": "那是车，跟汽车有关。",
+          "pinyin": "Nà shì chē, gēn qìchē yǒuguān.",
+          "meaningId": "Itu radikal kendaraan, berhubungan dengan mobil.",
+          "appropriatenessNote": "Salah radikal—氵 berarti air, bukan kendaraan."
+        },
+        {
+          "hanzi": "不去买茶。",
+          "pinyin": "Bú qù mǎi chá.",
+          "meaningId": "Tidak pergi membeli teh.",
+          "appropriatenessNote": "Tidak menjawab pertanyaan tentang arti radikal."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Ingat tiga titik 氵 selalu mengisyaratkan air atau cairan.",
+      "explanation": "Mengaitkan radikal 氵 dengan makna air/mencuci adalah strategi utama membaca Hanzi tanpa menghafal buta."
+    },
+    {
+      "id": "m0u06-ex09",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "grammarId": "G0-11",
+      "prompt": "Latihan tulis 1/4 (Aturan 2): tuliskan 人 — miring kiri dulu, baru miring kanan!",
+      "character": "人",
+      "pinyin": "rén",
+      "meaningId": "orang / manusia",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Goresan 撇 (kiri) menopang terlebih dahulu, lalu 捺 (kanan) melangkah mantap.",
+      "strokes": 2,
+      "mascotHint": "Mulai dari puncak tengah, turun ke kiri dulu, baru angkat pena untuk miring ke kanan.",
+      "explanation": "人 (rén) terdiri dari 2 goresan dasar dan memiliki bentuk varian radikal 亻 di puluhan karakter harian.",
+      "vocabId": "m0u06-v01"
+    },
+    {
+      "id": "m0u06-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "grammarId": "G0-11",
+      "prompt": "Latihan tulis 2/4 (Aturan 6): tuliskan 口 (mulut) dalam tepat 3 goresan!",
+      "character": "口",
+      "pinyin": "kǒu",
+      "meaningId": "mulut",
+      "radical": "口",
+      "phoneticComponent": "—",
+      "mnemonic": "Garis kiri tegak, belok atas-kanan sekaligus (折), terakhir tutup garis bawah.",
+      "strokes": 3,
+      "mascotHint": "Jangan pisah garis atas dan kanan—keduanya adalah satu goresan belok.",
+      "explanation": "口 (kǒu) terdiri dari 3 goresan dan merupakan radikal utama untuk kata makan, bicara, dan bertanya.",
+      "vocabId": "m0u06-v02"
+    },
+    {
+      "id": "m0u06-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "grammarId": "G0-11",
+      "prompt": "Latihan tulis 3/4 (Aturan 7): tuliskan 小 (kecil) mulai dari poros tengah!",
+      "character": "小",
+      "pinyin": "xiǎo",
+      "meaningId": "kecil",
+      "radical": "小",
+      "phoneticComponent": "—",
+      "mnemonic": "Tarik garis tegak berkait di tengah (竖钩) dulu, baru sayap titik kiri dan kanan.",
+      "strokes": 3,
+      "mascotHint": "Ingat aturan simetri: tengah dulu baru kedua sisi.",
+      "explanation": "小 (xiǎo) terdiri dari 3 goresan dan mempraktikkan aturan simetri serta goresan kait 钩.",
+      "vocabId": "m0u06-v03"
+    },
+    {
+      "id": "m0u06-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "grammarId": "G0-11",
+      "prompt": "Latihan tulis 4/4 (Aturan 6): tuliskan 国 (negara) — bingkai luar, isi 玉, lalu tutup bawah!",
+      "character": "国",
+      "pinyin": "guó",
+      "meaningId": "negara",
+      "radical": "囗",
+      "phoneticComponent": "玉",
+      "mnemonic": "Tutup kotak paling akhir! Ibarat menaruh giok 玉 berharga di dalam negara, lalu menutup gerbangnya.",
+      "strokes": 8,
+      "mascotHint": "Selesaikan seluruh isi bagian tengah (玉) sebelum menarik garis horizontal paling bawah.",
+      "explanation": "国 (guó) memiliki tepat 8 goresan dan merupakan contoh terbaik aturan 'masuk dulu, baru tutup bawah'.",
+      "vocabId": "m0u06-v04"
+    },
+    {
+      "id": "m0u06-ex13",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "grammarId": "G0-12",
+      "prompt": "Dari 24 radikal produktif, radikal mana yang memberi petunjuk makna 'makanan / lapar' pada karakter 饿 (lapar)?",
+      "targetChar": "饿",
+      "pinyin": "è",
+      "meaningId": "lapar",
+      "options": [
+        { "radical": "饣", "label": "Shízìpáng", "cue": "Makanan / makan (varian 食)" },
+        { "radical": "钅", "label": "Jīnzìpáng", "cue": "Logam / uang (varian 金)" },
+        { "radical": "衤", "label": "Yīzìpáng", "cue": "Pakaian (varian 衣)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Rasa lapar erat kaitannya dengan makanan!",
+      "explanation": "Radikal 饣 (varian samping dari 食, makanan) muncul pada 饭 (nasi) dan 饿 (lapar)."
+    },
+    {
+      "id": "m0u06-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-11",
+      "prompt": "Temukan pernyataan urutan goresan yang SALAH untuk karakter 国!",
+      "targetMeaningId": "Urutan tulis 国 yang benar",
+      "segments": [
+        { "hanzi": "1. Bingkai luar", "pinyin": "kiri & atas-kanan" },
+        { "hanzi": "2. Tutup bawah dulu", "pinyin": "salah!" },
+        { "hanzi": "3. Isi 玉 di tengah", "pinyin": "giok" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Isi bagian tengah (玉) dulu baru tutup bawah", "hanziDisplay": "玉 → 一", "pinyinDisplay": "masuk dulu, lalu tutup" },
+        { "label": "Tulis garis bawah paling pertama", "hanziDisplay": "一", "pinyinDisplay": "salah urutan" },
+        { "label": "Hapus isi tengah", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "国: Bingkai → 玉 → Tutup",
+      "correctedSentencePinyin": "wài → nèi → fēng",
+      "mascotHint": "Ingat aturan ke-6: jangan kunci ruangan sebelum barangnya masuk!",
+      "explanation": "Karakter berbingkai penuh seperti 国, 回, dan 日 wajib diisi dulu sebelum ditutup di bagian bawah."
+    },
+    {
+      "id": "m0u06-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-12",
+      "prompt": "Temukan pasangan radikal dan maknanya yang KELIRU!",
+      "targetMeaningId": "Identifikasi pasangan radikal yang benar",
+      "segments": [
+        { "hanzi": "氵 = air", "pinyin": "shuǐ" },
+        { "hanzi": "艹 = logam/uang", "pinyin": "salah!" },
+        { "hanzi": "讠 = ucapan", "pinyin": "yán" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "艹 = rumput / tumbuhan (草)", "hanziDisplay": "艹 = tumbuhan", "pinyinDisplay": "cǎo" },
+        { "label": "艹 = hujan / cuaca (雨)", "hanziDisplay": "艹 = hujan", "pinyinDisplay": "yǔ" },
+        { "label": "Hapus 艹", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "艹 = 草 (rumput/tumbuhan)",
+      "correctedSentencePinyin": "cǎozìtóu",
+      "mascotHint": "Logam/uang memakai radikal 钅 (金), bukan atap dua tunas 艹.",
+      "explanation": "艹 (cǎozìtóu) menandakan tumbuhan seperti 茶 (teh) dan 菜 (sayur), sedangkan logam/uang memakai 钅 (金)."
+    },
+    {
+      "id": "m0u06-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G0-11",
+      "prompt": "Susun urutan yang benar untuk karakter berbingkai tertutup penuh (Aturan ke-6)!",
+      "targetMeaningId": "Bingkai kiri-atas → Isi tengah → Tutup garis bawah",
+      "spokenText": "先外，后里，再封口。",
+      "spokenPinyin": "Xiān wài, hòu lǐ, zài fēng kǒu.",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "先外", "pinyin": "xiān wài", "meaningId": "luar dulu" },
+        { "id": "wb-2", "hanzi": "后里", "pinyin": "hòu lǐ", "meaningId": "lalu dalam" },
+        { "id": "wb-3", "hanzi": "再封口", "pinyin": "zài fēng kǒu", "meaningId": "baru tutup" }
+      ],
+      "correctOrder": ["先外", "后里", "再封口"],
+      "mascotHint": "Mulai dari 外 (luar), masuk 里 (dalam), terakhir 封口 (tutup).",
+      "explanation": "Mantra kaligrafi Tiongkok: 先外，后里，再封口 — kunci menulis rapi setiap karakter berbingkai penuh seperti 国 dan 日."
+    }
+  ],
+  "videoImmersion": {
+    "title": "Klub Kaligrafi Pertama Bao Laoshi",
+    "settingLabel": "Studio Bambu · Meja Tinta",
+    "settingDescription": "Budi dan Bao Laoshi membedah karakter 国 serta bermain tebak makna memakai 24 radikal inti.",
+    "partnerName": "Budi",
+    "partnerRole": "Teman Belajar",
+    "durationSeconds": 40,
+    "dialogue": [
+      {
+        "id": "m0u06-d1",
+        "start": 0,
+        "end": 10,
+        "speaker": "A",
+        "speakerName": "Budi",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "老师，国字怎么写？",
+        "pinyin": "Lǎoshī, guó zì zěnme xiě?",
+        "meaningId": "Guru, bagaimana cara menulis karakter 国?",
+        "tokens": [
+          { "hanzi": "老师", "pinyin": "lǎoshī", "meaningId": "guru" },
+          { "hanzi": "国", "pinyin": "guó", "meaningId": "negara" },
+          { "hanzi": "怎么写", "pinyin": "zěnme xiě", "meaningId": "bagaimana menulis" }
+        ]
+      },
+      {
+        "id": "m0u06-d2",
+        "start": 10,
+        "end": 20,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "先外，后里，再封口！",
+        "pinyin": "Xiān wài, hòu lǐ, zài fēng kǒu!",
+        "meaningId": "Tulis bingkai luar dulu, lalu isi dalam, baru tutup bawah!",
+        "mood": "artist",
+        "tokens": [
+          { "hanzi": "先外", "pinyin": "xiān wài", "meaningId": "luar dulu" },
+          { "hanzi": "后里", "pinyin": "hòu lǐ", "meaningId": "lalu dalam" },
+          { "hanzi": "再封口", "pinyin": "zài fēng kǒu", "meaningId": "baru tutup" }
+        ]
+      },
+      {
+        "id": "m0u06-d3",
+        "start": 20,
+        "end": 30,
+        "speaker": "A",
+        "speakerName": "Budi",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "明白了！有水是饮料，有心是感情！",
+        "pinyin": "Míngbai le! Yǒu shuǐ shì yǐnliào, yǒu xīn shì gǎnqíng!",
+        "meaningId": "Mengerti! Ada radikal air terkait minuman, ada radikal hati terkait perasaan!",
+        "tokens": [
+          { "hanzi": "明白了", "pinyin": "míngbai le", "meaningId": "mengerti" },
+          { "hanzi": "有水", "pinyin": "yǒu shuǐ", "meaningId": "ada air" },
+          { "hanzi": "有心", "pinyin": "yǒu xīn", "meaningId": "ada hati" }
+        ]
+      },
+      {
+        "id": "m0u06-d4",
+        "start": 30,
+        "end": 40,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "太棒了！你准备好去HSK一级了！",
+        "pinyin": "Tài bàng le! Nǐ zhǔnbèi hǎo qù HSK yī jí le!",
+        "meaningId": "Luar biasa! Kamu sudah siap menuju HSK 3.0 Level 1!",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "太棒了", "pinyin": "tài bàng le", "meaningId": "luar biasa" },
+          { "hanzi": "准备好", "pinyin": "zhǔnbèi hǎo", "meaningId": "sudah siap" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "m0u06-vc1",
+        "pauseAtSeconds": 18,
+        "question": "Apa urutan tulis benar untuk karakter 国 menurut Bao Laoshi?",
+        "options": [
+          "Bingkai luar dulu, isi 玉 di dalam, baru tutup garis bawah.",
+          "Tutup kotak bawah dulu, baru isi tengah.",
+          "Tulis dari kanan bawah ke kiri atas."
+        ],
+        "correctIndex": 0,
+        "explanation": "先外，后里，再封口: luar dulu, dalam kemudian, tutup paling akhir!"
+      },
+      {
+        "id": "m0u06-vc2",
+        "pauseAtSeconds": 30,
+        "question": "Kalau menemukan karakter baru dengan radikal 心 atau 忄, makna dasarnya kemungkinan berkaitan dengan...",
+        "options": [
+          "Perasaan, emosi, atau pikiran",
+          "Kendaraan dan transportasi",
+          "Logam atau uang"
+        ],
+        "correctIndex": 0,
+        "explanation": "Radikal 心 / 忄 selalu memberi petunjuk semantik seputar hati, emosi, atau sikap batin."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-m0-u06",
+      "title": "Tantangan Detektif Radikal & Urutan Tulis",
+      "settingLabel": "Studio Kaligrafi Bao Laoshi",
+      "userRole": "Detektif Hanzi pemula",
+      "laoshiRole": "Bao Laoshi",
+      "communicativeGoal": "Jelaskan fungsi minimal 2 radikal pilihanmu (mis. 氵, 艹, 忄, 亻, 口) dan aturan urutan tulis karakter kotak 国 kepada Bao Laoshi.",
+      "register": "neutral",
+      "targetVocabIds": ["m0u06-v01", "m0u06-v02", "m0u06-v04", "m0u06-v08", "m0u06-v10"],
+      "targetGrammarIds": ["G0-11", "G0-12"],
+      "starterPrompt": {
+        "hanzi": "你好！如果一个字有水(氵)和口，你觉得它是什么意思？",
+        "pinyin": "Nǐ hǎo! Rúguǒ yí gè zì yǒu shuǐ (氵) hé kǒu, nǐ juéde tā shì shénme yìsi?",
+        "meaningId": "Halo! Kalau suatu karakter punya radikal air dan mulut, menurutmu artinya apa?"
+      },
+      "suggestedOpeners": [
+        "我觉得跟喝水有关！",
+        "国要先外，后里，再封口。",
+        "有心(忄)是跟感情有关。"
+      ],
+      "canDoPassCriteria": [
+        "Menyebutkan kaitan makna minimal 2 radikal dari daftar 24 radikal inti.",
+        "Menjelaskan urutan tulis karakter berbingkai penuh (luar → dalam → tutup).",
+        "Menyelesaikan minimal 3 giliran percakapan dengan Bao Laoshi."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

@@ -1,0 +1,894 @@
+{
+  "unitId": "m0-u02",
+  "unitCode": "Modul 0 · Unit 2",
+  "level": "Pre-A1 · Modul 0",
+  "cefrLevel": "Pre-A1",
+  "hsk3Band": 0,
+  "blockId": "m0-b01",
+  "title": "Konsonan Aspirasi b/p, d/t, g/k",
+  "subtitle": "Hilangkan kebiasaan Indonesia melafalkan b/d/g bersuara berat",
+  "recommendedMood": "teacher",
+  "estimatedMinutes": 16,
+  "baseXpReward": 40,
+  "canDoObjectives": [
+    "Mengucapkan pasangan bunyi aspirasi dan non-aspirasi dengan hembusan tepat.",
+    "Menirukan audio pelafalan dengan jeda dan kontur nada yang konsisten."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G0-03",
+    "G0-04"
+  ],
+  "syllablesIntroduced": [
+    "ba",
+    "pa",
+    "da",
+    "ta",
+    "ge",
+    "ke",
+    "he"
+  ],
+  "spiralReviewRatio": 0.25,
+  "spiralSourceUnitIds": [
+    "m0-u01"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Kontras b/p (八/趴, 爸/怕) & 大",
+    "Sesi 2 · Kosakata B: Kontras d/t & g/k (踏/他, 哥/科, 喝)",
+    "Sesi 3 · Teacher Talk: Tes Tisu b/p, d/t, g/k & Jembatan z/zh",
+    "Sesi 4 · Latihan Terpadu: 16 Soal (25% Spiral m0-u01)",
+    "Sesi 5 · Dialog Immersion & Roleplay Bertemu Keluarga"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Kontras b/p (八/趴, 爸/怕) & 大",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u02-v01",
+        "m0u02-v02",
+        "m0u02-v03",
+        "m0u02-v04",
+        "m0u02-v05"
+      ]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Kontras d/t & g/k (踏/他, 哥/科, 喝)",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u02-v06",
+        "m0u02-v07",
+        "m0u02-v08",
+        "m0u02-v09",
+        "m0u02-v10"
+      ]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: Tes Tisu Aspirasi & Pratinjau z/zh",
+      "estimatedMinutes": 3,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 16 Soal (25% Spiral)",
+      "estimatedMinutes": 4,
+      "exerciseIds": [
+        "m0u02-ex01",
+        "m0u02-ex02",
+        "m0u02-ex03",
+        "m0u02-ex04",
+        "m0u02-ex05",
+        "m0u02-ex06",
+        "m0u02-ex07",
+        "m0u02-ex08",
+        "m0u02-ex09",
+        "m0u02-ex10",
+        "m0u02-ex11",
+        "m0u02-ex12",
+        "m0u02-ex13",
+        "m0u02-ex14",
+        "m0u02-ex15",
+        "m0u02-ex16"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Dialog Keluarga & Roleplay Can-Do",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "m0u02-v01",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Non-Aspirasi (b)",
+      "meaningId": "delapan",
+      "radical": "八 (Delapan / Terpisah)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Dua garis miring terbuka seperti tangan membagi menjadi delapan bagian. Bunyi 'b' lembut tanpa hembusan.",
+      "strokes": 2,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "num",
+      "collocations": [
+        { "hanzi": "八个", "pinyin": "bā gè", "meaningId": "delapan buah" },
+        { "hanzi": "八月", "pinyin": "bā yuè", "meaningId": "bulan Agustus" }
+      ],
+      "commonMistakeNoteId": "Bukan 'b' bergetar berat Indonesia; dekatkan ke 'p' lembut tanpa meniup udara.",
+      "exampleSentence": {
+        "hanzi": "八个人。",
+        "pinyin": "Bā gè rén.",
+        "meaningId": "Delapan orang."
+      }
+    },
+    {
+      "id": "m0u02-v02",
+      "hanzi": "趴",
+      "pinyin": "pā",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Aspirasi Kuat (p)",
+      "meaningId": "tengkurap",
+      "radical": "足 (Kaki)",
+      "phoneticComponent": "八 (bā — petunjuk bunyi)",
+      "mnemonic": "Radikal kaki (足) di kiri + 八 di kanan. Bunyi 'p' wajib meniup tisu tipis di depan mulut!",
+      "strokes": 9,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "趴下", "pinyin": "pāxià", "meaningId": "menunduk / tiarap" },
+        { "hanzi": "趴在桌上", "pinyin": "pā zài zhuō shàng", "meaningId": "telungkup di meja" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他趴下。",
+        "pinyin": "Tā pāxià.",
+        "meaningId": "Dia tengkurap / menunduk."
+      }
+    },
+    {
+      "id": "m0u02-v03",
+      "hanzi": "爸",
+      "pinyin": "bà",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Non-Aspirasi (b)",
+      "meaningId": "ayah",
+      "radical": "父 (Ayah)",
+      "phoneticComponent": "巴 (bā — penunjuk bunyi)",
+      "mnemonic": "Atap radikal ayah (父) di atas 巴. Ucapkan 'b' lembut tanpa ledakan angin, lalu jatuhkan Nada 4 cepat.",
+      "strokes": 8,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "爸爸", "pinyin": "bàba", "meaningId": "ayah / papa" },
+        { "hanzi": "爸爸好", "pinyin": "bàba hǎo", "meaningId": "halo ayah" }
+      ],
+      "commonMistakeNoteId": "Bandingkan 爸 (bà = ayah, tanpa hembusan) vs 怕 (pà = takut, berhembus kuat).",
+      "exampleSentence": {
+        "hanzi": "爸爸很好。",
+        "pinyin": "Bàba hěn hǎo.",
+        "meaningId": "Ayah sangat baik."
+      }
+    },
+    {
+      "id": "m0u02-v04",
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Aspirasi Kuat (p)",
+      "meaningId": "takut",
+      "radical": "忄 (Hati / Emosi)",
+      "phoneticComponent": "白 (bái — penunjuk bunyi)",
+      "mnemonic": "Hati (忄) terasa pucat putih (白) — rasanya TAKUT! Hembuskan napas kuat pada 'p' seperti terkesiap.",
+      "strokes": 8,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v/adj",
+      "collocations": [
+        { "hanzi": "害怕", "pinyin": "hàipà", "meaningId": "merasa takut" },
+        { "hanzi": "别怕", "pinyin": "bié pà", "meaningId": "jangan takut" }
+      ],
+      "exampleSentence": {
+        "hanzi": "别怕！",
+        "pinyin": "Bié pà!",
+        "meaningId": "Jangan takut!"
+      }
+    },
+    {
+      "id": "m0u02-v05",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Non-Aspirasi (d)",
+      "meaningId": "besar",
+      "radical": "大 (Besar)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Bentuk orang (人) yang merentangkan kedua lengan selebar-lebarnya: BESAR!",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "大哥", "pinyin": "dàgē", "meaningId": "kakak laki-laki tertua" },
+        { "hanzi": "很大", "pinyin": "hěn dà", "meaningId": "sangat besar" }
+      ],
+      "commonMistakeNoteId": "Ucapkan 'd' Mandarin lebih dekat ke 't' ringan tanpa hembusan udara.",
+      "exampleSentence": {
+        "hanzi": "大马。",
+        "pinyin": "Dà mǎ.",
+        "meaningId": "Kuda besar."
+      }
+    },
+    {
+      "id": "m0u02-v06",
+      "hanzi": "踏",
+      "pinyin": "tà",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Aspirasi Kuat (t)",
+      "meaningId": "menginjak / melangkah",
+      "radical": "足 (Kaki)",
+      "phoneticComponent": "沓 (tà)",
+      "mnemonic": "Kaki (足) melangkah menginjak tanah — hembuskan 't' dengan semburan udara jelas.",
+      "strokes": 15,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "踏步", "pinyin": "tàbù", "meaningId": "berbaris di tempat" },
+        { "hanzi": "踏青", "pinyin": "tàqīng", "meaningId": "jalan-jalan musim semi" }
+      ],
+      "exampleSentence": {
+        "hanzi": "踏一步。",
+        "pinyin": "Tà yí bù.",
+        "meaningId": "Melangkah satu langkah."
+      }
+    },
+    {
+      "id": "m0u02-v07",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Aspirasi Kuat (t)",
+      "meaningId": "dia (laki-laki)",
+      "radical": "亻 (Orang)",
+      "phoneticComponent": "也 (yě)",
+      "mnemonic": "Orang berdiri (亻) di samping 也. Bedakan bunyi 't' berhembus kuat dari 'd' non-aspirasi.",
+      "strokes": 5,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "他好", "pinyin": "tā hǎo", "meaningId": "dia baik" },
+        { "hanzi": "他们", "pinyin": "tāmen", "meaningId": "mereka" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他是我大哥。",
+        "pinyin": "Tā shì wǒ dàgē.",
+        "meaningId": "Dia adalah kakak laki-laki saya."
+      }
+    },
+    {
+      "id": "m0u02-v08",
+      "hanzi": "哥",
+      "pinyin": "gē",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Non-Aspirasi (g)",
+      "meaningId": "kakak laki-laki",
+      "radical": "口 (Mulut)",
+      "phoneticComponent": "可 × 2 (tumpuk atas-bawah)",
+      "mnemonic": "Dua mulut (可) bertumpuk: kakak laki-laki yang suka bercerita dan memberi semangat. Bunyi 'g' lembut tanpa hembusan.",
+      "strokes": 10,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "哥哥", "pinyin": "gēge", "meaningId": "kakak laki-laki" },
+        { "hanzi": "大哥", "pinyin": "dàgē", "meaningId": "abang tertua" }
+      ],
+      "commonMistakeNoteId": "Bandingkan 哥 (gē, non-aspirasi) vs 科 (kē, aspirasi kuat).",
+      "exampleSentence": {
+        "hanzi": "哥哥好吗？",
+        "pinyin": "Gēge hǎo ma?",
+        "meaningId": "Apakah kakak laki-laki baik-baik saja?"
+      }
+    },
+    {
+      "id": "m0u02-v09",
+      "hanzi": "科",
+      "pinyin": "kē",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Aspirasi Kuat (k)",
+      "meaningId": "jurusan / ilmu",
+      "radical": "禾 (Padi / Tanaman)",
+      "phoneticComponent": "斗 (dǒu — takaran)",
+      "mnemonic": "Padi (禾) yang diukur rapi dengan takaran (斗) — simbol pengelompokan ilmu/jurusan. Ucapkan 'k' dengan tiupan jelas!",
+      "strokes": 9,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "科学", "pinyin": "kēxué", "meaningId": "sains / ilmu pengetahuan" },
+        { "hanzi": "科目", "pinyin": "kēmù", "meaningId": "mata pelajaran" }
+      ],
+      "exampleSentence": {
+        "hanzi": "这是科学。",
+        "pinyin": "Zhè shì kēxué.",
+        "meaningId": "Ini adalah ilmu pengetahuan."
+      }
+    },
+    {
+      "id": "m0u02-v10",
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Frikatif Pangkal Lidah (h)",
+      "meaningId": "minum",
+      "radical": "口 (Mulut)",
+      "phoneticComponent": "曷 (hé)",
+      "mnemonic": "Radikal mulut (口) di kiri langsung memberi makna aktivitas mulut: MINUM. Gesek lembut di pangkal tenggorokan.",
+      "strokes": 12,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "喝茶", "pinyin": "hē chá", "meaningId": "minum teh" },
+        { "hanzi": "喝水", "pinyin": "hē shuǐ", "meaningId": "minum air" }
+      ],
+      "exampleSentence": {
+        "hanzi": "爸爸喝茶。",
+        "pinyin": "Bàba hē chá.",
+        "meaningId": "Ayah minum teh."
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Tes Tisu Ajaib: Rahasia b/p, d/t, g/k Mandarin",
+    "episodeLabel": "Teacher Talk · M0 Ep. 2",
+    "durationSeconds": 110,
+    "podcastScript": "Selamat kembali di Teacher Talk bersama Bao Laoshi! Di episode lalu kita sudah melatih empat nada dan trik sandhi nǐ hǎo. Sekarang kita bongkar rahasia kedua yang paling sering bikin orang Indonesia terdengar kaku: konsonan aspirasi versus non-aspirasi! Di bahasa Indonesia, b, d, dan g itu punya getaran suara berat di tenggorokan. Tapi di Mandarin, bukan soal getaran — melainkan soal Hembusan Udara! Coba pegang selembar tisu tipis sekitar lima sentimeter di depan mulutmu. Pertama, bilang bā, dà, gē dengan lembut tanpa meniup udara. Tisu tidak boleh terbang! Kalau tisu bergerak sedikit sekali, berarti pengucapanmu tepat. Sekarang, coba bilang pā, tà, kē dengan semburan udara mantap. Wuus! Tisu wajib terlempar ke depan! Itulah bedanya bàba (ayah) dengan pà (takut), dà (besar) dengan tà (menginjak), dan gē (kakak laki-laki) dengan kē (jurusan ilmu). Kalau kamu lupa menghembuskan p pada 怕, orang bisa mengira kamu sedang bilang ayah! Oh iya, sebagai jembatan kecil ke unit berikutnya, kita juga akan mulai mendengar kontras ujung lidah z, c, s yang rata di belakang gigi melawan zh, ch, sh yang ujung lidahnya ditekuk ke langit-langit atas, contohnya angka empat sì versus sepuluh shí. Latih tes tisu hari ini, lalu siap-siap menaklukkan 16 soal terpadu!",
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "Fonetik Inti G0-03 · Tes Tisu Tipis",
+        "headline": "b/d/g = Tahan napas · p/t/k = Tiup tisu!",
+        "subheadline": "Mandarin membedakan pasangan konsonan ini lewat kuat-tidaknya hembusan udara (aspirasi), bukan getaran pita suara."
+      },
+      {
+        "type": "formula_box",
+        "label": "Tabel Kontras Aspirasi (G0-03)",
+        "formula": "Non-Aspirasi (b, d, g)  vs  Aspirasi Kuat (p, t, k)",
+        "explanation": "Letakkan tisu 5 cm di depan mulut. Saat bilang b/d/g tisu diam tenang; saat bilang p/t/k tisu harus tertiup jelas.",
+        "examples": [
+          { "hanzi": "八 / 趴", "pinyin": "bā / pā", "meaningId": "delapan (diam) / tengkurap (tiup)" },
+          { "hanzi": "爸 / 怕", "pinyin": "bà / pà", "meaningId": "ayah (diam) / takut (tiup)" },
+          { "hanzi": "大 / 踏", "pinyin": "dà / tà", "meaningId": "besar (diam) / menginjak (tiup)" },
+          { "hanzi": "哥 / 科", "pinyin": "gē / kē", "meaningId": "kakak (diam) / ilmu (tiup)" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "Jembatan Pratinjau Unit 3 (G0-04)",
+        "formula": "z/c/s (lidah rata di gigi)  vs  zh/ch/sh (lidah menekuk atas)",
+        "explanation": "Unit berikutnya akan melatih tiga trio konsonan lidah. Mulai kenali bedanya lewat pasangan klasik empat vs sepuluh.",
+        "examples": [
+          { "hanzi": "四 / 十", "pinyin": "sì / shí", "meaningId": "empat (rata) / sepuluh (tekuk)" }
+        ]
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Ayah dan kakak minum teh",
+        "lines": [
+          {
+            "speaker": "A",
+            "speakerName": "Budi",
+            "hanzi": "你好！爸爸喝茶吗？",
+            "pinyin": "Nǐ hǎo! Bàba hē chá ma?",
+            "meaningId": "Halo! Apakah ayah minum teh?"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Bao Laoshi",
+            "hanzi": "喝！大哥也喝，他不怕！",
+            "pinyin": "Hē! Dàgē yě hē, tā bú pà!",
+            "meaningId": "Minum! Kakak juga minum, dia tidak takut!"
+          }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Jangan Tertukar 爸 (bà) dan 怕 (pà)!",
+        "wrongExample": "他爸吗？ (tā bà ma?)",
+        "wrongPinyin": "tā bà ma? — salah jika maksudnya 'takut'!",
+        "rightExample": "他怕吗？ (tā pà ma?)",
+        "rightPinyin": "tā pà ma? — hembuskan p kuat!",
+        "correction": "Jika p diucapkan terlalu lemah tanpa udara, 怕 (pà = takut) terdengar seperti 爸 (bà = ayah). Pastikan tisu bergerak jelas!"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "m0u02-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan hembusan udaranya! Apakah ini bā atau pā?",
+      "spokenText": "趴",
+      "spokenPinyin": "pā",
+      "contrastLabel": "Non-aspirasi (b) vs Aspirasi (p)",
+      "pairOptions": [
+        { "hanzi": "八", "pinyin": "bā", "meaningId": "delapan (tanpa tiupan)" },
+        { "hanzi": "趴", "pinyin": "pā", "meaningId": "tengkurap (berhembus kuat)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Perhatikan letupan udara tajam tepat di awal suku kata.",
+      "explanation": "趴 (pā) dimulai dengan konsonan aspirasi 'p' yang mendorong udara keluar kuat.",
+      "vocabId": "m0u02-v02"
+    },
+    {
+      "id": "m0u02-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Bedakan pasangan konsonan d (diam) vs t (tiup)!",
+      "spokenText": "大",
+      "spokenPinyin": "dà",
+      "contrastLabel": "Non-aspirasi (d) vs Aspirasi (t)",
+      "pairOptions": [
+        { "hanzi": "大", "pinyin": "dà", "meaningId": "besar (tanpa hembusan)" },
+        { "hanzi": "踏", "pinyin": "tà", "meaningId": "menginjak (berhembus kuat)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Bunyi 'd' Mandarin terdengar bersih tanpa semburan udara.",
+      "explanation": "大 (dà) memakai 'd' non-aspirasi sehingga tidak menghembuskan udara kuat seperti 踏 (tà).",
+      "vocabId": "m0u02-v05"
+    },
+    {
+      "id": "m0u02-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan pangkal lidah: gē (kakak) atau kē (ilmu)?",
+      "spokenText": "科",
+      "spokenPinyin": "kē",
+      "contrastLabel": "Non-aspirasi (g) vs Aspirasi (k)",
+      "pairOptions": [
+        { "hanzi": "哥", "pinyin": "gē", "meaningId": "kakak laki-laki (tanpa tiupan)" },
+        { "hanzi": "科", "pinyin": "kē", "meaningId": "jurusan / ilmu (berhembus kuat)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Cari suara 'k' yang disertai desis udara dari belakang lidah.",
+      "explanation": "科 (kē) adalah konsonan aspirasi 'k' yang membutuhkan hembusan udara jelas.",
+      "vocabId": "m0u02-v09"
+    },
+    {
+      "id": "m0u02-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Ulasan Spiral m0-u01: Bedakan Nada 3 (mǎi) vs Nada 4 (mài)!",
+      "spokenText": "买",
+      "spokenPinyin": "mǎi",
+      "contrastLabel": "Spiral m0-u01 · mǎi vs mài",
+      "pairOptions": [
+        { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli (Nada 3)" },
+        { "hanzi": "卖", "pinyin": "mài", "meaningId": "menjual (Nada 4)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Nada 3 turun dalam lalu sedikit naik, tidak langsung patah turun seperti N4.",
+      "explanation": "Ulasan dari Unit 1: 买 (mǎi, Nada 3) berarti membeli, sedangkan 卖 (mài, Nada 4) berarti menjual."
+    },
+    {
+      "id": "m0u02-ex05",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan kata berikut! Arti manakah yang sesuai dengan hembusan konsonannya?",
+      "spokenText": "怕",
+      "spokenPinyin": "pà",
+      "options": [
+        { "label": "Takut (pà — aspirasi kuat)", "sublabel": "怕" },
+        { "label": "Ayah (bà — tanpa hembusan)", "sublabel": "爸" },
+        { "label": "Delapan (bā — Nada 1)", "sublabel": "八" },
+        { "label": "Minum (hē — gesekan pangkal lidah)", "sublabel": "喝" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Tisu akan bergerak cepat di awal kata ini karena bunyi 'p'.",
+      "explanation": "怕 (pà) memakai 'p' aspirasi kuat dengan Nada 4 jatuh tajam.",
+      "vocabId": "m0u02-v04"
+    },
+    {
+      "id": "m0u02-ex06",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Kendalikan 'b' lembut tanpa getaran berat Indonesia!",
+      "targetHanzi": "爸爸喝茶。",
+      "targetPinyin": "bàba hē chá.",
+      "meaningId": "Ayah minum teh.",
+      "prosodyFocus": "Tahan napas pada 爸 (non-aspirasi), lunakkan 爸 kedua netral, gesek 喝 halus.",
+      "stressTokens": ["bà", "ba", "hē", "chá"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Pastikan tisu di depan mulut tidak terlempar saat bilang 'bàba'.",
+      "explanation": "Sapaan keluarga 爸爸 memakai dua konsonan non-aspirasi 'b' dengan suku kata kedua bernada netral.",
+      "vocabId": "m0u02-v03"
+    },
+    {
+      "id": "m0u02-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Transisi cepat non-aspirasi (d/g) ke aspirasi (p/t)!",
+      "targetHanzi": "大哥怕他。",
+      "targetPinyin": "dàgē pà tā.",
+      "meaningId": "Kakak laki-laki tertua takut padanya.",
+      "prosodyFocus": "Tahan udara pada 大 (d) dan 哥 (g), lalu hembuskan jelas pada 怕 (p) dan 他 (t).",
+      "stressTokens": ["dà", "gē", "pà", "tā"],
+      "recommendedSpeed": 1.0,
+      "mascotHint": "Rasakan irama: lembut-lembut → tiup-tiup!",
+      "explanation": "Kalimat ini melatih kontras langsung pasangan d/t dan g/p dalam satu alur bicara.",
+      "vocabId": "m0u02-v07"
+    },
+    {
+      "id": "m0u02-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Ulasan Spiral m0-u01: Pilih balasan ramah dengan kosakata keluarga yang tepat!",
+      "scenarioContext": "Budi menyapa kamu dan menanyakan kabar ayahmu di depan kedai.",
+      "register": "neutral",
+      "interlocutorName": "Budi",
+      "interlocutorLine": {
+        "hanzi": "你好！爸爸好吗？",
+        "pinyin": "Nǐ hǎo! Bàba hǎo ma?",
+        "meaningId": "Halo! Apakah ayah baik-baik saja?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "你好！爸爸很好。",
+          "pinyin": "Nǐ hǎo! Bàba hěn hǎo.",
+          "meaningId": "Halo! Ayah sangat baik.",
+          "appropriatenessNote": "Tepat, ramah, dan menerapkan sandhi ní hǎo & hén hǎo."
+        },
+        {
+          "hanzi": "我怕八。",
+          "pinyin": "Wǒ pà bā.",
+          "meaningId": "Saya takut angka delapan.",
+          "appropriatenessNote": "Tidak menjawab pertanyaan kabar ayah."
+        },
+        {
+          "hanzi": "他踏马。",
+          "pinyin": "Tā tà mǎ.",
+          "meaningId": "Dia menginjak kuda.",
+          "appropriatenessNote": "Keliru secara konteks percakapan."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Balas salam 你好 lalu kabarkan kondisi 爸爸 dengan kata 很好.",
+      "explanation": "Balasan yang paling alami adalah menyapa balik 你好！ lalu menyatakan 爸爸很好。",
+      "vocabId": "m0u02-v03"
+    },
+    {
+      "id": "m0u02-ex09",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "prompt": "Radikal manakah yang menjelaskan bahwa karakter 怕 berkaitan dengan emosi?",
+      "targetChar": "怕",
+      "pinyin": "pà",
+      "meaningId": "takut",
+      "options": [
+        { "radical": "忄", "label": "Hati / Emosi", "cue": "Rasa takut, senang, atau sibuk" },
+        { "radical": "父", "label": "Ayah", "cue": "Terdapat pada karakter 爸" },
+        { "radical": "足", "label": "Kaki", "cue": "Berjalan, menginjak, tengkurap" },
+        { "radical": "禾", "label": "Padi / Tanaman", "cue": "Terdapat pada karakter 科" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Rasa takut selalu berhubungan dengan hati dan perasaan.",
+      "explanation": "Radikal 忄 (bentuk samping dari 心 hati) menandai karakter emosi seperti 怕 (takut) dan 忙 (sibuk).",
+      "vocabId": "m0u02-v04"
+    },
+    {
+      "id": "m0u02-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 八 (delapan) dengan 2 goresan seimbang!",
+      "character": "八",
+      "pinyin": "bā",
+      "meaningId": "delapan",
+      "radical": "八 (Delapan)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Tarik miring kiri (撇) lebih dulu, lalu miring kanan (捺).",
+      "strokes": 2,
+      "mascotHint": "Aturan urutan goresan: miring kiri dulu baru miring kanan.",
+      "explanation": "八 menjadi dasar penulisan angka sekaligus komponen fonetik 趴 (pā).",
+      "vocabId": "m0u02-v01"
+    },
+    {
+      "id": "m0u02-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 爸 (ayah) dari atas ke bawah!",
+      "character": "爸",
+      "pinyin": "bà",
+      "meaningId": "ayah",
+      "radical": "父 (Ayah)",
+      "phoneticComponent": "巴 (bā)",
+      "mnemonic": "Selesaikan radikal 父 di bagian atas terlebih dahulu, lalu lengkapi 巴 di bawah.",
+      "strokes": 8,
+      "mascotHint": "Pastikan garis bawah 巴 melengkung rapi ke kanan atas.",
+      "explanation": "Struktur atas-bawah: 父 (4 goresan) diikuti 巴 (4 goresan) = 8 goresan.",
+      "vocabId": "m0u02-v03"
+    },
+    {
+      "id": "m0u02-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 大 (besar) dengan 3 goresan tegas!",
+      "character": "大",
+      "pinyin": "dà",
+      "meaningId": "besar",
+      "radical": "大 (Besar)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Mendatar dulu (横), lalu miring kiri (撇), terakhir miring kanan (捺).",
+      "strokes": 3,
+      "mascotHint": "Rentangkan kaki kiri dan kanan selebar mungkin.",
+      "explanation": "大 menggabungkan aturan urutan goresan mendatar dulu serta kiri sebelum kanan.",
+      "vocabId": "m0u02-v05"
+    },
+    {
+      "id": "m0u02-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 他 (dia laki-laki) sesuai aturan kiri ke kanan!",
+      "character": "他",
+      "pinyin": "tā",
+      "meaningId": "dia (laki-laki)",
+      "radical": "亻 (Orang)",
+      "phoneticComponent": "也 (yě)",
+      "mnemonic": "Radikal orang (亻) dulu di kiri, baru tulis 也 di kanan.",
+      "strokes": 5,
+      "mascotHint": "Selesaikan 2 goresan 亻 sebelum pindah ke sisi kanan.",
+      "explanation": "他 berpasangan dengan 你 (juga memakai radikal 亻 orang).",
+      "vocabId": "m0u02-v07"
+    },
+    {
+      "id": "m0u02-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-03",
+      "prompt": "Temukan karakter yang tertukar akibat aspirasi b/p pada kalimat 'Apakah dia takut?'!",
+      "targetMeaningId": "Apakah dia takut?",
+      "segments": [
+        { "hanzi": "他", "pinyin": "tā" },
+        { "hanzi": "爸", "pinyin": "bà" },
+        { "hanzi": "吗", "pinyin": "ma" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Ganti ke 怕 (pà — takut, aspirasi kuat)", "hanziDisplay": "怕", "pinyinDisplay": "pà" },
+        { "label": "Ganti ke 八 (bā — delapan)", "hanziDisplay": "八", "pinyinDisplay": "bā" },
+        { "label": "Ganti ke 大 (dà — besar)", "hanziDisplay": "大", "pinyinDisplay": "dà" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "他怕吗？",
+      "correctedSentencePinyin": "tā pà ma?",
+      "mascotHint": "'Takut' memakai radikal hati (忄) dan konsonan aspirasi 'p'.",
+      "explanation": "Tertukar konsonan b/p mengubah makna dari 怕 (pà = takut) menjadi 爸 (bà = ayah).",
+      "vocabId": "m0u02-v04"
+    },
+    {
+      "id": "m0u02-ex15",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "grammar",
+      "grammarId": "G0-04",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Jembatan G0-04 & Nada: Dengarkan kata ini (sì vs shí). Manakah pernyataan yang tepat?",
+      "spokenText": "十",
+      "spokenPinyin": "shí",
+      "options": [
+        { "label": "十 (shí · Nada 2) — ujung lidah ditekuk ke langit-langit", "sublabel": "shí (sepuluh)" },
+        { "label": "四 (sì · Nada 4) — ujung lidah rata di belakang gigi", "sublabel": "sì (empat)" },
+        { "label": "师 (shī · Nada 1) — nada datar tinggi", "sublabel": "shī (guru)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Perhatikan nada naiknya (N2 dari m0-u01) dan suara 'sh' yang lebih tebal.",
+      "explanation": "Jembatan menuju Unit 3 (G0-04): 十 (shí) memakai retrofleks 'sh' (lidah menekuk) dan Nada 2 naik."
+    },
+    {
+      "id": "m0u02-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G0-03",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Ulasan Spiral m0-u01: Susun pertanyaan untuk menanyakan kabar kakak laki-laki!",
+      "targetMeaningId": "Apakah kakak laki-laki baik-baik saja?",
+      "spokenText": "哥哥好吗",
+      "spokenPinyin": "gēge hǎo ma",
+      "wordBank": [
+        { "id": "t1", "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" },
+        { "id": "t2", "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+        { "id": "t3", "hanzi": "哥哥", "pinyin": "gēge", "meaningId": "kakak laki-laki" },
+        { "id": "t4", "hanzi": "科", "pinyin": "kē", "meaningId": "ilmu" }
+      ],
+      "correctOrder": ["哥哥", "好", "吗"],
+      "mascotHint": "Subjek 'kakak laki-laki' memakai konsonan non-aspirasi g (哥), bukan k (科).",
+      "explanation": "Struktur dasar dengan spiral partikel 吗: 哥哥 (gēge) + 好 (hǎo) + 吗 (ma).",
+      "vocabId": "m0u02-v08"
+    }
+  ],
+  "videoImmersion": {
+    "title": "Minum Teh Bersama Ayah & Kakak",
+    "settingLabel": "Ruang Tamu Keluarga",
+    "settingDescription": "Budi berkunjung ke rumah Bao Laoshi dan berlatih membedakan konsonan aspirasi b/p, d/t, dan g/k.",
+    "partnerName": "Budi",
+    "partnerRole": "Teman Belajar",
+    "durationSeconds": 30,
+    "dialogue": [
+      {
+        "id": "m0u02-d1",
+        "start": 0,
+        "end": 7,
+        "speaker": "A",
+        "speakerName": "Budi",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "你好！爸爸和大哥好吗？",
+        "pinyin": "Nǐ hǎo! Bàba hé dàgē hǎo ma?",
+        "meaningId": "Halo! Apakah ayah dan kakak tertua baik-baik saja?",
+        "tokens": [
+          { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+          { "hanzi": "爸爸", "pinyin": "bàba", "meaningId": "ayah (b non-aspirasi)" },
+          { "hanzi": "大哥", "pinyin": "dàgē", "meaningId": "kakak tertua (d, g non-aspirasi)" },
+          { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" }
+        ]
+      },
+      {
+        "id": "m0u02-d2",
+        "start": 7,
+        "end": 15,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "很好！爸爸喝茶，大哥在看科学。",
+        "pinyin": "Hěn hǎo! Bàba hē chá, dàgē zài kàn kēxué.",
+        "meaningId": "Sangat baik! Ayah minum teh, kakak sedang membaca ilmu sains.",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat baik" },
+          { "hanzi": "爸爸", "pinyin": "bàba", "meaningId": "ayah" },
+          { "hanzi": "喝", "pinyin": "hē", "meaningId": "minum" },
+          { "hanzi": "科学", "pinyin": "kēxué", "meaningId": "ilmu sains (k aspirasi)" }
+        ]
+      },
+      {
+        "id": "m0u02-d3",
+        "start": 15,
+        "end": 22,
+        "speaker": "A",
+        "speakerName": "Budi",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "哇，他不怕难吗？",
+        "pinyin": "Wa, tā bú pà nán ma?",
+        "meaningId": "Wah, apakah dia tidak takut sulit?",
+        "tokens": [
+          { "hanzi": "他", "pinyin": "tā", "meaningId": "dia laki-laki (t aspirasi)" },
+          { "hanzi": "怕", "pinyin": "pà", "meaningId": "takut (p aspirasi)" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" }
+        ]
+      },
+      {
+        "id": "m0u02-d4",
+        "start": 22,
+        "end": 30,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "他不怕！我们喝八杯茶吧。",
+        "pinyin": "Tā bú pà! Wǒmen hē bā bēi chá ba.",
+        "meaningId": "Dia tidak takut! Yuk kita minum delapan cangkir teh.",
+        "mood": "teacher",
+        "tokens": [
+          { "hanzi": "他", "pinyin": "tā", "meaningId": "dia (t aspirasi)" },
+          { "hanzi": "怕", "pinyin": "pà", "meaningId": "takut (p aspirasi)" },
+          { "hanzi": "八", "pinyin": "bā", "meaningId": "delapan (b non-aspirasi)" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "m0u02-cp1",
+        "pauseAtSeconds": 15,
+        "question": "Pasangan konsonan manakah yang sama-sama termasuk non-aspirasi (tanpa tiupan kuat)?",
+        "options": [
+          "爸爸 (b) dan 大哥 (d, g)",
+          "怕 (p) dan 他 (t)",
+          "科 (k) dan 他 (t)"
+        ],
+        "correctIndex": 0,
+        "explanation": "b, d, dan g adalah kelompok non-aspirasi (tanpa semburan udara kuat), berbeda dari p, t, dan k."
+      },
+      {
+        "id": "m0u02-cp2",
+        "pauseAtSeconds": 22,
+        "question": "Mengapa kata 怕 (pà) harus diucapkan dengan hembusan udara kuat?",
+        "options": [
+          "Supaya tidak terdengar seperti 爸 (bà = ayah)",
+          "Supaya berubah menjadi Nada 1",
+          "Karena semua kata di akhir kalimat harus ditiup"
+        ],
+        "correctIndex": 0,
+        "explanation": "Perbedaan aspirasi b vs p membedakan arti 爸 (ayah) dan 怕 (takut)."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-m0-u02",
+      "title": "Misi Roleplay: Bertamu & Memperkenalkan Keluarga",
+      "settingLabel": "Ruang Tamu Keluarga Bao Laoshi",
+      "userRole": "Tamu yang sopan",
+      "laoshiRole": "Bao Laoshi (Tuan rumah)",
+      "communicativeGoal": "Menyapa dan menanyakan kabar 爸爸/大哥, memakai 他 dan 怕 dengan hembusan p/t yang jelas, serta menghindari tertukarnya 爸/怕 dan 哥/科.",
+      "register": "neutral",
+      "targetVocabIds": ["m0u02-v01", "m0u02-v03", "m0u02-v04", "m0u02-v05", "m0u02-v07", "m0u02-v08"],
+      "targetGrammarIds": ["G0-03", "G0-04"],
+      "starterPrompt": {
+        "hanzi": "你好！爸爸和大哥在喝茶。你喝吗？",
+        "pinyin": "Nǐ hǎo! Bàba hé dàgē zài hē chá. Nǐ hē ma?",
+        "meaningId": "Halo! Ayah dan kakak tertua sedang minum teh. Apakah kamu mau minum?"
+      },
+      "suggestedOpeners": [
+        "你好！爸爸好吗？",
+        "他不怕吗？",
+        "我喝茶，大哥好！"
+      ],
+      "canDoPassCriteria": [
+        "Melafalkan pasangan b/p (爸 vs 怕, 八 vs 趴) dengan perbedaan hembusan yang terdengar jelas.",
+        "Melafalkan pasangan d/t (大 vs 他) dan g/k (哥 vs 科) secara konsisten.",
+        "Tetap menjaga aturan sandhi N3+N3 (你好 → ní hǎo) dari Unit 1."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

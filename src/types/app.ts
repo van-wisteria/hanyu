@@ -38,6 +38,9 @@ export interface UserProfile {
   streak: number;
   lastActiveDate: string; // YYYY-MM-DD
   completedNodes: string[];
+  completedUnitsCount?: number;
+  currentLevelId?: string;
+  currentUnitId?: string;
   pinyinMode: PinyinMode;
 }
 
@@ -273,6 +276,16 @@ export interface HanziStrokePracticeExercise {
   vocabId?: string;
 }
 
+export type ExerciseType =
+  | 'audio_choice'
+  | 'sentence_builder'
+  | 'error_spotting'
+  | 'hanzi_stroke_practice'
+  | 'minimal_pair_tone'
+  | 'shadowing_drill'
+  | 'conversational_turn'
+  | 'radical_match';
+
 export type QuizExercise =
   | AudioChoiceExercise
   | SentenceBuilderExercise
@@ -346,7 +359,8 @@ export interface QuizAttemptOutcome {
   userAnswer?: string;
   correctAnswer?: string;
   explanation?: string;
-  exerciseType?: QuizExercise['type'];
+  exerciseType?: ExerciseType;
+  skillDomain?: 'listening_speaking' | 'hanzi' | 'grammar';
 }
 
 export interface UnitCompletionSummary {
@@ -370,7 +384,7 @@ export interface MasteredVocabEntry {
 export interface LastExerciseAttempt {
   attemptId: string;
   exerciseId: string;
-  exerciseType: QuizExercise['type'];
+  exerciseType: ExerciseType;
   prompt: string;
   userAnswer: string;
   correctAnswer: string;

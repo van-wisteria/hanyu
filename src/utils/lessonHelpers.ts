@@ -91,3 +91,44 @@ export function formatAudioTime(seconds: number): string {
   const secs = clamped % 60;
   return `${mins}:${String(secs).padStart(2, '0')}`;
 }
+
+export function checkMinimalPairTone(selectedIndex: number, correctIndex: 0 | 1): boolean {
+  return selectedIndex === correctIndex;
+}
+
+export function checkConversationalTurn(selectedIndex: number, correctIndex: number): boolean {
+  return selectedIndex === correctIndex;
+}
+
+export function checkRadicalMatch(selectedIndex: number, correctIndex: number): boolean {
+  return selectedIndex === correctIndex;
+}
+
+/**
+ * Computes rolling accuracy ratio (0..1) per skill domain for UnitProgressRecord.
+ */
+export function computeSkillDomainScores(
+  outcomes: QuizAttemptOutcome[]
+): { listenSpeak: number; hanzi: number; grammar: number } {
+  const buckets = {
+    listening_speaking: { total: 0, correct: 0 },
+    hanzi: { total: 0, correct: 0 },
+    grammar: { total: 0, correct: 0 },
+  };
+
+  for (const outcome of outcomes) {
+    if (!outcome.skillDomain) continue;
+    buckets[outcome.skillDomain].total++;
+    if (outcome.isCorrect) buckets[outcome.skillDomain].correct++;
+  }
+
+  const ratio = (b: { total: number; correct: number }) =>
+    b.total === 0 ? 1 : Math.round((b.correct / b.total) * 1000) / 1000;
+
+  return {
+    listenSpeak: ratio(buckets.listening_speaking),
+    hanzi: ratio(buckets.hanzi),
+    grammar: ratio(buckets.grammar),
+  };
+}
+

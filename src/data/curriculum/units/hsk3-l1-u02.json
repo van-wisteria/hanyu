@@ -1,0 +1,1371 @@
+{
+  "unitId": "hsk3-l1-u02",
+  "unitCode": "HSK 3.0 L1 · Unit 2",
+  "level": "A1 · HSK 3.0 Level 1",
+  "cefrLevel": "A1",
+  "hsk3Band": 1,
+  "blockId": "hsk3-l1-b01",
+  "title": "Asal Negara & Partikel Tanya 呢",
+  "subtitle": "Bertanya kewarganegaraan, bahasa, dan pertanyaan balik singkat",
+  "recommendedMood": "idle",
+  "estimatedMinutes": 20,
+  "baseXpReward": 60,
+  "canDoObjectives": [
+    "Menanyakan asal negara/bahasa dan menjawab dengan pola 呢.",
+    "Mengintegrasikan kosakata unit ini dalam dialog nyata setara CEFR A1."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G1-04",
+    "G1-05",
+    "G1-06"
+  ],
+  "syllablesIntroduced": [
+    "na",
+    "guo",
+    "zhong",
+    "yin",
+    "mei",
+    "ri",
+    "ben",
+    "ying",
+    "fa",
+    "shui",
+    "de",
+    "men",
+    "ye",
+    "dou"
+  ],
+  "spiralReviewRatio": 0.22,
+  "spiralSourceUnitIds": [
+    "hsk3-l1-u01",
+    "m0-u05"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Kata Tanya & Kewarganegaraan (13 kata)",
+    "Sesi 2 · Kosakata B: Negara, Pronomina Jamak & Kemampuan Bahasa (12 kata)",
+    "Sesi 3 · Teacher Talk: Tanya Khusus (什么/谁/哪), Jamak 们 & Kepemilikan 的",
+    "Sesi 4 · Latihan Terpadu: 18 Soal (50/30/20 + 4 Soal Spiral)",
+    "Sesi 5 · Dialog Immersion & Roleplay Bertanya Asal Negara & Bahasa"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Kata Tanya & Kewarganegaraan",
+      "estimatedMinutes": 4,
+      "vocabIds": [
+        "hsk3l1u02-v01", "hsk3l1u02-v02", "hsk3l1u02-v03", "hsk3l1u02-v04", "hsk3l1u02-v05",
+        "hsk3l1u02-v06", "hsk3l1u02-v07", "hsk3l1u02-v08", "hsk3l1u02-v09", "hsk3l1u02-v10",
+        "hsk3l1u02-v11", "hsk3l1u02-v12", "hsk3l1u02-v13"
+      ]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Negara, Pronomina Jamak & Bahasa",
+      "estimatedMinutes": 4,
+      "vocabIds": [
+        "hsk3l1u02-v14", "hsk3l1u02-v15", "hsk3l1u02-v16", "hsk3l1u02-v17", "hsk3l1u02-v18",
+        "hsk3l1u02-v19", "hsk3l1u02-v20", "hsk3l1u02-v21", "hsk3l1u02-v22", "hsk3l1u02-v23",
+        "hsk3l1u02-v24", "hsk3l1u02-v25"
+      ]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: Kata Tanya Khusus, 们 & 的",
+      "estimatedMinutes": 4,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 18 Soal (50/30/20 + Spiral)",
+      "estimatedMinutes": 5,
+      "exerciseIds": [
+        "hsk3l1u02-ex01", "hsk3l1u02-ex02", "hsk3l1u02-ex03", "hsk3l1u02-ex04",
+        "hsk3l1u02-ex05", "hsk3l1u02-ex06", "hsk3l1u02-ex07", "hsk3l1u02-ex08",
+        "hsk3l1u02-ex09", "hsk3l1u02-ex10", "hsk3l1u02-ex11", "hsk3l1u02-ex12",
+        "hsk3l1u02-ex13", "hsk3l1u02-ex14", "hsk3l1u02-ex15", "hsk3l1u02-ex16",
+        "hsk3l1u02-ex17", "hsk3l1u02-ex18"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Immersion & Roleplay Asal Negara & Bahasa",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "hsk3l1u02-v01",
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3",
+      "meaningId": "mana / yang mana",
+      "radical": "口",
+      "phoneticComponent": "那",
+      "mnemonic": "Tambahkan mulut (口) di sebelah 那 (itu) untuk bertanya: 'yang mana?'.",
+      "strokes": 9,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v01.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "哪国人", "pinyin": "nǎ guó rén", "meaningId": "orang negara mana?" }
+      ],
+      "commonMistakeNoteId": "Jangan menambahkan 吗 di akhir kalimat yang sudah memakai 哪 (G1-04).",
+      "exampleSentence": {
+        "hanzi": "你是哪国人？",
+        "pinyin": "Nǐ shì nǎ guó rén?",
+        "meaningId": "Kamu orang negara mana?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v01-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v02",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2",
+      "meaningId": "siapa",
+      "radical": "讠",
+      "phoneticComponent": "隹",
+      "mnemonic": "Radikal bicara (讠) + gambar burung (隹): bersuara bertanya 'siapa yang datang?'.",
+      "strokes": 10,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v02.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "他是谁", "pinyin": "tā shì shéi", "meaningId": "dia siapa?" },
+        { "hanzi": "谁的", "pinyin": "shéi de", "meaningId": "milik siapa?" }
+      ],
+      "commonMistakeNoteId": "Dalam percakapan sehari-hari lebih sering dibaca shéi (bukan shuí). Jangan tambah 吗 di ujung.",
+      "exampleSentence": {
+        "hanzi": "她是谁？",
+        "pinyin": "Tā shì shéi?",
+        "meaningId": "Dia siapa?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v02-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v03",
+      "hanzi": "的",
+      "pinyin": "de",
+      "toneNumbers": [0],
+      "toneLabel": "Nada Netral",
+      "meaningId": "penanda kepemilikan / atribut",
+      "radical": "白",
+      "phoneticComponent": "勺",
+      "mnemonic": "Selalu diucapkan ringan dan cepat sebagai lem penghubung pemilik dan benda.",
+      "strokes": 8,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v03.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "part",
+      "collocations": [
+        { "hanzi": "我的老师", "pinyin": "wǒ de lǎoshī", "meaningId": "guru saya" },
+        { "hanzi": "她的朋友", "pinyin": "tā de péngyou", "meaningId": "temannya" }
+      ],
+      "commonMistakeNoteId": "Urutannya kebalikan bahasa Indonesia: Pemilik + 的 + Benda (我的名字, bukan 名字我的).",
+      "exampleSentence": {
+        "hanzi": "他是我的老师。",
+        "pinyin": "Tā shì wǒ de lǎoshī.",
+        "meaningId": "Dia adalah guru saya.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v03-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v04",
+      "hanzi": "们",
+      "pinyin": "men",
+      "toneNumbers": [0],
+      "toneLabel": "Nada Netral",
+      "meaningId": "penanda jamak pronomina orang",
+      "radical": "亻",
+      "phoneticComponent": "门",
+      "mnemonic": "Orang (亻) di depan pintu (门): sekelompok orang bersama-sama ('kita / kalian / mereka').",
+      "strokes": 5,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v04.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "suf",
+      "collocations": [
+        { "hanzi": "我们", "pinyin": "wǒmen", "meaningId": "kami / kita" },
+        { "hanzi": "他们", "pinyin": "tāmen", "meaningId": "mereka" }
+      ],
+      "commonMistakeNoteId": "Tempelkan 们 hanya pada pronomina/orang (我们, 老师们); jangan dipakai untuk benda mati.",
+      "exampleSentence": {
+        "hanzi": "我们都是好朋友。",
+        "pinyin": "Wǒmen dōu shì hǎo péngyou.",
+        "meaningId": "Kami semua adalah teman baik.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v04-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v05",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3",
+      "meaningId": "juga",
+      "radical": "乙",
+      "phoneticComponent": "—",
+      "mnemonic": "Hanya 3 goresan sederhana; selalu diletakkan sebelum kata kerja (我也是).",
+      "strokes": 3,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v05.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "adv",
+      "collocations": [
+        { "hanzi": "我也是", "pinyin": "wǒ yě shì", "meaningId": "saya juga" },
+        { "hanzi": "也很好", "pinyin": "yě hěn hǎo", "meaningId": "juga baik" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我也是印尼人。",
+        "pinyin": "Wǒ yě shì Yìnní rén.",
+        "meaningId": "Saya juga orang Indonesia.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v05-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v06",
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "toneNumbers": [2, 0],
+      "toneLabel": "Nada 2 + Nada Netral",
+      "meaningId": "apa",
+      "radical": "亻",
+      "phoneticComponent": "—",
+      "mnemonic": "Diletakkan persis di tempat kata benda jawaban berada, tanpa menambah 吗.",
+      "strokes": 7,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v06.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "叫什么名字", "pinyin": "jiào shénme míngzi", "meaningId": "siapa namanya?" }
+      ],
+      "exampleSentence": {
+        "hanzi": "请问，你叫什么名字？",
+        "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+        "meaningId": "Permisi, siapa namamu?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v06-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v07",
+      "hanzi": "国",
+      "pinyin": "guó",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2",
+      "meaningId": "negara",
+      "radical": "囗",
+      "phoneticComponent": "玉",
+      "mnemonic": "Batu giok (玉) di dalam batas kota persegi (囗): 'negara'.",
+      "strokes": 8,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v07.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "哪国人", "pinyin": "nǎ guó rén", "meaningId": "orang negara mana" },
+        { "hanzi": "中国", "pinyin": "Zhōngguó", "meaningId": "Tiongkok" }
+      ],
+      "exampleSentence": {
+        "hanzi": "她是哪国人？",
+        "pinyin": "Tā shì nǎ guó rén?",
+        "meaningId": "Dia orang negara mana?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v07-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v08",
+      "hanzi": "中",
+      "pinyin": "zhōng",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1",
+      "meaningId": "tengah",
+      "radical": "丨",
+      "phoneticComponent": "—",
+      "mnemonic": "Garis vertikal menembus tepat di tengah kotak.",
+      "strokes": 4,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v08.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "中国", "pinyin": "Zhōngguó", "meaningId": "Tiongkok" }
+      ],
+      "exampleSentence": {
+        "hanzi": "老师是中国人。",
+        "pinyin": "Lǎoshī shì Zhōngguó rén.",
+        "meaningId": "Guru adalah orang Tiongkok.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v08-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v09",
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "toneNumbers": [1, 2],
+      "toneLabel": "Nada 1 + Nada 2",
+      "meaningId": "Tiongkok",
+      "radical": "丨",
+      "phoneticComponent": "—",
+      "mnemonic": "中 (tengah) + 国 (negara) — 'Negeri Tengah'.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v09.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "中国人", "pinyin": "Zhōngguó rén", "meaningId": "orang Tiongkok" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我朋友是中国人。",
+        "pinyin": "Wǒ péngyou shì Zhōngguó rén.",
+        "meaningId": "Teman saya adalah orang Tiongkok.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v09-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v10",
+      "hanzi": "中国人",
+      "pinyin": "Zhōngguó rén",
+      "toneNumbers": [1, 2, 2],
+      "toneLabel": "N1 + N2 + N2",
+      "meaningId": "orang Tiongkok",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Pola mudah kewarganegaraan: Nama Negara + 人 (orang).",
+      "strokes": 14,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v10.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "是中国人", "pinyin": "shì Zhōngguó rén", "meaningId": "adalah orang Tiongkok" }
+      ],
+      "exampleSentence": {
+        "hanzi": "您是中国人吗？",
+        "pinyin": "Nín shì Zhōngguó rén ma?",
+        "meaningId": "Apakah Anda orang Tiongkok?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v10-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v11",
+      "hanzi": "印尼",
+      "pinyin": "Yìnní",
+      "toneNumbers": [4, 2],
+      "toneLabel": "Nada 4 + Nada 2",
+      "meaningId": "Indonesia",
+      "radical": "卩",
+      "phoneticComponent": "—",
+      "mnemonic": "Singkatan resmi yang paling umum dipakai sehari-hari untuk Indonesia (印度尼西亚).",
+      "strokes": 10,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v11.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "印尼人", "pinyin": "Yìnní rén", "meaningId": "orang Indonesia" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我叫安迪，我是印尼人。",
+        "pinyin": "Wǒ jiào Āndí, wǒ shì Yìnní rén.",
+        "meaningId": "Nama saya Andi, saya orang Indonesia.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v11-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v12",
+      "hanzi": "印尼人",
+      "pinyin": "Yìnní rén",
+      "toneNumbers": [4, 2, 2],
+      "toneLabel": "N4 + N2 + N2",
+      "meaningId": "orang Indonesia",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Gabungan 印尼 + 人; frasa wajib saat memperkenalkan diri ke teman internasional!",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v12.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "我们是印尼人", "pinyin": "wǒmen shì Yìnní rén", "meaningId": "kami orang Indonesia" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我们都是印尼人。",
+        "pinyin": "Wǒmen dōu shì Yìnní rén.",
+        "meaningId": "Kami semua adalah orang Indonesia.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v12-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v13",
+      "hanzi": "美国",
+      "pinyin": "Měiguó",
+      "toneNumbers": [3, 2],
+      "toneLabel": "Nada 3 + Nada 2",
+      "meaningId": "Amerika Serikat",
+      "radical": "羊",
+      "phoneticComponent": "—",
+      "mnemonic": "美 (indah / bunyi 'mei' dari America) + 国 (negara).",
+      "strokes": 17,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v13.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "美国人", "pinyin": "Měiguó rén", "meaningId": "orang Amerika" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他不是美国人。",
+        "pinyin": "Tā bú shì Měiguó rén.",
+        "meaningId": "Dia bukan orang Amerika.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v13-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v14",
+      "hanzi": "日本",
+      "pinyin": "Rìběn",
+      "toneNumbers": [4, 3],
+      "toneLabel": "Nada 4 + Nada 3",
+      "meaningId": "Jepang",
+      "radical": "日",
+      "phoneticComponent": "—",
+      "mnemonic": "日 (matahari) + 本 (akar/asal): 'negeri matahari terbit'.",
+      "strokes": 9,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v14.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "日本人", "pinyin": "Rìběn rén", "meaningId": "orang Jepang" }
+      ],
+      "exampleSentence": {
+        "hanzi": "她朋友是日本人。",
+        "pinyin": "Tā péngyou shì Rìběn rén.",
+        "meaningId": "Temannya orang Jepang.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v14-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v15",
+      "hanzi": "英国",
+      "pinyin": "Yīngguó",
+      "toneNumbers": [1, 2],
+      "toneLabel": "Nada 1 + Nada 2",
+      "meaningId": "Inggris",
+      "radical": "艹",
+      "phoneticComponent": "—",
+      "mnemonic": "英 (bunyi 'ying' dari England) + 国 (negara).",
+      "strokes": 16,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v15.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "英国人", "pinyin": "Yīngguó rén", "meaningId": "orang Inggris" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他们是英国人吗？",
+        "pinyin": "Tāmen shì Yīngguó rén ma?",
+        "meaningId": "Apakah mereka orang Inggris?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v15-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v16",
+      "hanzi": "法国",
+      "pinyin": "Fǎguó",
+      "toneNumbers": [3, 2],
+      "toneLabel": "Nada 3 + Nada 2",
+      "meaningId": "Prancis",
+      "radical": "氵",
+      "phoneticComponent": "—",
+      "mnemonic": "法 (bunyi 'fa' dari France) + 国 (negara).",
+      "strokes": 16,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v16.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "法国人", "pinyin": "Fǎguó rén", "meaningId": "orang Prancis" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他不是法国人。",
+        "pinyin": "Tā bú shì Fǎguó rén.",
+        "meaningId": "Dia bukan orang Prancis.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v16-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v17",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "toneNumbers": [3, 0],
+      "toneLabel": "Nada 3 + Nada Netral",
+      "meaningId": "kami / kita",
+      "radical": "戈",
+      "phoneticComponent": "—",
+      "mnemonic": "我 (saya) + 们 (jamak) = 'kami / kita'.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v17.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "我们都是", "pinyin": "wǒmen dōu shì", "meaningId": "kami semua adalah" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我们都是学生。",
+        "pinyin": "Wǒmen dōu shì xuéshēng.",
+        "meaningId": "Kami semua adalah pelajar.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v17-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v18",
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "toneNumbers": [3, 0],
+      "toneLabel": "Nada 3 + Nada Netral",
+      "meaningId": "kalian",
+      "radical": "亻",
+      "phoneticComponent": "—",
+      "mnemonic": "你 (kamu) + 们 (jamak) = 'kalian'.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v18.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "你们好", "pinyin": "nǐmen hǎo", "meaningId": "halo kalian semua" }
+      ],
+      "exampleSentence": {
+        "hanzi": "你们好！你们是哪国人？",
+        "pinyin": "Nǐmen hǎo! Nǐmen shì nǎ guó rén?",
+        "meaningId": "Halo semuanya! Kalian orang negara mana?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v18-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v19",
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "toneNumbers": [1, 0],
+      "toneLabel": "Nada 1 + Nada Netral",
+      "meaningId": "mereka (laki-laki / campuran)",
+      "radical": "亻",
+      "phoneticComponent": "—",
+      "mnemonic": "他 (dia) + 们 (jamak); dipakai juga untuk rombongan campuran laki-laki dan perempuan.",
+      "strokes": 10,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v19.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "他们的老师", "pinyin": "tāmen de lǎoshī", "meaningId": "guru mereka" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他们都是我的朋友。",
+        "pinyin": "Tāmen dōu shì wǒ de péngyou.",
+        "meaningId": "Mereka semua adalah teman saya.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v19-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v20",
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "toneNumbers": [1, 0],
+      "toneLabel": "Nada 1 + Nada Netral",
+      "meaningId": "mereka (semuanya perempuan)",
+      "radical": "女",
+      "phoneticComponent": "—",
+      "mnemonic": "Bunyi sama persis dengan 他们, tapi radikal 女 menandai seluruh anggotanya perempuan.",
+      "strokes": 11,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v20.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "她们会说汉语", "pinyin": "tāmen huì shuō Hànyǔ", "meaningId": "mereka bisa bicara Mandarin" }
+      ],
+      "exampleSentence": {
+        "hanzi": "她们都是老师。",
+        "pinyin": "Tāmen dōu shì lǎoshī.",
+        "meaningId": "Mereka (perempuan) semua adalah guru.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v20-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v21",
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1",
+      "meaningId": "semuanya",
+      "radical": "阝",
+      "phoneticComponent": "者",
+      "mnemonic": "Selalu berdiri setelah subjek jamak dan sebelum kata kerja (我们都是).",
+      "strokes": 10,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v21.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "adv",
+      "collocations": [
+        { "hanzi": "都是", "pinyin": "dōu shì", "meaningId": "semuanya adalah" },
+        { "hanzi": "都会说", "pinyin": "dōu huì shuō", "meaningId": "semuanya bisa bicara" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我们都很好。",
+        "pinyin": "Wǒmen dōu hěn hǎo.",
+        "meaningId": "Kami semua baik-baik saja.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v21-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v22",
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "toneNumbers": [4, 3],
+      "toneLabel": "Nada 4 + Nada 3",
+      "meaningId": "bahasa Mandarin",
+      "radical": "氵",
+      "phoneticComponent": "—",
+      "mnemonic": "汉 (etnis Han) + 语 (bahasa bicara): nama resmi pelajaran bahasa Mandarin.",
+      "strokes": 14,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v22.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "说汉语", "pinyin": "shuō Hànyǔ", "meaningId": "berbicara Mandarin" },
+        { "hanzi": "汉语老师", "pinyin": "Hànyǔ lǎoshī", "meaningId": "guru bahasa Mandarin" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "meaningId": "Saya bisa berbicara sedikit bahasa Mandarin.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v22-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v23",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4",
+      "meaningId": "bisa (keterampilan yang dipelajari)",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Atap (人) menaungi awan (云): menguasai suatu keterampilan lewat latihan.",
+      "strokes": 6,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v23.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "会说", "pinyin": "huì shuō", "meaningId": "bisa berbicara" }
+      ],
+      "exampleSentence": {
+        "hanzi": "你会说汉语吗？",
+        "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+        "meaningId": "Apakah kamu bisa berbicara bahasa Mandarin?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v23-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v24",
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1",
+      "meaningId": "berbicara / mengatakan",
+      "radical": "讠",
+      "phoneticComponent": "兑",
+      "mnemonic": "Radikal bicara (讠) di kiri memberi petunjuk kuat maknanya berkaitan dengan ucapan.",
+      "strokes": 9,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v24.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "说汉语", "pinyin": "shuō Hànyǔ", "meaningId": "berbicara Mandarin" }
+      ],
+      "exampleSentence": {
+        "hanzi": "她说汉语很好。",
+        "pinyin": "Tā shuō Hànyǔ hěn hǎo.",
+        "meaningId": "Bahasa Mandarinnya sangat bagus.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v24-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u02-v25",
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "toneNumbers": [4, 3, 0],
+      "toneLabel": "Sandhi yì + N3 + erhua",
+      "meaningId": "sedikit",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "一 berubah menjadi yì (N4) di depan 点 (N3), lalu diakhiri bunyi melengkung 'r' khas utara.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u02/v25.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "adv",
+      "collocations": [
+        { "hanzi": "一点儿汉语", "pinyin": "yìdiǎnr Hànyǔ", "meaningId": "sedikit bahasa Mandarin" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "meaningId": "Saya bisa berbicara sedikit bahasa Mandarin.",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/v25-ex.mp3"
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Bertanya Negara & Siapa Tanpa Menumpuk 吗",
+    "episodeLabel": "HSK 3.0 L1 · Episode 2 (G1-04 · G1-05 · G1-06)",
+    "podcastAudioUrl": "/assets/audio/hsk3-l1-u02/podcast.mp3",
+    "durationSeconds": 98,
+    "podcastScript": "Di Unit 2 kita memperluas obrolan pertama ke asal negara, teman kelompok, dan bahasa yang dikuasai. Ada tiga aturan penting. Pertama, G1-04: saat memakai kata tanya khusus seperti 什么 (apa), 谁 (siapa), atau 哪 (mana), letakkan kata tanya tepat di posisi jawabannya. Kamu adalah orang Tiongkok -> 你是中国人. Ganti Tiongkok dengan 哪国 -> 你是哪国人？ Ingat: dilarang keras menambahkan 吗 di ujung! Salah besar kalau bilang 你是哪国人吗？ Kedua, G1-05: untuk pronomina jamak, cukup tambahkan 们 di belakang 我, 你, 他, atau 她. Jadilah 我们, 你们, 他们, dan 她们. Gunakan 您 saat menyapa guru atau klien sebagai bentuk hormat. Ketiga, G1-06: urutan kepemilikan dengan 的 adalah kebalikan dari bahasa Indonesia! Kalau bahasa Indonesia bilang 'guru saya', bahasa Mandarin membaliknya menjadi 'saya punya guru': 我的老师. Untuk relasi akrab, 的 boleh disingkat, tetapi di tahap A1 biasakan memakainya dengan jelas.",
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "HSK 3.0 Level 1 · Blok 1",
+        "headline": "Asal Negara, Kelompok & Kepemilikan",
+        "subheadline": "Tanya dengan 什么 / 谁 / 哪 tanpa 吗, buat jamak dengan 们, dan balik urutan kepemilikan dengan 的."
+      },
+      {
+        "type": "formula_box",
+        "label": "G1-04 · Tanya Kata Khusus",
+        "formula": "Subjek + Kata Kerja + (什么 / 谁 / 哪) [TANPA 吗!]",
+        "explanation": "Kata tanya menempati posisi persis di mana jawaban akan muncul. Jangan tambahkan 吗 di akhir kalimat.",
+        "examples": [
+          { "hanzi": "你叫什么名字？", "pinyin": "Nǐ jiào shénme míngzi?", "meaningId": "Siapa namamu?" },
+          { "hanzi": "你是哪国人？", "pinyin": "Nǐ shì nǎ guó rén?", "meaningId": "Kamu orang negara mana?" },
+          { "hanzi": "她是谁？", "pinyin": "Tā shì shéi?", "meaningId": "Dia siapa?" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "G1-05 & G1-06 · Jamak 们 & Kepemilikan 的",
+        "formula": "我/你/他/她 + 们   |   Pemilik + 的 + Nomina",
+        "explanation": "Tambahkan 们 untuk membentuk pronomina jamak. Urutan kepemilikan selalu Pemilik dulu, diikuti 的, baru bendanya.",
+        "examples": [
+          { "hanzi": "我们都是印尼人。", "pinyin": "Wǒmen dōu shì Yìnní rén.", "meaningId": "Kami semua orang Indonesia." },
+          { "hanzi": "我的汉语老师", "pinyin": "wǒ de Hànyǔ lǎoshī", "meaningId": "guru bahasa Mandarin saya" }
+        ]
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Obrolan istirahat antar peserta kelas internasional",
+        "lines": [
+          { "speaker": "A", "speakerName": "Lina", "hanzi": "请问，你是哪国人？", "pinyin": "Qǐngwèn, nǐ shì nǎ guó rén?", "meaningId": "Permisi, kamu orang negara mana?" },
+          { "speaker": "B", "speakerName": "Andi", "hanzi": "我是印尼人，我会说一点儿汉语。你呢？", "pinyin": "Wǒ shì Yìnní rén, wǒ huì shuō yìdiǎnr Hànyǔ. Nǐ ne?", "meaningId": "Saya orang Indonesia, bisa bicara sedikit Mandarin. Kalau kamu?" },
+          { "speaker": "A", "speakerName": "Lina", "hanzi": "我是中国人。他们是谁？", "pinyin": "Wǒ shì Zhōngguó rén. Tāmen shì shéi?", "meaningId": "Saya orang Tiongkok. Mereka siapa?" },
+          { "speaker": "B", "speakerName": "Andi", "hanzi": "他们都是我的朋友，也是印尼人！", "pinyin": "Tāmen dōu shì wǒ de péngyou, yě shì Yìnní rén!", "meaningId": "Mereka semua teman saya, juga orang Indonesia!" }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Dua Jebakan Klasik Pemula",
+        "wrongExample": "你是哪国人吗？",
+        "wrongPinyin": "Nǐ shì nǎ guó rén ma?",
+        "rightExample": "你是哪国人？",
+        "rightPinyin": "Nǐ shì nǎ guó rén?",
+        "correction": "Hapus 吗 jika sudah ada 哪 / 什么 / 谁! Selain itu, ingat kepemilikan terbalik dari Indonesia: tulis 我的老师 (bukan 老师我的)."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "hsk3l1u02-ex01",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan perkenalan kewarganegaraan ini! Siapa pembicaranya?",
+      "spokenText": "我是印尼人，很高兴认识你们。",
+      "spokenPinyin": "Wǒ shì Yìnní rén, hěn gāoxìng rènshi nǐmen.",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex01.mp3",
+      "options": [
+        { "label": "Orang Indonesia yang menyapa sekelompok teman", "sublabel": "印尼人 + 你们" },
+        { "label": "Orang Jepang yang menyapa gurunya", "sublabel": "日本人 + 您" },
+        { "label": "Orang Amerika yang berpamitan pulang", "sublabel": "美国人 + 再见" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Tangkap kata 印尼人 (orang Indonesia) dan 你们 (kalian).",
+      "explanation": "我是印尼人 berarti 'saya orang Indonesia', dan 你们 menandakan lawan bicara lebih dari satu orang.",
+      "vocabId": "hsk3l1u02-v12"
+    },
+    {
+      "id": "hsk3l1u02-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Bedakan kata tanya 哪 (mana) dan kata tunjuk 那 (itu)!",
+      "spokenText": "哪",
+      "spokenPinyin": "nǎ",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex02.mp3",
+      "contrastLabel": "nǎ (Nada 3, mana) vs nà (Nada 4, itu)",
+      "pairOptions": [
+        { "hanzi": "哪", "pinyin": "nǎ", "meaningId": "mana (Nada 3 rendah melengkung)" },
+        { "hanzi": "那", "pinyin": "nà", "meaningId": "itu (Nada 4 tegas turun)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Suara yang turun pelan ke dasar tenggorokan adalah Nada 3 (哪).",
+      "explanation": "哪 (nǎ, Nada 3) dipakai untuk bertanya ('哪国人'), sedangkan 那 (nà, Nada 4) menunjuk objek ('itu').",
+      "vocabId": "hsk3l1u02-v01"
+    },
+    {
+      "id": "hsk3l1u02-ex03",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Apa arti kalimat kemampuan bahasa yang baru saja diputar?",
+      "spokenText": "我们都会说一点儿汉语。",
+      "spokenPinyin": "Wǒmen dōu huì shuō yìdiǎnr Hànyǔ.",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex03.mp3",
+      "options": [
+        { "label": "Kami semua bisa berbicara sedikit bahasa Mandarin.", "sublabel": "都 + 会说 + 一点儿" },
+        { "label": "Kami tidak bisa berbicara bahasa Mandarin.", "sublabel": "Makna negatif" },
+        { "label": "Mereka semua adalah guru bahasa Mandarin.", "sublabel": "Kalimat identitas" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Perhatikan kombinasi 都 (semua), 会说 (bisa bicara), dan 一点儿 (sedikit).",
+      "explanation": "我们都会说一点儿汉语 menyatakan seluruh anggota kelompok bisa berbicara sedikit bahasa Mandarin.",
+      "vocabId": "hsk3l1u02-v22"
+    },
+    {
+      "id": "hsk3l1u02-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u04",
+      "prompt": "Ulasan Spiral Vokal Modul 0: Dengarkan baik-baik beda vokal 'ei' dan 'ui'!",
+      "spokenText": "谁",
+      "spokenPinyin": "shéi",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex04.mp3",
+      "contrastLabel": "shéi (siapa) vs shuǐ (air)",
+      "pairOptions": [
+        { "hanzi": "谁", "pinyin": "shéi", "meaningId": "siapa (Nada 2, vokal ei)" },
+        { "hanzi": "水", "pinyin": "shuǐ", "meaningId": "air (Nada 3, vokal ui)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Fokus pada tidak adanya bunyi bibir membulat 'u' — ini naik murni 'shéi!'.",
+      "explanation": "Mengulas vokal majemuk m0-u04: 谁 (shéi, Nada 2) diucapkan dengan vokal ei datar-naik, berbeda dari 水 (shuǐ, Nada 3) yang berbibir bulat ui.",
+      "vocabId": "hsk3l1u02-v02"
+    },
+    {
+      "id": "hsk3l1u02-ex05",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-04",
+      "prompt": "Tirukan pertanyaan asal negara ini dengan intonasi santun dan tegas!",
+      "targetHanzi": "请问，你是哪国人？",
+      "targetPinyin": "Qǐngwèn, nǐ shì nǎ guó rén?",
+      "meaningId": "Permisi, kamu orang negara mana?",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex05.mp3",
+      "prosodyFocus": "Jeda setelah 请问 + penekanan jelas pada kata tanya 哪",
+      "stressTokens": ["请问", "哪国人"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan menambahkan bunyi 'ma' di akhir kalimat!",
+      "explanation": "Pertanyaan kata khusus (G1-04) menekankan kata tanya 哪 di tengah kalimat tanpa menaikkan nada ujung seperti 吗.",
+      "vocabId": "hsk3l1u02-v01"
+    },
+    {
+      "id": "hsk3l1u02-ex06",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "hsk3-l1-u01",
+      "grammarId": "G1-03",
+      "prompt": "Ulasan Spiral Unit 1: Temanmu melempar pertanyaan balik '你呢？' — bagaimana jawaban terbaikmu?",
+      "scenarioContext": "Lanjutan perkenalan asal negara di kafe kampus.",
+      "register": "spoken",
+      "interlocutorName": "Lina",
+      "interlocutorLine": {
+        "hanzi": "我是中国人，你呢？",
+        "pinyin": "Wǒ shì Zhōngguó rén, nǐ ne?",
+        "meaningId": "Saya orang Tiongkok, kalau kamu?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/ex06.mp3"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "我是印尼人，我会说一点儿汉语。",
+          "pinyin": "Wǒ shì Yìnní rén, wǒ huì shuō yìdiǎnr Hànyǔ.",
+          "meaningId": "Saya orang Indonesia, saya bisa bicara sedikit Mandarin.",
+          "appropriatenessNote": "Menjawab pertanyaan balik secara utuh dan ramah."
+        },
+        {
+          "hanzi": "对不起！",
+          "pinyin": "Duìbuqǐ!",
+          "meaningId": "Maaf!",
+          "appropriatenessNote": "Tidak sesuai konteks pertanyaan asal negara."
+        },
+        {
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaningId": "Sampai jumpa!",
+          "appropriatenessNote": "Terlalu cepat mengakhiri percakapan."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Ingat pola Unit 1 (G1-03): 你呢？ langsung dijawab dengan identitas asal negaramu.",
+      "explanation": "Pertanyaan elipsis 你呢？ dari hsk3-l1-u01 langsung dijawab memakai pola 我是印尼人。",
+      "vocabId": "hsk3l1u02-v11"
+    },
+    {
+      "id": "hsk3l1u02-ex07",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-05",
+      "prompt": "Dosen bertanya tentang sekelompok mahasiswa di dekatmu. Bagaimana jawabanmu?",
+      "scenarioContext": "Kamu berdiri bersama tiga teman sekelas asal Indonesia.",
+      "register": "neutral",
+      "interlocutorName": "Guru Li",
+      "interlocutorLine": {
+        "hanzi": "他们是谁？",
+        "pinyin": "Tāmen shì shéi?",
+        "meaningId": "Mereka siapa?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/ex07.mp3"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "他们都是我的朋友，也是学生。",
+          "pinyin": "Tāmen dōu shì wǒ de péngyou, yě shì xuéshēng.",
+          "meaningId": "Mereka semua teman saya, juga pelajar.",
+          "appropriatenessNote": "Akurat memakai 他们, 都, 的, dan 也."
+        },
+        {
+          "hanzi": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "meaningId": "Kamu orang negara mana?",
+          "appropriatenessNote": "Tidak menjawab pertanyaan tentang 'mereka'."
+        },
+        {
+          "hanzi": "没关系。",
+          "pinyin": "Méi guānxi.",
+          "meaningId": "Tidak apa-apa.",
+          "appropriatenessNote": "Hanya untuk menjawab permintaan maaf."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Gunakan pronomina jamak 他们 + 都 untuk menjawab pertanyaan tentang lebih dari satu orang.",
+      "explanation": "Aturan G1-05 dan G1-06 berpadu mulus: 他们都是我的朋友。",
+      "vocabId": "hsk3l1u02-v19"
+    },
+    {
+      "id": "hsk3l1u02-ex08",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-06",
+      "prompt": "Tirukan kalimat memperkenalkan guru dengan jeda ritmis yang tepat!",
+      "targetHanzi": "她是我的汉语老师，她是中国人。",
+      "targetPinyin": "Tā shì wǒ de Hànyǔ lǎoshī, tā shì Zhōngguó rén.",
+      "meaningId": "Dia adalah guru bahasa Mandarin saya, dia orang Tiongkok.",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex08.mp3",
+      "prosodyFocus": "Partikel 的 ringan dan cepat + pemenggalan 我的/汉语老师",
+      "stressTokens": ["我的", "汉语老师", "中国人"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan menahan bunyi 'de'; biarkan mengalir halus menghubungkan 我 dan 汉语老师.",
+      "explanation": "Ucapkan frasa atributif 我的汉语老师 sebagai satu kesatuan napas sebelum koma.",
+      "vocabId": "hsk3l1u02-v03"
+    },
+    {
+      "id": "hsk3l1u02-ex09",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "hsk3-l1-u01",
+      "prompt": "Ulasan Spiral Unit 1 (不是 + 是): Negara mana yang benar untuk orang ini?",
+      "spokenText": "他不是美国人，他是英国人。",
+      "spokenPinyin": "Tā bú shì Měiguó rén, tā shì Yīngguó rén.",
+      "audioUrl": "/assets/audio/hsk3-l1-u02/ex09.mp3",
+      "options": [
+        { "label": "Orang Inggris (bukan orang Amerika)", "sublabel": "英国人" },
+        { "label": "Orang Amerika (bukan orang Inggris)", "sublabel": "美国人" },
+        { "label": "Orang Prancis", "sublabel": "法国人" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Dengarkan negara setelah 是 (bukan setelah 不是).",
+      "explanation": "Mengulas pola identitas G1-01 & sandhi bú shì: setelah 不是 adalah 美国人, identitas sebenarnya adalah 英国人.",
+      "vocabId": "hsk3l1u02-v15"
+    },
+    {
+      "id": "hsk3l1u02-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 哪 (mana) dalam 9 goresan berurutan!",
+      "character": "哪",
+      "pinyin": "nǎ",
+      "meaningId": "mana / yang mana",
+      "radical": "口",
+      "phoneticComponent": "那",
+      "mnemonic": "Tulis mulut kecil 口 (3 goresan) di kiri, lalu komponen 那 (6 goresan) di sebelah kanan.",
+      "strokes": 9,
+      "mascotHint": "Struktur kiri-tengah-kanan: selesaikan 口 dulu sebelum bagian tengah dan telinga kanan 阝.",
+      "explanation": "哪 terdiri dari 9 goresan: 3 goresan radikal 口 + 6 goresan komponen 那.",
+      "vocabId": "hsk3l1u02-v01"
+    },
+    {
+      "id": "hsk3l1u02-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 的 (milik/penanda atribut) dengan 8 goresan!",
+      "character": "的",
+      "pinyin": "de",
+      "meaningId": "kepemilikan / atribut",
+      "radical": "白",
+      "phoneticComponent": "勺",
+      "mnemonic": "Selesaikan kotak 白 (5 goresan) di kiri, kemudian lengkungan 勺 dengan titik tengah (3 goresan) di kanan.",
+      "strokes": 8,
+      "mascotHint": "Ini karakter paling sering muncul di seluruh bahasa Mandarin — latih proporsi 白 agar rapi!",
+      "explanation": "的 terdiri dari 8 goresan: 5 goresan 白 di kiri diikuti 3 goresan 勺 di kanan.",
+      "vocabId": "hsk3l1u02-v03"
+    },
+    {
+      "id": "hsk3l1u02-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 们 (jamak orang) dalam 5 goresan tepat!",
+      "character": "们",
+      "pinyin": "men",
+      "meaningId": "penanda jamak pronomina",
+      "radical": "亻",
+      "phoneticComponent": "门",
+      "mnemonic": "Tulis orang berdiri 亻 (2 goresan) lalu pintu 门 (3 goresan: titik, garis vertikal, sudut kanan).",
+      "strokes": 5,
+      "mascotHint": "Pada pintu 门, titik kecil kiri atas selalu ditulis duluan sebelum dinding kirinya.",
+      "explanation": "们 memiliki 5 goresan (2 goresan 亻 + 3 goresan 门).",
+      "vocabId": "hsk3l1u02-v04"
+    },
+    {
+      "id": "hsk3l1u02-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 也 (juga) dalam 3 goresan mulus!",
+      "character": "也",
+      "pinyin": "yě",
+      "meaningId": "juga",
+      "radical": "乙",
+      "phoneticComponent": "—",
+      "mnemonic": "Goresan horizontal-belok-kait panjang, garis vertikal tengah, lalu lengkungan kait bawah ke kanan.",
+      "strokes": 3,
+      "mascotHint": "Ingat urutannya: sayap miring dulu, tiang tengah kedua, kait alas terakhir.",
+      "explanation": "也 hanya terdiri dari 3 goresan tetapi sangat penting karena juga muncul di dalam 他 dan 她.",
+      "vocabId": "hsk3l1u02-v05"
+    },
+    {
+      "id": "hsk3l1u02-ex14",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "prompt": "Pilih radikal kiri yang benar pada karakter kuota tulis 谁 (siapa)!",
+      "targetChar": "谁",
+      "pinyin": "shéi",
+      "meaningId": "siapa",
+      "options": [
+        { "radical": "讠", "label": "Yánzìpáng", "cue": "Ucapan / bahasa / kata" },
+        { "radical": "亻", "label": "Dānrénpáng", "cue": "Orang berdiri" },
+        { "radical": "氵", "label": "Sāndiǎnshuǐ", "cue": "Air / cairan" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Karakter yang berkaitan dengan berbicara atau bertanya seperti 谁, 说, 认识 selalu memakai radikal ini.",
+      "explanation": "谁 memakai radikal 讠 (Yánzìpáng, radikal bicara) di sebelah kiri — sama dengan 认识, 请问, dan 说.",
+      "vocabId": "hsk3l1u02-v02"
+    },
+    {
+      "id": "hsk3l1u02-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G1-04",
+      "prompt": "Temukan partikel terlarang pada pertanyaan 'Kamu orang negara mana?' ini!",
+      "targetMeaningId": "Kamu orang negara mana?",
+      "segments": [
+        { "hanzi": "你是", "pinyin": "nǐ shì" },
+        { "hanzi": "哪国人", "pinyin": "nǎ guó rén" },
+        { "hanzi": "吗？", "pinyin": "ma?" }
+      ],
+      "errorSegmentIndex": 2,
+      "correctionOptions": [
+        { "label": "Hapus 吗 (sudah ada kata tanya 哪)", "hanziDisplay": "—", "isDelete": true },
+        { "label": "Ganti 吗 dengan 呢", "hanziDisplay": "呢", "pinyinDisplay": "ne" },
+        { "label": "Ganti 吗 dengan 的", "hanziDisplay": "的", "pinyinDisplay": "de" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "你是哪国人？",
+      "correctedSentencePinyin": "Nǐ shì nǎ guó rén?",
+      "mascotHint": "Jika sudah ada 什么, 谁, atau 哪, dilarang memakai 吗!",
+      "explanation": "Menurut aturan G1-04, kata tanya khusus tidak boleh digabung dengan 吗. Hapus 吗 → 你是哪国人？",
+      "vocabId": "hsk3l1u02-v01"
+    },
+    {
+      "id": "hsk3l1u02-ex16",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G1-06",
+      "prompt": "Perbaiki urutan kepemilikan yang terbawa pola bahasa Indonesia!",
+      "targetMeaningId": "Dia adalah guru saya.",
+      "segments": [
+        { "hanzi": "他是", "pinyin": "tā shì" },
+        { "hanzi": "老师我的", "pinyin": "lǎoshī wǒ de" },
+        { "hanzi": "。", "pinyin": "." }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Balik urutan → 我的老师", "hanziDisplay": "我的老师", "pinyinDisplay": "wǒ de lǎoshī" },
+        { "label": "Ubah menjadi 老师我", "hanziDisplay": "老师我", "pinyinDisplay": "lǎoshī wǒ" },
+        { "label": "Ubah menjadi 老师的我", "hanziDisplay": "老师的我", "pinyinDisplay": "lǎoshī de wǒ" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "他是我的老师。",
+      "correctedSentencePinyin": "Tā shì wǒ de lǎoshī.",
+      "mascotHint": "Dalam Mandarin, pemilik selalu datang lebih dulu sebelum bendanya!",
+      "explanation": "Sesuai G1-06: Pemilik (我) + 的 + Nomina (老师) = 我的老师.",
+      "vocabId": "hsk3l1u02-v03"
+    },
+    {
+      "id": "hsk3l1u02-ex17",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G1-05",
+      "prompt": "Susun kalimat: 'Mereka semua adalah teman saya.'",
+      "targetMeaningId": "Mereka semua adalah teman saya.",
+      "spokenText": "他们都是我的朋友。",
+      "spokenPinyin": "Tāmen dōu shì wǒ de péngyou.",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "他们", "pinyin": "tāmen", "meaningId": "mereka" },
+        { "id": "wb-2", "hanzi": "都", "pinyin": "dōu", "meaningId": "semuanya" },
+        { "id": "wb-3", "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+        { "id": "wb-4", "hanzi": "我的", "pinyin": "wǒ de", "meaningId": "saya punya" },
+        { "id": "wb-5", "hanzi": "朋友", "pinyin": "péngyou", "meaningId": "teman" }
+      ],
+      "correctOrder": ["他们", "都", "是", "我的", "朋友"],
+      "mascotHint": "Urutan tepat: Subjek jamak → 都 → 是 → pemilik + 的 + benda.",
+      "explanation": "Menggabungkan G1-05 (他们) dan G1-06 (我的朋友) dengan 都 tepat sebelum 是.",
+      "vocabId": "hsk3l1u02-v19"
+    },
+    {
+      "id": "hsk3l1u02-ex18",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "hsk3-l1-u01",
+      "grammarId": "G1-04",
+      "prompt": "Ulasan Spiral Unit 1 + Kata Tanya 什么: 'Permisi, siapa namamu?'",
+      "targetMeaningId": "Permisi, siapa namamu?",
+      "spokenText": "请问，你叫什么名字？",
+      "spokenPinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "请问，", "pinyin": "qǐngwèn,", "meaningId": "permisi tanya" },
+        { "id": "wb-2", "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" },
+        { "id": "wb-3", "hanzi": "叫", "pinyin": "jiào", "meaningId": "bernama" },
+        { "id": "wb-4", "hanzi": "什么", "pinyin": "shénme", "meaningId": "apa" },
+        { "id": "wb-5", "hanzi": "名字", "pinyin": "míngzi", "meaningId": "nama" }
+      ],
+      "correctOrder": ["请问，", "你", "叫", "什么", "名字"],
+      "mascotHint": "Letakkan 什么 persis sebelum 名字, dan jangan tambah 吗!",
+      "explanation": "Menggabungkan kosakata Unit 1 (请问, 叫, 名字) dengan kata tanya 什么 (G1-04).",
+      "vocabId": "hsk3l1u02-v06"
+    }
+  ],
+  "videoImmersion": {
+    "title": "Pertemuan Internasional di Kelas Mandarin",
+    "settingLabel": "Ruang Diskusi Kampus · Siang",
+    "settingDescription": "Lina dan Andi mengobrol santai bersama mahasiswa baru dari berbagai negara sambil berlatih menanyakan asal negara & bahasa.",
+    "partnerName": "Lina",
+    "partnerRole": "Teman Sekelas Tiongkok",
+    "durationSeconds": 46,
+    "dialogue": [
+      {
+        "id": "hsk3l1u02-d1",
+        "start": 0,
+        "end": 12,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Sekelas",
+        "hanzi": "你好！请问，你叫什么名字？你是哪国人？",
+        "pinyin": "Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi? Nǐ shì nǎ guó rén?",
+        "meaningId": "Halo! Permisi, siapa namamu? Kamu orang negara mana?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/d1.mp3",
+        "tokens": [
+          { "hanzi": "什么", "pinyin": "shénme", "meaningId": "apa" },
+          { "hanzi": "名字", "pinyin": "míngzi", "meaningId": "nama" },
+          { "hanzi": "哪国人", "pinyin": "nǎ guó rén", "meaningId": "orang negara mana" }
+        ]
+      },
+      {
+        "id": "hsk3l1u02-d2",
+        "start": 12,
+        "end": 24,
+        "speaker": "B",
+        "speakerName": "Andi",
+        "speakerRole": "Mahasiswa Indonesia",
+        "hanzi": "我叫安迪，我是印尼人。你是中国人吗？",
+        "pinyin": "Wǒ jiào Āndí, wǒ shì Yìnní rén. Nǐ shì Zhōngguó rén ma?",
+        "meaningId": "Nama saya Andi, saya orang Indonesia. Apakah kamu orang Tiongkok?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/d2.mp3",
+        "tokens": [
+          { "hanzi": "我叫", "pinyin": "wǒ jiào", "meaningId": "nama saya" },
+          { "hanzi": "印尼人", "pinyin": "Yìnní rén", "meaningId": "orang Indonesia" },
+          { "hanzi": "中国人", "pinyin": "Zhōngguó rén", "meaningId": "orang Tiongkok" }
+        ]
+      },
+      {
+        "id": "hsk3l1u02-d3",
+        "start": 24,
+        "end": 35,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Sekelas",
+        "hanzi": "是的，我是中国人！他们是谁？",
+        "pinyin": "Shì de, wǒ shì Zhōngguó rén! Tāmen shì shéi?",
+        "meaningId": "Betul, saya orang Tiongkok! Mereka siapa?",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/d3.mp3",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "中国人", "pinyin": "Zhōngguó rén", "meaningId": "orang Tiongkok" },
+          { "hanzi": "他们", "pinyin": "tāmen", "meaningId": "mereka" },
+          { "hanzi": "谁", "pinyin": "shéi", "meaningId": "siapa" }
+        ]
+      },
+      {
+        "id": "hsk3l1u02-d4",
+        "start": 35,
+        "end": 46,
+        "speaker": "B",
+        "speakerName": "Andi",
+        "speakerRole": "Mahasiswa Indonesia",
+        "hanzi": "他们都是我的朋友，我们都会说一点儿汉语！",
+        "pinyin": "Tāmen dōu shì wǒ de péngyou, wǒmen dōu huì shuō yìdiǎnr Hànyǔ!",
+        "meaningId": "Mereka semua teman saya, kami semua bisa bicara sedikit bahasa Mandarin!",
+        "audioUrl": "/assets/audio/hsk3-l1-u02/d4.mp3",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "都是", "pinyin": "dōu shì", "meaningId": "semuanya adalah" },
+          { "hanzi": "我的朋友", "pinyin": "wǒ de péngyou", "meaningId": "teman saya" },
+          { "hanzi": "会说", "pinyin": "huì shuō", "meaningId": "bisa berbicara" },
+          { "hanzi": "一点儿汉语", "pinyin": "yìdiǎnr Hànyǔ", "meaningId": "sedikit Mandarin" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "hsk3l1u02-vc1",
+        "pauseAtSeconds": 12,
+        "question": "Mengapa pertanyaan Lina '你是哪国人？' TIDAK memakai partikel 吗?",
+        "options": [
+          "Karena sudah memiliki kata tanya khusus 哪 (G1-04).",
+          "Karena kalimatnya memakai bentuk jamak.",
+          "Karena berada di awal percakapan."
+        ],
+        "correctIndex": 0,
+        "explanation": "Sesuai G1-04, pertanyaan dengan 什么/谁/哪 tidak boleh ditambahi 吗."
+      },
+      {
+        "id": "hsk3l1u02-vc2",
+        "pauseAtSeconds": 40,
+        "question": "Pilih terjemahan yang tepat untuk '我的朋友'!",
+        "options": [
+          "Teman saya (urutan pemilik + 的 + nomina).",
+          "Saya adalah teman.",
+          "Teman mereka semua."
+        ],
+        "correctIndex": 0,
+        "explanation": "Sesuai G1-06, kepemilikan di Mandarin membalik urutan bahasa Indonesia: 我的朋友 = teman saya."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-hsk3-l1-u02",
+      "title": "Obrolan Asal Negara & Teman Sekelas",
+      "settingLabel": "Kafe Internasional Kampus",
+      "userRole": "Mahasiswa asal Indonesia yang memperkenalkan diri dan teman",
+      "laoshiRole": "Bao Laoshi",
+      "communicativeGoal": "Sebutkan kewarganegaraanmu, tanyakan balik asal negara/bahasa Bao Laoshi memakai 哪 atau 呢, dan kenalkan seorang teman memakai pola 我的.",
+      "register": "spoken",
+      "targetVocabIds": ["hsk3l1u02-v01", "hsk3l1u02-v03", "hsk3l1u02-v12", "hsk3l1u02-v17", "hsk3l1u02-v22"],
+      "targetGrammarIds": ["G1-04", "G1-05", "G1-06"],
+      "starterPrompt": {
+        "hanzi": "你好！请问，你是哪国人？你会说汉语吗？",
+        "pinyin": "Nǐ hǎo! Qǐngwèn, nǐ shì nǎ guó rén? Nǐ huì shuō Hànyǔ ma?",
+        "meaningId": "Halo! Permisi, kamu orang negara mana? Apakah kamu bisa bicara Mandarin?"
+      },
+      "suggestedOpeners": [
+        "我是印尼人，我会说一点儿汉语。您呢？",
+        "他们都是我的朋友，我们都是学生。",
+        "请问，您是哪国人？"
+      ],
+      "canDoPassCriteria": [
+        "Menjawab kewarganegaraan dengan benar memakai pola 我是...人.",
+        "Mengajukan minimal satu pertanyaan dengan 什么 / 谁 / 哪 tanpa menambah 吗.",
+        "Menggunakan minimal satu pronomina jamak (我们/你们/他们) atau kepemilikan dengan 的.",
+        "Menyelesaikan minimal 3 giliran percakapan yang alami."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

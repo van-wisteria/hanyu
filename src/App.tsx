@@ -3,6 +3,7 @@ import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import { BottomNav } from './components/layout/BottomNav';
 import { LaoshiFab } from './components/layout/LaoshiFab';
 import { TopBar } from './components/layout/TopBar';
+import { CheckpointPlayer } from './components/lesson/CheckpointPlayer';
 import { UnitPlayer } from './components/lesson/UnitPlayer';
 import { HanziTab } from './components/tabs/HanziTab';
 import { LearnTab } from './components/tabs/LearnTab';
@@ -11,7 +12,9 @@ import { ReviewTab } from './components/tabs/ReviewTab';
 import { ErrorBoundary } from './components/ui/ErrorBoundary';
 import { LearningProvider } from './context/LearningContext';
 import { UserDataProvider, useUserData } from './context/UserDataContext';
+import { getLevelMeta } from './data/curriculum';
 import { ActiveTab, PandaMood, UnitData } from './types/app';
+import { CheckpointAssessmentData, UnitDataV2 } from './types/curriculum';
 
 const DEFAULT_MOOD_BY_TAB: Record<ActiveTab, PandaMood> = {
   learn: 'idle',
@@ -24,7 +27,9 @@ const HanyuAppShell: React.FC = () => {
   const { profile } = useUserData();
   const [activeTab, setActiveTab] = useState<ActiveTab>('learn');
   const [mascotMood, setMascotMood] = useState<PandaMood>('idle');
-  const [activeUnit, setActiveUnit] = useState<UnitData | null>(null);
+  const [activeUnit, setActiveUnit] = useState<UnitData | UnitDataV2 | null>(null);
+  const [activeCheckpoint, setActiveCheckpoint] =
+    useState<CheckpointAssessmentData | null>(null);
 
   const handleTabChange = (nextTab: ActiveTab) => {
     setActiveTab(nextTab);
@@ -32,10 +37,12 @@ const HanyuAppShell: React.FC = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const levelLabel =
-    profile.completedNodes.includes('m0-u01')
-      ? 'HSK 1 · Unit 1'
-      : 'Zero Beginner · Modul 0';
+  const activeLevelMeta = getLevelMeta(profile.currentLevelId ?? 'M0');
+  const levelLabel = activeLevelMeta
+    ? activeLevelMeta.hsk3Band === 0
+      ? 'Pre-A1 · Modul 0'
+      : `HSK 3.0 L${activeLevelMeta.hsk3Band} · ${activeLevelMeta.cefrLevel}`
+    : 'Pre-A1 · Modul 0';
 
   return (
     <MotionConfig reducedMotion="user">
@@ -72,8 +79,8 @@ const HanyuAppShell: React.FC = () => {
           <path d="M 56 355 C 108 334, 150 350, 166 378 C 120 385, 86 375, 56 355 Z" />
         </svg>
 
-        {/* Centered Mobile-First App Shell */}
-        <div className="relative z-10 w-full max-w-[430px] min-h-dvh bg-cream-50 flex flex-col sm:border-x-2 sm:border-cream-300/90 sm:shadow-[0_12px_48px_rgba(31,43,36,0.08)]">
+        {/* Responsive App Shell (Full-width mobile, max-w-5xl centered desktop) */}
+        <div className="relative z-10 w-full max-w-5xl min-h-dvh bg-cream-50 flex flex-col lg:border-x-2 lg:border-cream-300/90 lg:shadow-[0_12px_48px_rgba(31,43,36,0.08)]">
           {/* Top Bar: Brand + Live Streak, XP, Hearts */}
           <TopBar
             stats={{
@@ -87,7 +94,7 @@ const HanyuAppShell: React.FC = () => {
           />
 
           {/* Main Tab Content Viewport */}
-          <main className="flex-1 px-4 pt-4">
+          <main className="flex-1 px-4 sm:px-6 lg:px-8 pt-5 pb-6">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeTab}
@@ -101,6 +108,7 @@ const HanyuAppShell: React.FC = () => {
                     mood={mascotMood}
                     onChangeMood={setMascotMood}
                     onStartUnit={(unit) => setActiveUnit(unit)}
+                    onStartCheckpoint={(cp) => setActiveCheckpoint(cp)}
                   />
                 )}
                 {activeTab === 'review' && (
@@ -133,8 +141,16 @@ const HanyuAppShell: React.FC = () => {
         />
       )}
 
+      {/* Full-Screen Checkpoint Evaluation Modal */}
+      {activeCheckpoint && (
+        <CheckpointPlayer
+          checkpoint={activeCheckpoint}
+          onClose={() => setActiveCheckpoint(null)}
+        />
+      )}
+
       {/* Floating Context-Aware Laoshi AI Tutor (Accessible on Tabs & Inside Units) */}
-      <LaoshiFab inLesson={Boolean(activeUnit)} />
+      <LaoshiFab inLesson={Boolean(activeUnit || activeCheckpoint)} />
     </MotionConfig>
   );
 };

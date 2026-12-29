@@ -6,7 +6,6 @@ import {
   ChevronDown,
   ChevronUp,
   Headphones,
-  Loader2,
   Pause,
   Play,
   RotateCcw,
@@ -16,7 +15,7 @@ import {
 } from 'lucide-react';
 import { TeacherTalkData } from '../../types/app';
 import {
-  fetchTtsAudioUrl,
+  playBrowserSpeech,
   playMandarinAudio,
   stopAllAudio,
 } from '../../utils/audioPlayer';
@@ -38,7 +37,7 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
   onCompleteStage,
 }) => {
   const [isPlaying, setIsPlaying] = useState(false);
-  const [isLoadingAudio, setIsLoadingAudio] = useState(false);
+  const [audioSource, setAudioSource] = useState<'static' | 'browser' | null>(null);
   const [audioError, setAudioError] = useState<string | null>(null);
   const [currentTime, setCurrentTime] = useState(0);
   const [audioDuration, setAudioDuration] = useState<number>(
@@ -49,14 +48,24 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
 
   const duration = Math.max(1, audioDuration);
   const playbackRate = SPEED_OPTIONS[speedIndex];
+  const hasStaticAudio = Boolean(data.podcastAudioUrl && data.podcastAudioUrl.trim().length > 0);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const speechTimerRef = useRef<number | null>(null);
   const mountedRef = useRef(true);
+
+  const clearSpeechTimer = () => {
+    if (speechTimerRef.current !== null) {
+      window.clearInterval(speechTimerRef.current);
+      speechTimerRef.current = null;
+    }
+  };
 
   // Stop audio cleanly on unmount
   useEffect(() => {
     mountedRef.current = true;
     return () => {
       mountedRef.current = false;
+      clearSpeechTimer();
       if (audioRef.current) {
         audioRef.current.pause();
         audioRef.current = null;
@@ -67,123 +76,136 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
 
   // Reset podcast player if unit changes
   useEffect(() => {
+    clearSpeechTimer();
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current = null;
     }
     setIsPlaying(false);
-    setIsLoadingAudio(false);
+    setAudioSource(null);
     setAudioError(null);
     setCurrentTime(0);
     setAudioDuration(Math.max(30, data.durationSeconds || 120));
-  }, [data.podcastScript, data.durationSeconds]);
+  }, [data.podcastAudioUrl, data.podcastScript, data.durationSeconds]);
 
-  const ensurePodcastAudio = async (): Promise<HTMLAudioElement | null> => {
-    if (audioRef.current) {
-      return audioRef.current;
-    }
-
-    setIsLoadingAudio(true);
+  const startBrowserPodcastFallback = (rate: number) => {
+    clearSpeechTimer();
+    setAudioSource('browser');
     setAudioError(null);
-    try {
-      const blobUrl = await fetchTtsAudioUrl({
-        text: data.podcastScript,
-        lang: 'id-ID',
-        voice: 'Puck',
-        stylePreset: 'indonesian_podcast',
-      });
+    setCurrentTime(0);
+    setIsPlaying(true);
 
-      if (!mountedRef.current) return null;
+    const tickMs = 250;
+    speechTimerRef.current = window.setInterval(() => {
+      if (!mountedRef.current) return;
+      setCurrentTime((prev) =>
+        Math.min(duration, Number((prev + (tickMs / 1000) * rate).toFixed(2)))
+      );
+    }, tickMs);
 
-      const audio = new Audio(blobUrl);
-      audio.playbackRate = playbackRate;
-      audio.onloadedmetadata = () => {
-        if (mountedRef.current && Number.isFinite(audio.duration) && audio.duration > 0) {
-          setAudioDuration(audio.duration);
-        }
-      };
-      audio.ontimeupdate = () => {
-        if (mountedRef.current) {
-          setCurrentTime(audio.currentTime);
-        }
-      };
-      audio.onended = () => {
+    void playBrowserSpeech(data.podcastScript, {
+      lang: 'id-ID',
+      rate,
+      onStart: () => {
+        if (mountedRef.current) setIsPlaying(true);
+      },
+      onEnd: () => {
+        clearSpeechTimer();
         if (mountedRef.current) {
           setIsPlaying(false);
-          setCurrentTime(
-            Number.isFinite(audio.duration) && audio.duration > 0
-              ? audio.duration
-              : duration
-          );
+          setCurrentTime(duration);
         }
-      };
-      audio.onerror = () => {
+      },
+      onError: () => {
+        clearSpeechTimer();
         if (mountedRef.current) {
           setIsPlaying(false);
-          setAudioError('Gagal memutar file audio podcast. Coba ketuk Putar lagi.');
+          setAudioError('Suara browser belum tersedia; kamu bisa membaca transkrip di bawah.');
         }
-      };
-
-      audioRef.current = audio;
-      return audio;
-    } catch (err) {
-      if (mountedRef.current) {
-        setAudioError(
-          err instanceof Error
-            ? err.message
-            : 'Gagal menyiapkan suara AI Bao Laoshi.'
-        );
-      }
-      return null;
-    } finally {
-      if (mountedRef.current) {
-        setIsLoadingAudio(false);
-      }
-    }
+      },
+    });
   };
 
   const handleTogglePlay = async () => {
-    if (isLoadingAudio) return;
-
-    if (isPlaying && audioRef.current) {
-      audioRef.current.pause();
+    if (isPlaying) {
+      clearSpeechTimer();
+      if (audioRef.current && audioSource === 'static') {
+        audioRef.current.pause();
+      } else {
+        stopAllAudio();
+      }
       setIsPlaying(false);
       return;
     }
 
-    // Stop any word-example audio before playing the podcast
     stopAllAudio();
+    setAudioError(null);
 
-    const audio = await ensurePodcastAudio();
-    if (!audio || !mountedRef.current) return;
-
-    if (audio.duration && currentTime >= audio.duration - 0.5) {
-      audio.currentTime = 0;
-      setCurrentTime(0);
-    }
-    audio.playbackRate = playbackRate;
-
-    try {
-      await audio.play();
-      if (mountedRef.current) {
-        setIsPlaying(true);
+    if (hasStaticAudio && data.podcastAudioUrl) {
+      let audio = audioRef.current;
+      if (!audio) {
+        audio = new Audio(data.podcastAudioUrl.trim());
+        audio.onloadedmetadata = () => {
+          if (mountedRef.current && Number.isFinite(audio!.duration) && audio!.duration > 0) {
+            setAudioDuration(audio!.duration);
+          }
+        };
+        audio.ontimeupdate = () => {
+          if (mountedRef.current) {
+            setCurrentTime(audio!.currentTime);
+          }
+        };
+        audio.onended = () => {
+          if (mountedRef.current) {
+            setIsPlaying(false);
+            setCurrentTime(
+              Number.isFinite(audio!.duration) && audio!.duration > 0
+                ? audio!.duration
+                : duration
+            );
+          }
+        };
+        audio.onerror = () => {
+          if (!mountedRef.current) return;
+          audioRef.current = null;
+          startBrowserPodcastFallback(playbackRate);
+        };
+        audioRef.current = audio;
       }
-    } catch {
-      if (mountedRef.current) {
-        setIsPlaying(false);
-        setAudioError('Browser menahan pemutaran otomatis. Ketuk Putar sekali lagi ya.');
+
+      if (audio.duration && currentTime >= audio.duration - 0.5) {
+        audio.currentTime = 0;
+        setCurrentTime(0);
+      }
+      audio.playbackRate = playbackRate;
+
+      try {
+        await audio.play();
+        if (mountedRef.current) {
+          setAudioSource('static');
+          setIsPlaying(true);
+        }
+        return;
+      } catch {
+        audioRef.current = null;
       }
     }
+
+    // Automatic free Web Speech API (id-ID) fallback when static audio is not yet populated
+    startBrowserPodcastFallback(playbackRate);
   };
 
   const handleSeek = (nextSec: number) => {
     const maxDur =
-      audioRef.current && Number.isFinite(audioRef.current.duration) && audioRef.current.duration > 0
+      audioRef.current &&
+      audioSource === 'static' &&
+      Number.isFinite(audioRef.current.duration) &&
+      audioRef.current.duration > 0
         ? audioRef.current.duration
         : duration;
     const clamped = Math.max(0, Math.min(maxDur, nextSec));
     setCurrentTime(clamped);
-    if (audioRef.current) {
+    if (audioRef.current && audioSource === 'static') {
       audioRef.current.currentTime = clamped;
     }
   };
@@ -192,7 +214,7 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
     const nextIdx = (speedIndex + 1) % SPEED_OPTIONS.length;
     setSpeedIndex(nextIdx);
     const nextRate = SPEED_OPTIONS[nextIdx];
-    if (audioRef.current) {
+    if (audioRef.current && audioSource === 'static') {
       audioRef.current.playbackRate = nextRate;
     }
   };
@@ -202,7 +224,7 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
   return (
     <div className="flex-1 flex flex-col gap-4 pb-8">
       {/* Bao Laoshi Teacher Mode Banner + Editorial Comic Infographic Poster */}
-      <article className="rounded-3xl bg-cream-100 border-2 border-cream-300 p-4 sm:p-5 space-y-5">
+      <article className="rounded-3xl bg-cream-100 border-2 border-cream-300 p-4 sm:p-6 space-y-5">
         {/* Top Teacher Header */}
         <div className="flex flex-col items-center text-center border-b-2 border-dashed border-cream-300 pb-4">
           <div className="flex items-center gap-1.5 text-xs font-extrabold text-bamboo-700 mb-1">
@@ -222,8 +244,8 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
           </h2>
         </div>
 
-        {/* Structured Visual Poster Blocks */}
-        <div className="space-y-4">
+        {/* Structured Visual Poster Blocks — responsive 2-col on desktop */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start">
           {data.visualPosterBlocks.map((block, index) => {
             if (block.type === 'hook_header') {
               return (
@@ -460,11 +482,13 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
           <div className="flex items-center justify-between text-[11px] font-bold text-ink-500 tabular-nums">
             <span>{formatAudioTime(currentTime)}</span>
             <span className="text-bamboo-700 truncate px-2">
-              {isLoadingAudio
-                ? 'Menyiapkan suara natural Bao Laoshi...'
-                : isPlaying
-                  ? 'Bao Laoshi sedang menjelaskan...'
-                  : 'Mini-Podcast Teacher Talk'}
+              {isPlaying
+                ? audioSource === 'static'
+                  ? 'Memutar rekaman audio Bao Laoshi...'
+                  : 'Suara browser (id-ID) · Fallback gratis'
+                : hasStaticAudio
+                  ? 'Rekaman Podcast Teacher Talk'
+                  : 'Mini-Podcast Teacher Talk · Suara Browser'}
             </span>
             <span>{formatAudioTime(duration)}</span>
           </div>
@@ -515,20 +539,15 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
             <TactileButton
               variant="bamboo"
               size="md"
-              disabled={isLoadingAudio}
               onClick={() => void handleTogglePlay()}
               aria-label={
-                isLoadingAudio
-                  ? 'Menyiapkan audio podcast Teacher Talk'
-                  : isPlaying
-                    ? 'Jeda podcast Teacher Talk'
-                    : 'Putar podcast Teacher Talk'
+                isPlaying
+                  ? 'Jeda podcast Teacher Talk'
+                  : 'Putar podcast Teacher Talk'
               }
               className="min-w-[56px]"
             >
-              {isLoadingAudio ? (
-                <Loader2 className="w-5 h-5 animate-spin" />
-              ) : isPlaying ? (
+              {isPlaying ? (
                 <Pause className="w-5 h-5 fill-white" />
               ) : (
                 <Play className="w-5 h-5 fill-white ml-0.5" />
@@ -550,12 +569,13 @@ export const TeacherTalkView: React.FC<TeacherTalkViewProps> = ({
             variant="honey"
             size="sm"
             onClick={() => {
+              clearSpeechTimer();
               stopAllAudio();
               setIsPlaying(false);
               onCompleteStage();
             }}
           >
-            <span>Kuis</span>
+            <span>Latihan</span>
             <ArrowRight className="w-4 h-4" />
           </TactileButton>
         </div>

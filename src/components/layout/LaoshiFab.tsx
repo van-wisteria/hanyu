@@ -223,8 +223,8 @@ export const LaoshiFab: React.FC<LaoshiFabProps> = ({ inLesson = false }) => {
     <>
       {/* Floating Panda Button (accessible both on main tabs and inside lessons) */}
       <div
-        className={`fixed left-1/2 -translate-x-1/2 w-full max-w-[430px] pointer-events-none z-[60] px-4 flex justify-end ${
-          inLesson ? 'bottom-[144px]' : 'bottom-[82px]'
+        className={`fixed left-1/2 -translate-x-1/2 w-full max-w-5xl pointer-events-none z-[60] px-4 sm:px-6 flex justify-end ${
+          inLesson ? 'bottom-[136px] lg:bottom-6' : 'bottom-[82px]'
         }`}
       >
         <motion.button
@@ -281,7 +281,7 @@ export const LaoshiFab: React.FC<LaoshiFabProps> = ({ inLesson = false }) => {
               animate={{ y: 0 }}
               exit={{ y: '100%' }}
               transition={{ type: 'spring', stiffness: 360, damping: 32 }}
-              className="relative z-10 w-full max-w-[430px] bg-cream-50 rounded-t-3xl border-t-2 border-x-2 border-cream-300 shadow-2xl h-[86dvh] max-h-[720px] flex flex-col overflow-hidden"
+              className="relative z-10 w-full max-w-lg bg-cream-50 rounded-t-3xl border-t-2 border-x-2 border-cream-300 shadow-2xl h-[86dvh] max-h-[720px] flex flex-col overflow-hidden"
             >
               {/* Drag Handle & Header */}
               <div className="px-4 pt-3 pb-3 bg-white border-b border-cream-300 shrink-0">

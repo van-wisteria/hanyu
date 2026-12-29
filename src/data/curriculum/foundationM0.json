@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "moduleId": "M0",
+    "cefrLevel": "Pre-A1",
+    "totalBasicStrokes": 8,
+    "totalStrokeOrderRules": 7,
+    "totalCoreRadicals": 24,
+    "totalPhoneticContrastGroups": 6
+  },
+  "basicStrokes": [
+    { "id": "st-heng", "nameZh": "横", "namePinyin": "héng", "nameId": "Garis Mendatar", "directionHint": "Tarik lurus dari kiri ke kanan.", "sampleChar": "一" },
+    { "id": "st-shu", "nameZh": "竖", "namePinyin": "shù", "nameId": "Garis Tegak", "directionHint": "Tarik lurus dari atas ke bawah.", "sampleChar": "十" },
+    { "id": "st-pie", "nameZh": "撇", "namePinyin": "piě", "nameId": "Goresan Miring Kiri", "directionHint": "Melengkung turun ke arah kiri bawah.", "sampleChar": "人" },
+    { "id": "st-na", "nameZh": "捺", "namePinyin": "nà", "nameId": "Goresan Miring Kanan", "directionHint": "Menekan turun ke arah kanan bawah.", "sampleChar": "大" },
+    { "id": "st-dian", "nameZh": "点", "namePinyin": "diǎn", "nameId": "Titik / Tetes", "directionHint": "Tekan singkat ke arah kanan bawah.", "sampleChar": "六" },
+    { "id": "st-ti", "nameZh": "提", "namePinyin": "tí", "nameId": "Goresan Naik Kanan", "directionHint": "Sentak cepat dari kiri bawah ke kanan atas.", "sampleChar": "冰" },
+    { "id": "st-zhe", "nameZh": "折", "namePinyin": "zhé", "nameId": "Garis Belok / Siku", "directionHint": "Ubah arah tanpa mengangkat pena.", "sampleChar": "口" },
+    { "id": "st-gou", "nameZh": "钩", "namePinyin": "gōu", "nameId": "Kait / Pancing", "directionHint": "Akhiri goresan dengan kait kecil tajam.", "sampleChar": "小" }
+  ],
+  "strokeOrderRules": [
+    { "order": 1, "titleId": "Mendatar dulu, baru tegak", "explanationId": "Pada garis bersilang, tarik goresan horizontal (横) sebelum vertikal (竖).", "sampleChar": "十" },
+    { "order": 2, "titleId": "Miring kiri dulu, baru miring kanan", "explanationId": "Tulis goresan 撇 (kiri) terlebih dahulu, kemudian 捺 (kanan).", "sampleChar": "人" },
+    { "order": 3, "titleId": "Dari atas ke bawah", "explanationId": "Komponen bagian atas diselesaikan sebelum bagian bawah.", "sampleChar": "三" },
+    { "order": 4, "titleId": "Dari kiri ke kanan", "explanationId": "Radikal sisi kiri ditulis lebih dulu dibanding komponen kanan.", "sampleChar": "你" },
+    { "order": 5, "titleId": "Dari luar ke dalam", "explanationId": "Bingkai luar (atas & samping) ditulis sebelum isi di dalamnya.", "sampleChar": "月" },
+    { "order": 6, "titleId": "Masuk dulu, baru tutup bawah", "explanationId": "Pada karakter tertutup penuh, isi bagian tengah dulu lalu tarik garis penutup paling bawah.", "sampleChar": "国" },
+    { "order": 7, "titleId": "Tengah dulu, baru kedua sisi", "explanationId": "Untuk bentuk simetris, selesaikan poros tengah sebelum sayap kiri dan kanan.", "sampleChar": "小" }
+  ],
+  "coreRadicals": [
+    { "id": "rad-01", "radical": "人", "variantForms": ["亻"], "pinyin": "rén", "nameId": "Orang / Manusia", "semanticCueId": "Berkaitan dengan orang, tindakan manusia, atau sikap.", "strokeCount": 2, "mnemonicId": "Dua garis menyerupai dua kaki manusia sedang melangkah.", "sampleChars": [{ "char": "你", "pinyin": "nǐ", "meaningId": "kamu" }, { "char": "他", "pinyin": "tā", "meaningId": "dia" }] },
+    { "id": "rad-02", "radical": "口", "variantForms": [], "pinyin": "kǒu", "nameId": "Mulut", "semanticCueId": "Makan, minum, suara, bicara, atau partikel tanya.", "strokeCount": 3, "mnemonicId": "Kotak kecil seperti mulut terbuka.", "sampleChars": [{ "char": "吗", "pinyin": "ma", "meaningId": "apakah" }, { "char": "吃", "pinyin": "chī", "meaningId": "makan" }] },
+    { "id": "rad-03", "radical": "女", "variantForms": [], "pinyin": "nǚ", "nameId": "Perempuan", "semanticCueId": "Keluarga pihak ibu, perempuan, atau relasi baik.", "strokeCount": 3, "mnemonicId": "Siluet anggun seseorang dengan lengan terentang.", "sampleChars": [{ "char": "妈", "pinyin": "mā", "meaningId": "ibu" }, { "char": "好", "pinyin": "hǎo", "meaningId": "baik" }] },
+    { "id": "rad-04", "radical": "水", "variantForms": ["氵"], "pinyin": "shuǐ", "nameId": "Air / Cairan", "semanticCueId": "Air, minuman, sungai, cuaca hujan, atau mencuci.", "strokeCount": 4, "mnemonicId": "Tiga titik di kiri (氵) seperti percikan tetes air.", "sampleChars": [{ "char": "汉", "pinyin": "hàn", "meaningId": "Han / Mandarin" }, { "char": "洗", "pinyin": "xǐ", "meaningId": "mencuci" }] },
+    { "id": "rad-05", "radical": "火", "variantForms": ["灬"], "pinyin": "huǒ", "nameId": "Api / Panas", "semanticCueId": "Api, memasak, panas, cahaya, atau lampu.", "strokeCount": 4, "mnemonicId": "Bentuk orang dengan dua percikan api di kanan-kiri.", "sampleChars": [{ "char": "热", "pinyin": "rè", "meaningId": "panas" }, { "char": "灯", "pinyin": "dēng", "meaningId": "lampu" }] },
+    { "id": "rad-06", "radical": "木", "variantForms": [], "pinyin": "mù", "nameId": "Pohon / Kayu", "semanticCueId": "Pohon, buah, meja, kursi, dan benda berbahan kayu.", "strokeCount": 4, "mnemonicId": "Batang tegak, dahan mendatar, dan akar menyebar.", "sampleChars": [{ "char": "杯", "pinyin": "bēi", "meaningId": "gelas" }, { "char": "桌", "pinyin": "zhuō", "meaningId": "meja" }] },
+    { "id": "rad-07", "radical": "日", "variantForms": [], "pinyin": "rì", "nameId": "Matahari / Hari", "semanticCueId": "Waktu, cahaya, siang, tanggal, atau cuaca cerah.", "strokeCount": 4, "mnemonicId": "Lingkaran matahari yang diubah jadi kotak bergaris tengah.", "sampleChars": [{ "char": "明", "pinyin": "míng", "meaningId": "terang / besok" }, { "char": "时", "pinyin": "shí", "meaningId": "waktu" }] },
+    { "id": "rad-08", "radical": "月", "variantForms": [], "pinyin": "yuè", "nameId": "Bulan / Tubuh", "semanticCueId": "Bulan/kalender, atau bagian tubuh manusia (bentuk 肉).", "strokeCount": 4, "mnemonicId": "Sabit bulan dengan dua bayangan garis di dalam.", "sampleChars": [{ "char": "期", "pinyin": "qī", "meaningId": "periode" }, { "char": "朋", "pinyin": "péng", "meaningId": "teman" }] },
+    { "id": "rad-09", "radical": "手", "variantForms": ["扌"], "pinyin": "shǒu", "nameId": "Tangan", "semanticCueId": "Gerakan fisik yang dilakukan memakai tangan.", "strokeCount": 4, "mnemonicId": "Tiga goresan 扌 di kiri seperti tangan yang meraih.", "sampleChars": [{ "char": "打", "pinyin": "dǎ", "meaningId": "memukul / menelepon" }, { "char": "找", "pinyin": "zhǎo", "meaningId": "mencari" }] },
+    { "id": "rad-10", "radical": "心", "variantForms": ["忄"], "pinyin": "xīn", "nameId": "Hati / Emosi", "semanticCueId": "Perasaan, emosi, pikiran, dan sikap batin.", "strokeCount": 4, "mnemonicId": "Bentuk jantung/hati dengan tiga percikan denyut.", "sampleChars": [{ "char": "想", "pinyin": "xiǎng", "meaningId": "ingin / berpikir" }, { "char": "忙", "pinyin": "máng", "meaningId": "sibuk" }] },
+    { "id": "rad-11", "radical": "言", "variantForms": ["讠"], "pinyin": "yán", "nameId": "Ucapan / Kata", "semanticCueId": "Berbicara, bertanya, membaca, atau bahasa.", "strokeCount": 2, "mnemonicId": "Titik di atas garis belok menyerupai lidah berbicara.", "sampleChars": [{ "char": "说", "pinyin": "shuō", "meaningId": "berkata" }, { "char": "谢", "pinyin": "xiè", "meaningId": "terima kasih" }] },
+    { "id": "rad-12", "radical": "土", "variantForms": [], "pinyin": "tǔ", "nameId": "Tanah / Tempat", "semanticCueId": "Bumi, lahan, lokasi, kota, atau tempat duduk.", "strokeCount": 3, "mnemonicId": "Tunas tumbuh keluar dari permukaan tanah datar.", "sampleChars": [{ "char": "地", "pinyin": "dì", "meaningId": "tanah / tempat" }, { "char": "坐", "pinyin": "zuò", "meaningId": "duduk" }] },
+    { "id": "rad-13", "radical": "子", "variantForms": [], "pinyin": "zǐ", "nameId": "Anak", "semanticCueId": "Anak kecil, keturunan, atau proses belajar.", "strokeCount": 3, "mnemonicId": "Kepala bayi dengan dua lengan terentang.", "sampleChars": [{ "char": "学", "pinyin": "xué", "meaningId": "belajar" }, { "char": "字", "pinyin": "zì", "meaningId": "huruf / karakter" }] },
+    { "id": "rad-14", "radical": "门", "variantForms": [], "pinyin": "mén", "nameId": "Pintu", "semanticCueId": "Pintu, ruangan, masuk, bertanya, atau jeda.", "strokeCount": 3, "mnemonicId": "Bingkai dua daun pintu masuk rumah.", "sampleChars": [{ "char": "问", "pinyin": "wèn", "meaningId": "bertanya" }, { "char": "开", "pinyin": "kāi", "meaningId": "buka" }] },
+    { "id": "rad-15", "radical": "宀", "variantForms": [], "pinyin": "mián", "nameId": "Atap / Rumah", "semanticCueId": "Rumah, kamar, rasa aman, keluarga, atau menginap.", "strokeCount": 3, "mnemonicId": "Cerobong titik di atas atap pelana melengkung.", "sampleChars": [{ "char": "家", "pinyin": "jiā", "meaningId": "rumah / keluarga" }, { "char": "安", "pinyin": "ān", "meaningId": "aman" }] },
+    { "id": "rad-16", "radical": "辶", "variantForms": [], "pinyin": "chuò", "nameId": "Berjalan / Rute", "semanticCueId": "Perjalanan, jarak, berpindah tempat, atau waktu berlalu.", "strokeCount": 3, "mnemonicId": "Jalan panjang melengkung tempat karakter menumpang.", "sampleChars": [{ "char": "这", "pinyin": "zhè", "meaningId": "ini" }, { "char": "远", "pinyin": "yuǎn", "meaningId": "jauh" }] },
+    { "id": "rad-17", "radical": "目", "variantForms": [], "pinyin": "mù", "nameId": "Mata", "semanticCueId": "Melihat, tidur, perhatian, dan pengamatan.", "strokeCount": 5, "mnemonicId": "Mata manusia yang diputar tegak dengan dua kelopak.", "sampleChars": [{ "char": "看", "pinyin": "kàn", "meaningId": "melihat" }, { "char": "睡", "pinyin": "shuì", "meaningId": "tidur" }] },
+    { "id": "rad-18", "radical": "足", "variantForms": ["足"], "pinyin": "zú", "nameId": "Kaki / Langkah", "semanticCueId": "Berlari, berjalan, melompat, menendang, atau jalan.", "strokeCount": 7, "mnemonicId": "Lutut kotak di atas langkah kaki di bawah.", "sampleChars": [{ "char": "跑", "pinyin": "pǎo", "meaningId": "berlari" }, { "char": "路", "pinyin": "lù", "meaningId": "jalan" }] },
+    { "id": "rad-19", "radical": "金", "variantForms": ["钅"], "pinyin": "jīn", "nameId": "Logam / Uang", "semanticCueId": "Benda logam, jarum, kunci, uang, atau perbankan.", "strokeCount": 5, "mnemonicId": "Logam berharga yang ditempa menjadi alat.", "sampleChars": [{ "char": "钱", "pinyin": "qián", "meaningId": "uang" }, { "char": "银", "pinyin": "yín", "meaningId": "perak / bank" }] },
+    { "id": "rad-20", "radical": "食", "variantForms": ["饣"], "pinyin": "shí", "nameId": "Makanan", "semanticCueId": "Hidangan, makan, lapar, restoran, atau minum.", "strokeCount": 3, "mnemonicId": "Atap kecil melindungi mangkuk nasi hangat.", "sampleChars": [{ "char": "饭", "pinyin": "fàn", "meaningId": "nasi / makan" }, { "char": "饿", "pinyin": "è", "meaningId": "lapar" }] },
+    { "id": "rad-21", "radical": "草", "variantForms": ["艹"], "pinyin": "cǎo", "nameId": "Rumput / Tumbuhan", "semanticCueId": "Sayur, teh, bunga, obat herbal, dan tumbuhan.", "strokeCount": 3, "mnemonicId": "Dua tunas hijau tumbuh berjejer di atas garis.", "sampleChars": [{ "char": "茶", "pinyin": "chá", "meaningId": "teh" }, { "char": "菜", "pinyin": "cài", "meaningId": "sayur / lauk" }] },
+    { "id": "rad-22", "radical": "衣", "variantForms": ["衤"], "pinyin": "yī", "nameId": "Pakaian", "semanticCueId": "Baju, celana, kemeja, dan benda sandang.", "strokeCount": 5, "mnemonicId": "Kerah dan lipatan jubah panjang di sisi kiri.", "sampleChars": [{ "char": "衣", "pinyin": "yī", "meaningId": "baju" }, { "char": "裤", "pinyin": "kù", "meaningId": "celana" }] },
+    { "id": "rad-23", "radical": "车", "variantForms": [], "pinyin": "chē", "nameId": "Kendaraan", "semanticCueId": "Mobil, kereta, transportasi, atau roda.", "strokeCount": 4, "mnemonicId": "Tampak atas gerobak beroda dua dengan poros tengah.", "sampleChars": [{ "char": "车", "pinyin": "chē", "meaningId": "kendaraan" }, { "char": "轻", "pinyin": "qīng", "meaningId": "ringan" }] },
+    { "id": "rad-24", "radical": "雨", "variantForms": [], "pinyin": "yǔ", "nameId": "Hujan / Cuaca", "semanticCueId": "Hujan, salju, awan, petir, dan fenomena langit.", "strokeCount": 8, "mnemonicId": "Awan mendung di atas jendela dengan empat tetes hujan.", "sampleChars": [{ "char": "雨", "pinyin": "yǔ", "meaningId": "hujan" }, { "char": "雪", "pinyin": "xuě", "meaningId": "salju" }] }
+  ],
+  "phoneticContrasts": [
+    {
+      "id": "pc-01",
+      "unitId": "m0-u01",
+      "titleId": "4 Nada Utama vs Nada Netral",
+      "type": "tone_sandhi",
+      "sounds": ["ā (N1)", "á (N2)", "ǎ (N3)", "à (N4)", "a (Netral)"],
+      "indonesianBridgeTip": "Bayangkan nada seperti melodi singkat: N1 = senandung datar tinggi, N2 = kaget 'Hah?', N3 = turun dalam lalu sedikit naik, N4 = tegas cepat seperti perintah.",
+      "minimalPairs": [
+        { "a": { "syllable": "mā", "hanzi": "妈", "meaningId": "ibu" }, "b": { "syllable": "mǎ", "hanzi": "马", "meaningId": "kuda" } },
+        { "a": { "syllable": "mài", "hanzi": "卖", "meaningId": "menjual" }, "b": { "syllable": "mǎi", "hanzi": "买", "meaningId": "membeli" } }
+      ]
+    },
+    {
+      "id": "pc-02",
+      "unitId": "m0-u02",
+      "titleId": "Aspirasi vs Non-Aspirasi (b/p, d/t, g/k)",
+      "type": "initial_contrast",
+      "sounds": ["b vs p", "d vs t", "g vs k"],
+      "indonesianBridgeTip": "Letakkan tisu tipis di depan mulut: saat bilang b/d/g tisu tidak boleh bergerak banyak; saat bilang p/t/k tisu harus tertiup jelas!",
+      "minimalPairs": [
+        { "a": { "syllable": "bā", "hanzi": "八", "meaningId": "delapan" }, "b": { "syllable": "pā", "hanzi": "趴", "meaningId": "tengkurap" } },
+        { "a": { "syllable": "dà", "hanzi": "大", "meaningId": "besar" }, "b": { "syllable": "tà", "hanzi": "踏", "meaningId": "menginjak" } },
+        { "a": { "syllable": "gē", "hanzi": "哥", "meaningId": "kakak laki-laki" }, "b": { "syllable": "kē", "hanzi": "科", "meaningId": "jurusan/ilmu" } }
+      ]
+    },
+    {
+      "id": "pc-03",
+      "unitId": "m0-u03",
+      "titleId": "Dental (z/c/s) vs Retrofleks (zh/ch/sh)",
+      "type": "initial_contrast",
+      "sounds": ["z/c/s", "zh/ch/sh"],
+      "indonesianBridgeTip": "Untuk z/c/s, lidah rata menempel ringan di belakang gigi depan. Untuk zh/ch/sh, tarik ujung lidah sedikit melengkung ke langit-langit atas.",
+      "minimalPairs": [
+        { "a": { "syllable": "sì", "hanzi": "四", "meaningId": "empat" }, "b": { "syllable": "shí", "hanzi": "十", "meaningId": "sepuluh" } },
+        { "a": { "syllable": "cài", "hanzi": "菜", "meaningId": "sayur/lauk" }, "b": { "syllable": "chà", "hanzi": "差", "meaningId": "kurang" } }
+      ]
+    },
+    {
+      "id": "pc-04",
+      "unitId": "m0-u03",
+      "titleId": "Konsonan Palatal (j/q/x)",
+      "type": "initial_contrast",
+      "sounds": ["j", "q", "x"],
+      "indonesianBridgeTip": "Tarik sudut bibir seperti tersenyum tipis: j mirip 'c' lembut, q mirip 'c' dengan hembusan udara kuat, x mirip 'sy' ringan.",
+      "minimalPairs": [
+        { "a": { "syllable": "jī", "hanzi": "鸡", "meaningId": "ayam" }, "b": { "syllable": "qī", "hanzi": "七", "meaningId": "tujuh" } },
+        { "a": { "syllable": "xī", "hanzi": "西", "meaningId": "barat" }, "b": { "syllable": "qī", "hanzi": "七", "meaningId": "tujuh" } }
+      ]
+    },
+    {
+      "id": "pc-05",
+      "unitId": "m0-u04",
+      "titleId": "Vokal Khusus ü, e & Final Nasal -n/-ng",
+      "type": "final_vowel",
+      "sounds": ["u vs ü", "e vs o", "-n vs -ng"],
+      "indonesianBridgeTip": "Untuk ü, ucapkan 'i' terlebih dahulu lalu bulatkan bibir rapat tanpa menggerakkan lidah. Bedakan akhir -n (lidah sentuh gigi atas) dan -ng (lidah di pangkal langit-langit).",
+      "minimalPairs": [
+        { "a": { "syllable": "lù", "hanzi": "路", "meaningId": "jalan" }, "b": { "syllable": "lǜ", "hanzi": "绿", "meaningId": "hijau" } },
+        { "a": { "syllable": "shēn", "hanzi": "身", "meaningId": "tubuh" }, "b": { "syllable": "shēng", "hanzi": "生", "meaningId": "hidup/tumbuh" } }
+      ]
+    },
+    {
+      "id": "pc-06",
+      "unitId": "m0-u05",
+      "titleId": "Tone Sandhi (3+3, 不 & 一)",
+      "type": "tone_sandhi",
+      "sounds": ["N3+N3→N2+N3", "bù→bú (+N4)", "yī→yí/yì"],
+      "indonesianBridgeTip": "Tiga perubahan nada ini otomatis terjadi saat berbicara cepat. Tulisan Pinyin kamus tetap memakai nada asli, kecuali buku belajar pemula yang memberi panduan baca.",
+      "minimalPairs": [
+        { "a": { "syllable": "bù hǎo", "hanzi": "不好", "meaningId": "tidak baik (tetap N4)" }, "b": { "syllable": "bú shì", "hanzi": "不是", "meaningId": "bukan (berubah N2)" } },
+        { "a": { "syllable": "yì tiān", "hanzi": "一天", "meaningId": "satu hari (N4)" }, "b": { "syllable": "yí gè", "hanzi": "一个", "meaningId": "satu buah (N2)" } }
+      ]
+    }
+  ]
+}

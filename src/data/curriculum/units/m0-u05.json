@@ -1,0 +1,872 @@
+{
+  "unitId": "m0-u05",
+  "unitCode": "Modul 0 · Unit 5",
+  "level": "Pre-A1 · Modul 0",
+  "cefrLevel": "Pre-A1",
+  "hsk3Band": 0,
+  "blockId": "m0-b02",
+  "title": "Tone Sandhi Lanjutan (不 & 一)",
+  "subtitle": "Kuasai ritme kalimat alami dengan aturan berubahnya 不 dan 一",
+  "recommendedMood": "happy",
+  "estimatedMinutes": 16,
+  "baseXpReward": 40,
+  "canDoObjectives": [
+    "Membaca kalimat sapaan dan angka memakai sandhi 3+3, 不, dan 一 dengan lancar.",
+    "Menirukan audio pelafalan dengan jeda dan kontur nada yang konsisten."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G0-09",
+    "G0-10"
+  ],
+  "syllablesIntroduced": [
+    "bu",
+    "yi",
+    "hao",
+    "shi",
+    "qu",
+    "dui",
+    "tian",
+    "ge",
+    "qi",
+    "nian"
+  ],
+  "spiralReviewRatio": 0.25,
+  "spiralSourceUnitIds": [
+    "m0-u01",
+    "m0-u02",
+    "m0-u03",
+    "m0-u04"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Aturan Sandhi 不 (不, 不好, 不是, 不去, 不对)",
+    "Sesi 2 · Kosakata B: Aturan Sandhi 一 (一, 天, 个, 一起, 一年)",
+    "Sesi 3 · Teacher Talk: Rahasia Nada Bunglon 不 & 一",
+    "Sesi 4 · Latihan Terpadu: 16 Soal (25% Spiral m0-u01–u04)",
+    "Sesi 5 · Dialog Immersion & Roleplay Mengajak Teman"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Tone Sandhi 不 (bù → bú sebelum Nada 4)",
+      "estimatedMinutes": 3,
+      "vocabIds": ["m0u05-v01", "m0u05-v02", "m0u05-v03", "m0u05-v04", "m0u05-v05"]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Tone Sandhi 一 (yī → yí / yì sesuai nada berikutnya)",
+      "estimatedMinutes": 3,
+      "vocabIds": ["m0u05-v06", "m0u05-v07", "m0u05-v08", "m0u05-v09", "m0u05-v10"]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: Ritme Alami 不 & 一",
+      "estimatedMinutes": 3,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 16 Soal (50/30/20 + Spiral)",
+      "estimatedMinutes": 4,
+      "exerciseIds": [
+        "m0u05-ex01", "m0u05-ex02", "m0u05-ex03", "m0u05-ex04",
+        "m0u05-ex05", "m0u05-ex06", "m0u05-ex07", "m0u05-ex08",
+        "m0u05-ex09", "m0u05-ex10", "m0u05-ex11", "m0u05-ex12",
+        "m0u05-ex13", "m0u05-ex14", "m0u05-ex15", "m0u05-ex16"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Dialog Immersion & Roleplay Mengajak Teman",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "m0u05-v01",
+      "hanzi": "不",
+      "pinyin": "bù",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (bisa berubah N2)",
+      "meaningId": "tidak",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Seperti burung menukik di bawah garis horizontal, menolak dengan tegas: 'bù!'.",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "adv",
+      "collocations": [
+        { "hanzi": "不好", "pinyin": "bù hǎo", "meaningId": "tidak baik" },
+        { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" }
+      ],
+      "commonMistakeNoteId": "Nada asli 不 adalah 4 (bù), namun otomatis naik ke Nada 2 (bú) tepat sebelum Nada 4 lainnya.",
+      "exampleSentence": {
+        "hanzi": "今天不去。",
+        "pinyin": "Jīntiān bú qù.",
+        "meaningId": "Hari ini tidak pergi."
+      }
+    },
+    {
+      "id": "m0u05-v02",
+      "hanzi": "不好",
+      "pinyin": "bù hǎo",
+      "toneNumbers": [4, 3],
+      "toneLabel": "Nada 4 + Nada 3",
+      "meaningId": "tidak baik / kurang bagus",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Karena 好 adalah Nada 3 (bukan Nada 4), 不 tetap santai di nada aslinya: bù hǎo.",
+      "strokes": 10,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "不好看", "pinyin": "bù hǎokàn", "meaningId": "tidak bagus dilihat" },
+        { "hanzi": "不好意思", "pinyin": "bù hǎoyìsi", "meaningId": "permisi / maaf" }
+      ],
+      "exampleSentence": {
+        "hanzi": "这个不好。",
+        "pinyin": "Zhège bù hǎo.",
+        "meaningId": "Yang ini kurang bagus."
+      }
+    },
+    {
+      "id": "m0u05-v03",
+      "hanzi": "不是",
+      "pinyin": "bú shì",
+      "toneNumbers": [2, 4],
+      "toneLabel": "Sandhi N4→N2 + N4",
+      "meaningId": "bukan",
+      "radical": "日",
+      "phoneticComponent": "—",
+      "mnemonic": "Dua Nada 4 berjejer terasa kaku, jadi 不 melunak naik seperti pertanyaan: 'bú shì!'.",
+      "strokes": 13,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "不是我", "pinyin": "bú shì wǒ", "meaningId": "bukan saya" },
+        { "hanzi": "是不是", "pinyin": "shì bu shì", "meaningId": "iya bukan?" }
+      ],
+      "commonMistakeNoteId": "Di kamus sering tertulis bù shì, tetapi penutur asli selalu melafalkannya bú shì.",
+      "exampleSentence": {
+        "hanzi": "他不是老师。",
+        "pinyin": "Tā bú shì lǎoshī.",
+        "meaningId": "Dia bukan guru."
+      }
+    },
+    {
+      "id": "m0u05-v04",
+      "hanzi": "不去",
+      "pinyin": "bú qù",
+      "toneNumbers": [2, 4],
+      "toneLabel": "Sandhi N4→N2 + N4",
+      "meaningId": "tidak pergi",
+      "radical": "土",
+      "phoneticComponent": "—",
+      "mnemonic": "去 (qù) jatuh tegas di Nada 4, maka 不 wajib naik dulu: bú qù!",
+      "strokes": 9,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "我不去", "pinyin": "wǒ bú qù", "meaningId": "saya tidak pergi" },
+        { "hanzi": "去不去", "pinyin": "qù bu qù", "meaningId": "jadi pergi tidak?" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我今天不去。",
+        "pinyin": "Wǒ jīntiān bú qù.",
+        "meaningId": "Saya hari ini tidak pergi."
+      }
+    },
+    {
+      "id": "m0u05-v05",
+      "hanzi": "不对",
+      "pinyin": "bú duì",
+      "toneNumbers": [2, 4],
+      "toneLabel": "Sandhi N4→N2 + N4",
+      "meaningId": "tidak benar / salah",
+      "radical": "寸",
+      "phoneticComponent": "—",
+      "mnemonic": "对 (duì) berbunyi Nada 4 tajam; ingat naikkan 不 jadi bú duì agar terdengar alami.",
+      "strokes": 9,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "对不对", "pinyin": "duì bu duì", "meaningId": "benar tidak?" },
+        { "hanzi": "不对吗", "pinyin": "bú duì ma", "meaningId": "apakah tidak benar?" }
+      ],
+      "exampleSentence": {
+        "hanzi": "这个不对。",
+        "pinyin": "Zhège bú duì.",
+        "meaningId": "Yang ini tidak benar."
+      }
+    },
+    {
+      "id": "m0u05-v06",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 (bunglon)",
+      "meaningId": "satu",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Satu garis lurus mendatar dari kiri ke kanan—karakter paling sederhana dengan aturan nada paling menarik!",
+      "strokes": 1,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "num",
+      "collocations": [
+        { "hanzi": "一天", "pinyin": "yì tiān", "meaningId": "satu hari" },
+        { "hanzi": "一个", "pinyin": "yí gè", "meaningId": "satu buah" }
+      ],
+      "commonMistakeNoteId": "一 berdiri sendiri/hitungan urut tetap yī; depan Nada 4 berubah yí; depan Nada 1/2/3 berubah yì.",
+      "exampleSentence": {
+        "hanzi": "一、二、三。",
+        "pinyin": "Yī, èr, sān.",
+        "meaningId": "Satu, dua, tiga."
+      }
+    },
+    {
+      "id": "m0u05-v07",
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 (datar tinggi)",
+      "meaningId": "hari / langit",
+      "radical": "大",
+      "phoneticComponent": "—",
+      "mnemonic": "Orang besar (大) dengan satu garis di atas kepalanya = langit luas di atas manusia.",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "一天", "pinyin": "yì tiān", "meaningId": "satu hari" },
+        { "hanzi": "今天", "pinyin": "jīntiān", "meaningId": "hari ini" }
+      ],
+      "exampleSentence": {
+        "hanzi": "一天很快。",
+        "pinyin": "Yì tiān hěn kuài.",
+        "meaningId": "Satu hari berlalu sangat cepat."
+      }
+    },
+    {
+      "id": "m0u05-v08",
+      "hanzi": "个",
+      "pinyin": "gè",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 (jatuh tegas)",
+      "meaningId": "kata satuan (buah / orang)",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Seperti atap segitiga pelindung dengan satu tiang tegak di tengah—menghitung satu per satu.",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "clf",
+      "collocations": [
+        { "hanzi": "一个", "pinyin": "yí gè", "meaningId": "satu buah / satu orang" },
+        { "hanzi": "四个", "pinyin": "sì gè", "meaningId": "empat buah" }
+      ],
+      "commonMistakeNoteId": "Saat bertemu 个 (Nada 4), angka 一 wajib berubah jadi Nada 2: yí gè!",
+      "exampleSentence": {
+        "hanzi": "我要买一个。",
+        "pinyin": "Wǒ yào mǎi yí gè.",
+        "meaningId": "Saya mau membeli satu buah."
+      }
+    },
+    {
+      "id": "m0u05-v09",
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "toneNumbers": [4, 3],
+      "toneLabel": "Sandhi N1→N4 + N3",
+      "meaningId": "bersama-sama",
+      "radical": "走",
+      "phoneticComponent": "—",
+      "mnemonic": "Karena 起 (qǐ) Nada 3, maka 一 turun tegas menjadi Nada 4: yìqǐ!",
+      "strokes": 11,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "adv",
+      "collocations": [
+        { "hanzi": "一起去", "pinyin": "yìqǐ qù", "meaningId": "pergi bersama" },
+        { "hanzi": "一起学", "pinyin": "yìqǐ xué", "meaningId": "belajar bersama" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我们一起去吧。",
+        "pinyin": "Wǒmen yìqǐ qù ba.",
+        "meaningId": "Ayo kita pergi bersama."
+      }
+    },
+    {
+      "id": "m0u05-v10",
+      "hanzi": "一年",
+      "pinyin": "yì nián",
+      "toneNumbers": [4, 2],
+      "toneLabel": "Sandhi N1→N4 + N2",
+      "meaningId": "satu tahun",
+      "radical": "干",
+      "phoneticComponent": "—",
+      "mnemonic": "年 (nián) adalah Nada 2, maka 一 otomatis berubah ke Nada 4: yì nián!",
+      "strokes": 7,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "一年级", "pinyin": "yì niánjí", "meaningId": "kelas satu" },
+        { "hanzi": "今年", "pinyin": "jīnnián", "meaningId": "tahun ini" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我学了一年。",
+        "pinyin": "Wǒ xuéle yì nián.",
+        "meaningId": "Saya sudah belajar satu tahun."
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Rahasia Nada Bunglon: Kapan 不 & 一 Berubah?",
+    "episodeLabel": "Episode 05",
+    "podcastScript": "Halo teman-teman! Selamat datang kembali di Bao Laoshi Podcast. Hari ini kita bongkar rahasia kenapa orang Mandarin terdengar mengalir seperti musik: namanya Tone Sandhi lanjutan untuk dua kata paling sering dipakai di dunia, yaitu 不 (bù, tidak) dan 一 (yī, satu). Coba bayangkan lidah kita itu malas melompat terlalu tajam dua kali berturut-turut. Kalau ada Nada 4 bertemu Nada 4, itu terasa seperti mengerem mendadak dua kali. Makanya, saat 不 (bù) bertemu kata ber-Nada 4 seperti 是 (shì), 去 (qù), atau 对 (duì), nada 不 langsung berubah naik menjadi Nada 2: bú shì, bú qù, bú duì! Tapi kalau setelah 不 adalah Nada 1, 2, atau 3—seperti 不好 (bù hǎo)—nada 不 tetap tenang di Nada 4. Sekarang trik yang sama berlaku untuk 一 (yī)! Saat berhitung satu-dua-tiga atau berdiri sendiri, tetap yī. Tapi saat bergabung dengan kata lain: kalau di depan Nada 4 seperti 一个 (gè), 一 naik jadi yí gè! Kalau di depan Nada 1, 2, atau 3—seperti 一天 (tiān), 一年 (nián), dan 一起 (qǐ)—一 turun tegas jadi Nada 4: yì tiān, yì nián, yìqǐ! Trik cepat mengingatnya: selalu menghindar dari kembaran Nada 4! Yuk latih telinga dan mulutmu di 16 soal terpadu setelah ini!",
+    "durationSeconds": 110,
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "Nada Bunglon Mandarin",
+        "headline": "不 & 一 selalu menghindari dua Nada 4 berturut-turut!",
+        "subheadline": "Hafal satu aturan mudah ini dan pengucapanmu langsung terdengar seperti penutur asli."
+      },
+      {
+        "type": "formula_box",
+        "label": "Aturan 1 · Tone Sandhi 不 (G0-09)",
+        "formula": "不 + N4 → bú (N2)  |  不 + N1/2/3 → bù (N4)",
+        "explanation": "Berubah naik menjadi Nada 2 hanya tepat di depan suku kata Nada 4.",
+        "examples": [
+          { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan (N2 + N4)" },
+          { "hanzi": "不去", "pinyin": "bú qù", "meaningId": "tidak pergi (N2 + N4)" },
+          { "hanzi": "不好", "pinyin": "bù hǎo", "meaningId": "tidak baik (tetap N4 + N3)" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "Aturan 2 · Tone Sandhi 一 (G0-10)",
+        "formula": "一 + N4 → yí (N2)  |  一 + N1/2/3 → yì (N4)  |  Sendiri → yī (N1)",
+        "explanation": "Saat menghitung urut (一、二、三) atau di akhir kata tetap Nada 1 (yī).",
+        "examples": [
+          { "hanzi": "一个", "pinyin": "yí gè", "meaningId": "satu buah (N2 + N4)" },
+          { "hanzi": "一天", "pinyin": "yì tiān", "meaningId": "satu hari (N4 + N1)" },
+          { "hanzi": "一起", "pinyin": "yìqǐ", "meaningId": "bersama (N4 + N3)" }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Jebakan Terbaca Kaku dari Pinyin Kamus",
+        "wrongExample": "不是 / 一个 (dibaca bù shì / yī gè)",
+        "wrongPinyin": "bù shì · yī gè",
+        "rightExample": "不是 / 一个 (dilafalkan bú shì / yí gè)",
+        "rightPinyin": "bú shì · yí gè",
+        "correction": "Banyak kamus menulis nada asli bù dan yī. Saat berbicara, selalu terapkan aturan sandhi secara otomatis!"
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Lina mengajak Bao Laoshi pergi ke kedai teh",
+        "lines": [
+          { "speaker": "A", "speakerName": "Lina", "hanzi": "我们今天一起去吗？", "pinyin": "Wǒmen jīntiān yìqǐ qù ma?", "meaningId": "Apakah kita hari ini pergi bersama?" },
+          { "speaker": "B", "speakerName": "Bao Laoshi", "hanzi": "我不去，不好意思！", "pinyin": "Wǒ bú qù, bù hǎoyìsi!", "meaningId": "Saya tidak pergi, maaf ya!" }
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "m0u05-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-09",
+      "prompt": "Perhatikan nada pada kata 不! Mana yang terdengar di audio: bù hǎo (tetap Nada 4) atau bú shì (berubah Nada 2)?",
+      "spokenText": "不是",
+      "spokenPinyin": "bú shì",
+      "contrastLabel": "bù (N4) vs bú (N2)",
+      "pairOptions": [
+        { "hanzi": "不好", "pinyin": "bù hǎo", "meaningId": "tidak baik" },
+        { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Suara 'bú' naik seperti bertanya sebelum jatuh di 'shì'.",
+      "explanation": "不是 dilafalkan bú shì (N2+N4) karena 是 ber-Nada 4, berbeda dengan 不好 (bù hǎo, N4+N3).",
+      "vocabId": "m0u05-v03"
+    },
+    {
+      "id": "m0u05-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-10",
+      "prompt": "Dengarkan perubahan nada pada 一! Mana yang diucapkan Bao Laoshi?",
+      "spokenText": "一个",
+      "spokenPinyin": "yí gè",
+      "contrastLabel": "yì (N4) vs yí (N2)",
+      "pairOptions": [
+        { "hanzi": "一天", "pinyin": "yì tiān", "meaningId": "satu hari" },
+        { "hanzi": "一个", "pinyin": "yí gè", "meaningId": "satu buah" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Dengarkan nada naik 'yí' sebelum Nada 4 'gè'.",
+      "explanation": "一个 memakai yí (Nada 2) karena diikuti Nada 4 (gè), sedangkan 一天 memakai yì (Nada 4) di depan Nada 1 (tiān).",
+      "vocabId": "m0u05-v08"
+    },
+    {
+      "id": "m0u05-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "Ulasan spiral aspirasi d vs t! Pilih kata yang sesuai dengan hembusan udara yang kamu dengar.",
+      "spokenText": "大",
+      "spokenPinyin": "dà",
+      "contrastLabel": "d vs t (aspirasi)",
+      "pairOptions": [
+        { "hanzi": "大", "pinyin": "dà", "meaningId": "besar" },
+        { "hanzi": "踏", "pinyin": "tà", "meaningId": "menginjak" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Konsonan d tidak meletupkan angin kuat seperti t.",
+      "explanation": "大 (dà) dilafalkan lembut tanpa aspirasi kuat, berbeda dengan 踏 (tà)."
+    },
+    {
+      "id": "m0u05-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u04",
+      "grammarId": "G0-08",
+      "prompt": "Ulasan spiral nasal -n vs -ng! Pilih kata yang terdengar di audio.",
+      "spokenText": "生",
+      "spokenPinyin": "shēng",
+      "contrastLabel": "-n vs -ng",
+      "pairOptions": [
+        { "hanzi": "身", "pinyin": "shēn", "meaningId": "tubuh" },
+        { "hanzi": "生", "pinyin": "shēng", "meaningId": "hidup / tumbuh" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Dengung di belakang tenggorokan menandakan akhiran -ng.",
+      "explanation": "生 (shēng) berakhir -ng (velar belakang), berbeda dengan 身 (shēn) yang ujung lidahnya menyentuh gigi atas."
+    },
+    {
+      "id": "m0u05-ex05",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-09",
+      "prompt": "Dengarkan kalimat pendek ini. Apa arti yang tepat?",
+      "spokenText": "我今天不去。",
+      "spokenPinyin": "Wǒ jīntiān bú qù.",
+      "options": [
+        { "label": "Saya hari ini tidak pergi.", "sublabel": "bú qù (N2+N4)" },
+        { "label": "Saya hari ini mau pergi.", "sublabel": "yào qù" },
+        { "label": "Dia bukan guru saya.", "sublabel": "bú shì lǎoshī" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Fokus pada kata kerja akhir 去 (pergi) yang diawali penyangkalan 不.",
+      "explanation": "我今天不去 (Wǒ jīntiān bú qù) berarti 'Saya hari ini tidak pergi', dengan sandhi bú sebelum qù.",
+      "vocabId": "m0u05-v04"
+    },
+    {
+      "id": "m0u05-ex06",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-10",
+      "prompt": "Tirukan ritme kalimat alami dengan tiga perubahan sandhi sekaligus!",
+      "targetHanzi": "不是，我不去，我要买一个。",
+      "targetPinyin": "Bú shì, wǒ bú qù, wǒ yào mǎi yí gè.",
+      "meaningId": "Bukan, saya tidak pergi, saya mau membeli satu buah.",
+      "prosodyFocus": "Ucapkan naik pada bú shì, bú qù, dan yí gè tanpa berhenti kaku.",
+      "stressTokens": ["不是", "不去", "一个"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Bayangkan tiga tangga naik kecil sebelum setiap Nada 4.",
+      "explanation": "Ketiga frasa 不是, 不去, dan 一个 semuanya memicu sandhi naik ke Nada 2 karena diikuti Nada 4."
+    },
+    {
+      "id": "m0u05-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-02",
+      "prompt": "Ulasan spiral + sandhi! Ucapkan kalimat ini menggabungkan 你好 (ní hǎo) dan 不是 (bú shì).",
+      "targetHanzi": "你好！他不是我爸爸。",
+      "targetPinyin": "Ní hǎo! Tā bú shì wǒ bàba.",
+      "meaningId": "Halo! Dia bukan ayah saya.",
+      "prosodyFocus": "Naikkan 你 pada ní hǎo, naikkan 不 pada bú shì, lalu ringankan nada netral pada bàba.",
+      "stressTokens": ["你好", "不是", "爸爸"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Perhatikan nada netral ringan pada suku kata kedua bàba.",
+      "explanation": "Kalimat ini melatih tiga pilar prosodi Modul 0 sekaligus: sandhi 3+3, sandhi 不, dan nada netral keluarga."
+    },
+    {
+      "id": "m0u05-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G0-09",
+      "prompt": "Temanmu mengajak pergi bersama hari ini. Pilih balasan yang sopan dan alami!",
+      "scenarioContext": "Di lobi kampus bersama teman sekelas.",
+      "register": "spoken",
+      "interlocutorName": "Lina",
+      "interlocutorLine": {
+        "hanzi": "我们今天一起去买茶，好吗？",
+        "pinyin": "Wǒmen jīntiān yìqǐ qù mǎi chá, hǎo ma?",
+        "meaningId": "Kita hari ini pergi beli teh bersama, mau tidak?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "好！我们一起去！",
+          "pinyin": "Hǎo! Wǒmen yìqǐ qù!",
+          "meaningId": "Oke! Kita pergi bersama!",
+          "appropriatenessNote": "Ramah, antusias, dan menerapkan sandhi yìqǐ dengan tepat."
+        },
+        {
+          "hanzi": "不对。",
+          "pinyin": "Bú duì.",
+          "meaningId": "Tidak benar.",
+          "appropriatenessNote": "Kurang pas karena temanmu mengajak, bukan menanyakan benar/salah."
+        },
+        {
+          "hanzi": "一年。",
+          "pinyin": "Yì nián.",
+          "meaningId": "Satu tahun.",
+          "appropriatenessNote": "Tidak nyambung dengan ajakan."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Untuk menyetujui ajakan secara alami, cukup balas dengan 好 atau 一起去!",
+      "explanation": "好！我们一起去！ adalah balasan paling wajar untuk menerima ajakan dengan prosodi yìqǐ (N4+N3).",
+      "vocabId": "m0u05-v09"
+    },
+    {
+      "id": "m0u05-ex09",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latihan tulis 1/4: tuliskan karakter 不 (tidak) dengan urutan goresan yang rapi.",
+      "character": "不",
+      "pinyin": "bù",
+      "meaningId": "tidak",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Tarik atap datar dulu, lalu miring kiri, tiang tegak tengah, dan titik penutup di kanan.",
+      "strokes": 4,
+      "mascotHint": "Selesaikan tiang tengah sebelum titik miring di kanan.",
+      "explanation": "不 (bù) memiliki 4 goresan dasar dan merupakan kata negasi utama yang akan muncul di setiap level HSK.",
+      "vocabId": "m0u05-v01"
+    },
+    {
+      "id": "m0u05-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latihan tulis 2/4: tuliskan karakter 一 (satu) lurus dan mantap dari kiri ke kanan.",
+      "character": "一",
+      "pinyin": "yī",
+      "meaningId": "satu",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Satu garis mendatar (横 héng) yang dimulai sedikit tegas dan berakhir seimbang.",
+      "strokes": 1,
+      "mascotHint": "Tarik dari kiri ke kanan sedikit miring ke atas agar terlihat kaligrafis.",
+      "explanation": "一 (yī) hanya 1 goresan, tetapi menjadi goresan dasar paling penting di seluruh sistem penulisan Hanzi.",
+      "vocabId": "m0u05-v06"
+    },
+    {
+      "id": "m0u05-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latihan tulis 3/4: tuliskan karakter 天 (hari / langit) dengan 4 goresan seimbang.",
+      "character": "天",
+      "pinyin": "tiān",
+      "meaningId": "hari / langit",
+      "radical": "大",
+      "phoneticComponent": "—",
+      "mnemonic": "Dua garis horizontal dulu, baru miring kiri dan miring kanan seperti orang berdiri di bawah langit.",
+      "strokes": 4,
+      "mascotHint": "Garis horizontal kedua sedikit lebih panjang dari garis pertama.",
+      "explanation": "天 (tiān) terdiri dari 4 goresan (mendatar dulu, lalu 撇 kiri baru 捺 kanan).",
+      "vocabId": "m0u05-v07"
+    },
+    {
+      "id": "m0u05-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latihan tulis 4/4: tuliskan kata satuan 个 (buah / orang) dengan 3 goresan.",
+      "character": "个",
+      "pinyin": "gè",
+      "meaningId": "kata satuan",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Mulai dengan atap kiri (撇), lanjut sisi kanan (捺), lalu tiang tegak di tengah (竖).",
+      "strokes": 3,
+      "mascotHint": "Pastikan tiang tegak berada tepat di poros tengah bawah.",
+      "explanation": "个 (gè) memiliki 3 goresan dan merupakan kata satuan paling sering dipakai di Mandarin percakapan.",
+      "vocabId": "m0u05-v08"
+    },
+    {
+      "id": "m0u05-ex13",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "prompt": "Lihat bagian bawah-kiri karakter 起 (bangkit/mulai pada 一起). Apa radikal penunjuk geraknya?",
+      "targetChar": "起",
+      "pinyin": "qǐ",
+      "meaningId": "bangkit / mulai",
+      "options": [
+        { "radical": "走", "label": "Zǒuzìpáng", "cue": "Berjalan / bangkit bergerak" },
+        { "radical": "口", "label": "Kǒuzìpáng", "cue": "Mulut / bunyi" },
+        { "radical": "日", "label": "Rìzìpáng", "cue": "Matahari / waktu" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Bangkit untuk pergi bersama erat kaitannya dengan aksi berjalan.",
+      "explanation": "Radikal 走 (zǒu) pada 起 memberi petunjuk makna gerakan berdiri/berangkat, membungkus komponen bunyi 己.",
+      "vocabId": "m0u05-v09"
+    },
+    {
+      "id": "m0u05-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-09",
+      "prompt": "Temukan kesalahan pelafalan sandhi 不 pada kalimat 'Saya tidak pergi'!",
+      "targetMeaningId": "Saya tidak pergi.",
+      "segments": [
+        { "hanzi": "我", "pinyin": "wǒ" },
+        { "hanzi": "不", "pinyin": "bù (tetap N4)" },
+        { "hanzi": "去", "pinyin": "qù" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Ubah lafal menjadi bú (Nada 2)", "hanziDisplay": "不", "pinyinDisplay": "bú" },
+        { "label": "Ubah menjadi bū (Nada 1)", "hanziDisplay": "不", "pinyinDisplay": "bū" },
+        { "label": "Hapus 不", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "我不去。",
+      "correctedSentencePinyin": "Wǒ bú qù.",
+      "mascotHint": "去 (qù) adalah Nada 4, jadi 不 di depannya wajib naik ke Nada 2.",
+      "explanation": "Menurut aturan G0-09, 不 + Nada 4 selalu dilafalkan bú + Nada 4 (Wǒ bú qù)."
+    },
+    {
+      "id": "m0u05-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-10",
+      "prompt": "Temukan kesalahan pelafalan sandhi 一 pada frasa 'satu buah' (一个)!",
+      "targetMeaningId": "Saya mau membeli satu buah.",
+      "segments": [
+        { "hanzi": "我买", "pinyin": "wǒ mǎi" },
+        { "hanzi": "一", "pinyin": "yī (tetap N1)" },
+        { "hanzi": "个", "pinyin": "gè" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Ubah lafal menjadi yí (Nada 2)", "hanziDisplay": "一", "pinyinDisplay": "yí" },
+        { "label": "Ubah menjadi yǐ (Nada 3)", "hanziDisplay": "一", "pinyinDisplay": "yǐ" },
+        { "label": "Hapus 一", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "我买一个。",
+      "correctedSentencePinyin": "Wǒ mǎi yí gè.",
+      "mascotHint": "Karena 个 (gè) Nada 4, maka 一 naik menjadi Nada 2.",
+      "explanation": "Menurut aturan G0-10, 一 di depan Nada 4 berubah menjadi yí (yí gè)."
+    },
+    {
+      "id": "m0u05-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-09",
+      "prompt": "Susun kalimat Mandarin: 'Saya hari ini tidak pergi membeli teh.'",
+      "targetMeaningId": "Saya hari ini tidak pergi membeli teh.",
+      "spokenText": "我今天不去买茶。",
+      "spokenPinyin": "Wǒ jīntiān bú qù mǎi chá.",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya" },
+        { "id": "wb-2", "hanzi": "今天", "pinyin": "jīntiān", "meaningId": "hari ini" },
+        { "id": "wb-3", "hanzi": "不去", "pinyin": "bú qù", "meaningId": "tidak pergi" },
+        { "id": "wb-4", "hanzi": "买茶", "pinyin": "mǎi chá", "meaningId": "membeli teh" }
+      ],
+      "correctOrder": ["我", "今天", "不去", "买茶"],
+      "mascotHint": "Letakkan keterangan waktu 今天 tepat setelah subjek 我.",
+      "explanation": "Urutan standar Mandarin: Subjek (我) + Waktu (今天) + Negasi/Predikat (不去) + Tujuan (买茶)."
+    }
+  ],
+  "videoImmersion": {
+    "title": "Mengajak Teman di Akhir Pekan",
+    "settingLabel": "Kafe Teh Bambu · Sore",
+    "settingDescription": "Lina mengajak Bao Laoshi pergi membeli teh dan camilan bersama, sambil berlatih sandhi 不 & 一.",
+    "partnerName": "Lina",
+    "partnerRole": "Teman Belajar",
+    "durationSeconds": 40,
+    "dialogue": [
+      {
+        "id": "m0u05-d1",
+        "start": 0,
+        "end": 10,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "你好！我们今天一起去买茶吧？",
+        "pinyin": "Nǐ hǎo! Wǒmen jīntiān yìqǐ qù mǎi chá ba?",
+        "meaningId": "Halo! Hari ini kita pergi beli teh bersama yuk?",
+        "tokens": [
+          { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+          { "hanzi": "我们", "pinyin": "wǒmen", "meaningId": "kita" },
+          { "hanzi": "今天", "pinyin": "jīntiān", "meaningId": "hari ini" },
+          { "hanzi": "一起", "pinyin": "yìqǐ", "meaningId": "bersama" },
+          { "hanzi": "去买茶", "pinyin": "qù mǎi chá", "meaningId": "pergi beli teh" }
+        ]
+      },
+      {
+        "id": "m0u05-d2",
+        "start": 10,
+        "end": 20,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "不好意思，今天我不去。",
+        "pinyin": "Bù hǎoyìsi, jīntiān wǒ bú qù.",
+        "meaningId": "Maaf ya, hari ini saya tidak pergi.",
+        "mood": "thinking",
+        "tokens": [
+          { "hanzi": "不好意思", "pinyin": "bù hǎoyìsi", "meaningId": "maaf / permisi" },
+          { "hanzi": "今天", "pinyin": "jīntiān", "meaningId": "hari ini" },
+          { "hanzi": "我不去", "pinyin": "wǒ bú qù", "meaningId": "saya tidak pergi" }
+        ]
+      },
+      {
+        "id": "m0u05-d3",
+        "start": 20,
+        "end": 30,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "那一天我买一个，可以吗？",
+        "pinyin": "Nà yì tiān wǒ mǎi yí gè, kěyǐ ma?",
+        "meaningId": "Kalau begitu hari itu saya beli satu saja, boleh?",
+        "tokens": [
+          { "hanzi": "一天", "pinyin": "yì tiān", "meaningId": "satu hari" },
+          { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli" },
+          { "hanzi": "一个", "pinyin": "yí gè", "meaningId": "satu buah" }
+        ]
+      },
+      {
+        "id": "m0u05-d4",
+        "start": 30,
+        "end": 40,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "好！那不是不对，非常好！",
+        "pinyin": "Hǎo! Nà bú shì bú duì, fēicháng hǎo!",
+        "meaningId": "Oke! Itu tidak salah, sangat bagus!",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "好", "pinyin": "hǎo", "meaningId": "baik" },
+          { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" },
+          { "hanzi": "不对", "pinyin": "bú duì", "meaningId": "tidak benar" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "m0u05-vc1",
+        "pauseAtSeconds": 18,
+        "question": "Mengapa 不 pada 不去 berubah menjadi Nada 2 (bú qù)?",
+        "options": [
+          "Karena 去 ber-Nada 4 sehingga 不 naik ke Nada 2.",
+          "Karena 不 selalu Nada 2 di setiap kata.",
+          "Karena berada di awal kalimat."
+        ],
+        "correctIndex": 0,
+        "explanation": "Sesuai aturan G0-09, 不 tepat sebelum Nada 4 wajib naik menjadi bú (Nada 2)."
+      },
+      {
+        "id": "m0u05-vc2",
+        "pauseAtSeconds": 30,
+        "question": "Bandingkan pelafalan 一 pada 一天 dan 一个 dalam baris Lina!",
+        "options": [
+          "一天 dibaca yì tiān (N4), sedangkan 一个 dibaca yí gè (N2).",
+          "Keduanya tetap dibaca yī (N1).",
+          "一天 dibaca yí tiān (N2), sedangkan 一个 dibaca yì gè (N4)."
+        ],
+        "correctIndex": 0,
+        "explanation": "Di depan Nada 1 (tiān), 一 turun menjadi yì; di depan Nada 4 (gè), 一 naik menjadi yí."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-m0-u05",
+      "title": "Menolak Sopan & Membuat Janji Baru",
+      "settingLabel": "Obrolan Sore di Kafe Teh",
+      "userRole": "Teman yang ingin mengatur jadwal belanja teh",
+      "laoshiRole": "Bao Laoshi",
+      "communicativeGoal": "Tanggapi ajakan Bao Laoshi memakai minimal satu frasa sandhi 不 (不去/不是/不好) dan satu frasa sandhi 一 (一个/一天/一起).",
+      "register": "spoken",
+      "targetVocabIds": ["m0u05-v03", "m0u05-v04", "m0u05-v08", "m0u05-v09"],
+      "targetGrammarIds": ["G0-09", "G0-10"],
+      "starterPrompt": {
+        "hanzi": "你好！我们今天一起去买茶，好吗？",
+        "pinyin": "Nǐ hǎo! Wǒmen jīntiān yìqǐ qù mǎi chá, hǎo ma?",
+        "meaningId": "Halo! Hari ini kita pergi beli teh bersama, mau tidak?"
+      },
+      "suggestedOpeners": [
+        "今天我不去，不好意思！",
+        "好，我们一起买一个！",
+        "不是今天，一天后再去。"
+      ],
+      "canDoPassCriteria": [
+        "Mengucapkan 不 sebelum Nada 4 (不去/不是/不对) naik menjadi bú.",
+        "Membedakan pelafalan 一 pada 一个 (yí gè) dan 一起 (yìqǐ) atau 一天 (yì tiān).",
+        "Menyelesaikan minimal 3 giliran percakapan yang santun dan nyambung."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

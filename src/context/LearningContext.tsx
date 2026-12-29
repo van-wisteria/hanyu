@@ -12,6 +12,7 @@ import {
   MasteredVocabEntry,
   UnitData,
 } from '../types/app';
+import { UnitDataV2 } from '../types/curriculum';
 import { useUserData } from './UserDataContext';
 
 interface LearningContextValue {
@@ -20,7 +21,7 @@ interface LearningContextValue {
   hasUnreadMistake: boolean;
   openLaoshiChat: () => void;
   closeLaoshiChat: () => void;
-  setActiveUnitContext: (unit: UnitData | null, stageLabel?: string) => void;
+  setActiveUnitContext: (unit: UnitData | UnitDataV2 | null, stageLabel?: string) => void;
   setActiveStageLabel: (stageLabel: string) => void;
   recordExerciseAttempt: (attempt: Omit<LastExerciseAttempt, 'attemptId' | 'timestamp'>) => void;
   clearUnreadMistake: () => void;
@@ -28,7 +29,7 @@ interface LearningContextValue {
 
 const LearningContext = createContext<LearningContextValue | null>(null);
 
-function extractUnitGrammarFormula(unit: UnitData): string {
+function extractUnitGrammarFormula(unit: UnitData | UnitDataV2): string {
   const formulaBlock = unit.teacherTalk.visualPosterBlocks.find(
     (block) => block.type === 'formula_box'
   );
@@ -50,7 +51,7 @@ export const LearningProvider: React.FC<{ children: React.ReactNode }> = ({
     return SAMPLE_UNITS[0];
   }, [profile.completedNodes]);
 
-  const [activeUnit, setActiveUnit] = useState<UnitData | null>(null);
+  const [activeUnit, setActiveUnit] = useState<UnitData | UnitDataV2 | null>(null);
   const [activeStageLabel, setActiveStageLabel] = useState<string>(
     'Peta Belajar Utama'
   );
@@ -97,7 +98,7 @@ export const LearningProvider: React.FC<{ children: React.ReactNode }> = ({
   }, [profile.completedNodes, effectiveUnit, srsItems]);
 
   const setActiveUnitContext = useCallback(
-    (unit: UnitData | null, stageLabel?: string) => {
+    (unit: UnitData | UnitDataV2 | null, stageLabel?: string) => {
       setActiveUnit(unit);
       setActiveStageLabel(
         stageLabel ?? (unit ? 'Tahap 1 · Kosakata & Radikal' : 'Peta Belajar Utama')

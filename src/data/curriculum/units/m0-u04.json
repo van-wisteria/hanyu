@@ -1,0 +1,898 @@
+{
+  "unitId": "m0-u04",
+  "unitCode": "Modul 0 · Unit 4",
+  "level": "Pre-A1 · Modul 0",
+  "cefrLevel": "Pre-A1",
+  "hsk3Band": 0,
+  "blockId": "m0-b02",
+  "title": "Vokal Khusus ü, e/o & Final Majemuk",
+  "subtitle": "Kuasai vokal bulat ü, bunyi -i dengung, dan pembeda -n vs -ng",
+  "recommendedMood": "idle",
+  "estimatedMinutes": 16,
+  "baseXpReward": 40,
+  "canDoObjectives": [
+    "Melafalkan suku kata berakhiran -n/-ng dan vokal ü tanpa tertukar.",
+    "Menirukan audio pelafalan dengan jeda dan kontur nada yang konsisten."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G0-07",
+    "G0-08"
+  ],
+  "syllablesIntroduced": [
+    "nv",
+    "lu",
+    "lv",
+    "xue",
+    "che",
+    "ren",
+    "men",
+    "shen",
+    "sheng",
+    "leng"
+  ],
+  "spiralReviewRatio": 0.25,
+  "spiralSourceUnitIds": [
+    "m0-u01",
+    "m0-u02",
+    "m0-u03"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Vokal Bulat ü vs u (女, 路, 绿, 学, 车)",
+    "Sesi 2 · Kosakata B: Nasal Depan -n vs Belakang -ng (人, 门, 身, 生, 冷)",
+    "Sesi 3 · Teacher Talk: Rahasia Bibir ü & Dengung -n/-ng",
+    "Sesi 4 · Latihan Terpadu: 16 Soal (25% Spiral m0-u01/u02/u03)",
+    "Sesi 5 · Dialog Immersion & Roleplay Menuju Kelas"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Vokal ü vs u & Vokal e",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u04-v01",
+        "m0u04-v02",
+        "m0u04-v03",
+        "m0u04-v04",
+        "m0u04-v05"
+      ]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Final Nasal Depan -n vs Belakang -ng",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u04-v06",
+        "m0u04-v07",
+        "m0u04-v08",
+        "m0u04-v09",
+        "m0u04-v10"
+      ]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: ü Bulat, -i Dengung & -n vs -ng",
+      "estimatedMinutes": 3,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 16 Soal (25% Spiral)",
+      "estimatedMinutes": 4,
+      "exerciseIds": [
+        "m0u04-ex01",
+        "m0u04-ex02",
+        "m0u04-ex03",
+        "m0u04-ex04",
+        "m0u04-ex05",
+        "m0u04-ex06",
+        "m0u04-ex07",
+        "m0u04-ex08",
+        "m0u04-ex09",
+        "m0u04-ex10",
+        "m0u04-ex11",
+        "m0u04-ex12",
+        "m0u04-ex13",
+        "m0u04-ex14",
+        "m0u04-ex15",
+        "m0u04-ex16"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Dialog Jalan Hijau & Roleplay Can-Do",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "m0u04-v01",
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 · Vokal ü (bertitik dua)",
+      "meaningId": "perempuan",
+      "radical": "女 (Perempuan)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Bentuknya sama dengan radikal perempuan di kiri 妈 dan 好! Ucapkan 'i' lalu bulatkan bibir rapat untuk 'nǚ'.",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n/adj",
+      "collocations": [
+        { "hanzi": "女人", "pinyin": "nǚrén", "meaningId": "wanita" },
+        { "hanzi": "女生", "pinyin": "nǚshēng", "meaningId": "siswi / mahasiswi" }
+      ],
+      "commonMistakeNoteId": "Sesudah n dan l, dua titik di atas ü WAJIB ditulis agar tidak tertukar dengan u biasa.",
+      "exampleSentence": {
+        "hanzi": "女生学中文。",
+        "pinyin": "Nǚshēng xué Zhōngwén.",
+        "meaningId": "Siswi belajar bahasa Mandarin."
+      }
+    },
+    {
+      "id": "m0u04-v02",
+      "hanzi": "路",
+      "pinyin": "lù",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Vokal u Biasa",
+      "meaningId": "jalan",
+      "radical": "足 (Kaki)",
+      "phoneticComponent": "各 (gè)",
+      "mnemonic": "Radikal kaki (足) di kiri menandai tempat orang berjalan: JALAN. Bibir bulat ke depan biasa seperti 'u' Indonesia.",
+      "strokes": 13,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "走路", "pinyin": "zǒulù", "meaningId": "berjalan kaki" },
+        { "hanzi": "大路", "pinyin": "dàlù", "meaningId": "jalan raya" }
+      ],
+      "exampleSentence": {
+        "hanzi": "大路很好。",
+        "pinyin": "Dàlù hěn hǎo.",
+        "meaningId": "Jalan rayanya sangat bagus."
+      }
+    },
+    {
+      "id": "m0u04-v03",
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Vokal ü Bulat",
+      "meaningId": "hijau",
+      "radical": "纟 (Benang / Sutra)",
+      "phoneticComponent": "录 (lù)",
+      "mnemonic": "Benang sutra (纟) yang diwarnai HIJAU. Bandingkan langsung dengan 路 (lù): lidah tetap di depan seperti bunyi 'i'!",
+      "strokes": 11,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "绿茶", "pinyin": "lǜchá", "meaningId": "teh hijau" },
+        { "hanzi": "绿色", "pinyin": "lǜsè", "meaningId": "warna hijau" }
+      ],
+      "commonMistakeNoteId": "Bandingkan 路 (lù = jalan) dan 绿 (lǜ = hijau). Jangan sampai memesan teh 'lùchá'!",
+      "exampleSentence": {
+        "hanzi": "我喝绿茶。",
+        "pinyin": "Wǒ hē lǜchá.",
+        "meaningId": "Saya minum teh hijau."
+      }
+    },
+    {
+      "id": "m0u04-v04",
+      "hanzi": "学",
+      "pinyin": "xué",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 · x + ü + e",
+      "meaningId": "belajar",
+      "radical": "子 (Anak)",
+      "phoneticComponent": "Atap + 子 (anak)",
+      "mnemonic": "Seorang anak (子) belajar di bawah atap sekolah. Sesudah 'x', titik dua pada ü dilepas, bunyi tetap bulat tipis!",
+      "strokes": 8,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "学生", "pinyin": "xuésheng", "meaningId": "pelajar / mahasiswa" },
+        { "hanzi": "学车", "pinyin": "xué chē", "meaningId": "belajar mengemudi" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他去学车。",
+        "pinyin": "Tā qù xué chē.",
+        "meaningId": "Dia pergi belajar mengemudi."
+      }
+    },
+    {
+      "id": "m0u04-v05",
+      "hanzi": "车",
+      "pinyin": "chē",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Vokal e (ɤ)",
+      "meaningId": "kendaraan / mobil",
+      "radical": "车 (Kendaraan)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Tampak atas gerobak beroda dua dengan poros tegak tengah. Ucapkan 'ch' tekuk lidah + 'e' agak ke belakang tenggorokan.",
+      "strokes": 4,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "开车", "pinyin": "kāichē", "meaningId": "menyetir mobil" },
+        { "hanzi": "大车", "pinyin": "dàchē", "meaningId": "mobil besar" }
+      ],
+      "exampleSentence": {
+        "hanzi": "爸爸开车。",
+        "pinyin": "Bàba kāichē.",
+        "meaningId": "Ayah menyetir mobil."
+      }
+    },
+    {
+      "id": "m0u04-v06",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 · Nasal Depan (-n)",
+      "meaningId": "orang / manusia",
+      "radical": "人 (Orang)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Dua langkah kaki manusia sedang berjalan (miring kiri dulu baru miring kanan). Ujung lidah sentuh gusi atas di akhir '-n'.",
+      "strokes": 2,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "男人", "pinyin": "nánrén", "meaningId": "pria" },
+        { "hanzi": "女人", "pinyin": "nǚrén", "meaningId": "wanita" }
+      ],
+      "exampleSentence": {
+        "hanzi": "人很多。",
+        "pinyin": "Rén hěn duō.",
+        "meaningId": "Orangnya sangat banyak."
+      }
+    },
+    {
+      "id": "m0u04-v07",
+      "hanzi": "门",
+      "pinyin": "mén",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 · Nasal Depan (-n)",
+      "meaningId": "pintu",
+      "radical": "门 (Pintu)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Bingkai dua daun pintu masuk rumah dengan satu titik di kiri atas. Akhiri '-n' rapi dengan lidah menyentuh belakang gigi atas.",
+      "strokes": 3,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "开门", "pinyin": "kāimén", "meaningId": "membuka pintu" },
+        { "hanzi": "大门", "pinyin": "dàmén", "meaningId": "gerbang utama" }
+      ],
+      "exampleSentence": {
+        "hanzi": "开大门。",
+        "pinyin": "Kāi dàmén.",
+        "meaningId": "Membuka pintu gerbang utama."
+      }
+    },
+    {
+      "id": "m0u04-v08",
+      "hanzi": "身",
+      "pinyin": "shēn",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Nasal Depan (-en)",
+      "meaningId": "tubuh / badan",
+      "radical": "身 (Tubuh)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Siluet tubuh manusia dengan lengan dan kaki. Jaga akhir '-n' pendek di bagian depan mulut.",
+      "strokes": 7,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "身体", "pinyin": "shēntǐ", "meaningId": "kesehatan / tubuh" },
+        { "hanzi": "身边", "pinyin": "shēnbiān", "meaningId": "di samping" }
+      ],
+      "commonMistakeNoteId": "Bandingkan 身 (shēn, nasal depan -n) dengan 生 (shēng, nasal belakang -ng).",
+      "exampleSentence": {
+        "hanzi": "身体很好。",
+        "pinyin": "Shēntǐ hěn hǎo.",
+        "meaningId": "Kesehatan sangat baik."
+      }
+    },
+    {
+      "id": "m0u04-v09",
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Nasal Belakang (-eng)",
+      "meaningId": "hidup / tumbuh / lahir",
+      "radical": "生 (Hidup / Tumbuh)",
+      "phoneticComponent": "Piktograf tunas di tanah",
+      "mnemonic": "Tunas tanaman tumbuh keluar dari tanah. Tarik bunyi akhir '-ng' bergema di pangkal langit-langit.",
+      "strokes": 5,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v/n",
+      "collocations": [
+        { "hanzi": "学生", "pinyin": "xuésheng", "meaningId": "pelajar" },
+        { "hanzi": "生日", "pinyin": "shēngrì", "meaningId": "ulang tahun" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我是学生。",
+        "pinyin": "Wǒ shì xuésheng.",
+        "meaningId": "Saya adalah pelajar."
+      }
+    },
+    {
+      "id": "m0u04-v10",
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 · Nasal Belakang (-eng)",
+      "meaningId": "dingin",
+      "radical": "冫 (Es)",
+      "phoneticComponent": "令 (lìng)",
+      "mnemonic": "Dua titik es (冫) di kiri langsung menandai suhu DINGIN! Akhiri dengan dengung '-ng' di belakang tenggorokan.",
+      "strokes": 7,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "很冷", "pinyin": "hěn lěng", "meaningId": "sangat dingin" },
+        { "hanzi": "冷水", "pinyin": "lěngshuǐ", "meaningId": "air dingin" }
+      ],
+      "exampleSentence": {
+        "hanzi": "很冷！",
+        "pinyin": "Hěn lěng!",
+        "meaningId": "Sangat dingin!"
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Bibir Bulat ü, Dengung -i & Rahasia -n vs -ng",
+    "episodeLabel": "Teacher Talk · M0 Ep. 4",
+    "durationSeconds": 112,
+    "podcastScript": "Selamat datang di Blok 2 Modul 0 bersama Bao Laoshi! Di unit ini kita menyempurnakan warna suara vokal dan bunyi penutup akhir Mandarin. Pertama, vokal ü yang tidak ada di bahasa Indonesia. Caranya gampang sekali: ucapkan 'i' panjang dulu — iiiii — lalu tanpa menggerakkan lidah sedikit pun, bulatkan bibirmu rapat seperti mau bersiul. Itulah ü! Coba bandingkan 路 (lù = jalan, lidah di belakang) dengan 绿 (lǜ = hijau, lidah di depan seperti i tapi bibir bulat). Kalau kamu mau pesan 绿茶 (lǜchá = teh hijau), wajib pakai ü ya! Ingat juga, sesudah n dan l titik duanya wajib ditulis (nǚ, lǜ), sementara sesudah j, q, dan x titik duanya dilepas seperti pada 学 (xué = belajar). Kedua, aturan G0-07: huruf 'i' setelah z, c, s dan zh, ch, sh, r sebenarnya bukan 'i' nyaring seperti kata 'ikan', melainkan dengungan konsonannya sendiri! Jadi 四 (sì) dan 十 (shí) cukup ditahan desisnya tanpa menarik bibir terlalu lebar. Ketiga, aturan G0-08: bedakan akhir -n depan melawan -ng belakang. Pada 身 (shēn = tubuh) dan 门 (mén = pintu), ujung lidah menempel di gusi atas. Pada 生 (shēng = hidup) dan 冷 (lěng = dingin), pangkal lidah terangkat ke belakang dan suara bergema di rongga hidung belakang. Yuk latih kepekaan telingamu di 16 soal terpadu!",
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "Fonetik Inti G0-07 & G0-08",
+        "headline": "Jangan Tertukar u vs ü, dan -n vs -ng!",
+        "subheadline": "Satu perubahan posisi bibir atau pangkal lidah langsung mengubah 'jalan' menjadi 'hijau', atau 'tubuh' menjadi 'hidup'."
+      },
+      {
+        "type": "formula_box",
+        "label": "Trik Cepat Vokal ü & -i Dengung (G0-07)",
+        "formula": "Ucapkan 'i' → bulatkan bibir rapat = ü  |  z/c/s/zh/ch/sh + i = dengung konsonan",
+        "explanation": "Setelah n dan l titik dua ü tetap ditulis (女 nǚ, 绿 lǜ). Setelah j/q/x titik dua dilepas (学 xué, 去 qù).",
+        "examples": [
+          { "hanzi": "路 / 绿", "pinyin": "lù / lǜ", "meaningId": "jalan (u biasa) / hijau (ü bulat)" },
+          { "hanzi": "女 / 学", "pinyin": "nǚ / xué", "meaningId": "perempuan (ü tulis) / belajar (x+ü)" },
+          { "hanzi": "四 / 十", "pinyin": "sì / shí", "meaningId": "empat / sepuluh (-i bukan 'i' nyaring)" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "Kontras Akhir Nasal -n vs -ng (G0-08)",
+        "formula": "-n (ujung lidah di gusi atas)  vs  -ng (pangkal lidah belakang bergema)",
+        "explanation": "Sangat penting saat mendengar kata panjang yang mirip seperti shēntǐ (tubuh) vs xuésheng (pelajar).",
+        "examples": [
+          { "hanzi": "身 / 生", "pinyin": "shēn / shēng", "meaningId": "tubuh (-en) / hidup (-eng)" },
+          { "hanzi": "人 / 门 / 冷", "pinyin": "rén / mén / lěng", "meaningId": "orang (-n) / pintu (-n) / dingin (-ng)" }
+        ]
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Di depan pintu kampus pagi hari",
+        "lines": [
+          {
+            "speaker": "A",
+            "speakerName": "Budi",
+            "hanzi": "你好！女生去学车吗？",
+            "pinyin": "Nǐ hǎo! Nǚshēng qù xué chē ma?",
+            "meaningId": "Halo! Apakah siswi pergi belajar mengemudi?"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Bao Laoshi",
+            "hanzi": "去！大路很冷，我们喝绿茶。",
+            "pinyin": "Qù! Dàlù hěn lěng, wǒmen hē lǜchá.",
+            "meaningId": "Pergi! Jalan raya sangat dingin, yuk minum teh hijau."
+          }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Jangan Hilangkan Titik Dua pada lǜ dan nǚ!",
+        "wrongExample": "lùchá (绿茶)",
+        "wrongPinyin": "lùchá terdengar seperti 'teh jalan'!",
+        "rightExample": "lǜchá (绿茶)",
+        "rightPinyin": "lǜchá — teh hijau",
+        "correction": "Saat mengetik Pinyin di ponsel, tombol untuk ü adalah huruf 'v' (ketik lvcha untuk 绿茶, nv untuk 女)."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "m0u04-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Bedakan vokal u biasa (lù) vs vokal ü bulat tipis (lǜ)!",
+      "spokenText": "绿",
+      "spokenPinyin": "lǜ",
+      "contrastLabel": "Vokal u vs Vokal ü",
+      "pairOptions": [
+        { "hanzi": "路", "pinyin": "lù", "meaningId": "jalan (u biasa)" },
+        { "hanzi": "绿", "pinyin": "lǜ", "meaningId": "hijau (ü bulat)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Suara ü terdengar lebih tinggi dan tipis di bagian depan bibir.",
+      "explanation": "绿 (lǜ = hijau) memakai vokal ü bulat depan, berbeda jelas dari 路 (lù = jalan).",
+      "vocabId": "m0u04-v03"
+    },
+    {
+      "id": "m0u04-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan bunyi penutup akhirnya: -n depan atau -ng belakang?",
+      "spokenText": "生",
+      "spokenPinyin": "shēng",
+      "contrastLabel": "Nasal depan (-n) vs belakang (-ng)",
+      "pairOptions": [
+        { "hanzi": "身", "pinyin": "shēn", "meaningId": "tubuh (-en depan)" },
+        { "hanzi": "生", "pinyin": "shēng", "meaningId": "hidup (-eng belakang)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Perhatikan gema resonansi belakang pada 'shēng'.",
+      "explanation": "生 (shēng) ditutup bunyi '-ng' di pangkal langit-langit, sedangkan 身 (shēn) ditutup '-n' di belakang gigi.",
+      "vocabId": "m0u04-v09"
+    },
+    {
+      "id": "m0u04-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "prompt": "Ulasan Spiral m0-u03: Bedakan dengung -i apikal (sì) vs retrofleks (shí)!",
+      "spokenText": "十",
+      "spokenPinyin": "shí",
+      "contrastLabel": "Spiral m0-u03 · si vs shi",
+      "pairOptions": [
+        { "hanzi": "四", "pinyin": "sì", "meaningId": "empat (dental rata)" },
+        { "hanzi": "十", "pinyin": "shí", "meaningId": "sepuluh (retrofleks tekuk)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Ingat G0-07: 'i' setelah sh adalah dengungan tebal ujung lidah tertekuk.",
+      "explanation": "Ulasan Unit 3 & G0-07: 十 (shí) terdengar tebal naik (N2), bukan tipis seperti 四 (sì)."
+    },
+    {
+      "id": "m0u04-ex04",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan kata berikut! Vokal dan nada manakah yang tepat?",
+      "spokenText": "学",
+      "spokenPinyin": "xué",
+      "options": [
+        { "label": "xué (x + üe, Nada 2 naik)", "sublabel": "学 (belajar)" },
+        { "label": "xù (Nada 4 jatuh tajam)", "sublabel": "bukan kata ini" },
+        { "label": "chē (Nada 1 datar tinggi)", "sublabel": "车 (kendaraan)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Titik dua ü disembunyikan setelah 'x', namun bibir tetap bulat lalu meluncur ke e.",
+      "explanation": "学 (xué) memakai Nada 2 naik dengan kombinasi bunyi x + ü + e.",
+      "vocabId": "m0u04-v04"
+    },
+    {
+      "id": "m0u04-ex05",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "prompt": "Ulasan Spiral m0-u02: Rasakan vokal 'e' (ɤ) dengan kontras aspirasi g/k!",
+      "spokenText": "哥",
+      "spokenPinyin": "gē",
+      "contrastLabel": "Spiral m0-u02 · gē vs kē",
+      "pairOptions": [
+        { "hanzi": "哥", "pinyin": "gē", "meaningId": "kakak laki-laki (non-aspirasi)" },
+        { "hanzi": "科", "pinyin": "kē", "meaningId": "ilmu / jurusan (aspirasi)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Tanpa hembusan udara kuat pada awal suku kata.",
+      "explanation": "Ulasan Unit 2: 哥 (gē) memakai g non-aspirasi dan vokal e belakang (ɤ)."
+    },
+    {
+      "id": "m0u04-ex06",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Transisi aspirasi t → x+üe → ch+e (ɤ)!",
+      "targetHanzi": "他学车。",
+      "targetPinyin": "tā xué chē.",
+      "meaningId": "Dia belajar mengemudi.",
+      "prosodyFocus": "Ucapkan 他 (t aspirasi), 学 (ü bulat lalu naik), dan 车 (e belakang ɤ datar tinggi).",
+      "stressTokens": ["tā", "xué", "chē"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan bunyikan 车 seperti 'cé'; geser sedikit ke belakang tenggorokan.",
+      "explanation": "Kalimat padat ini melatih vokal ü tersembunyi (xué) dan vokal e Mandarin (chē).",
+      "vocabId": "m0u04-v05"
+    },
+    {
+      "id": "m0u04-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Bedakan akhir -n (人, 很) dan -ng (冷) plus sandhi N3+N3!",
+      "targetHanzi": "人很冷。",
+      "targetPinyin": "rén hěn lěng (dibaca: rén hén lěng).",
+      "meaningId": "Orangnya sangat dingin.",
+      "prosodyFocus": "Tutup 人 & 很 dengan ujung lidah depan (-n), angkat 很 ke N2, lalu dengungkan 冷 (-ng).",
+      "stressTokens": ["rén", "hén", "lěng"],
+      "recommendedSpeed": 1.0,
+      "mascotHint": "Perhatikan sandhi G0-02 dari m0-u01 tetap berlaku pada 很冷 → hén lěng!",
+      "explanation": "Menggabungkan nasal depan (-n), nasal belakang (-ng), dan sandhi dua Nada 3.",
+      "vocabId": "m0u04-v10"
+    },
+    {
+      "id": "m0u04-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Ulasan Spiral m0-u01: Pilih balasan ramah di depan pintu ruang belajar!",
+      "scenarioContext": "Teman menyapa kamu tepat di pintu kelas pagi yang dingin.",
+      "register": "neutral",
+      "interlocutorName": "Budi",
+      "interlocutorLine": {
+        "hanzi": "你好！你去学车吗？",
+        "pinyin": "Nǐ hǎo! Nǐ qù xué chē ma?",
+        "meaningId": "Halo! Apakah kamu pergi belajar mengemudi?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "你好！去，我喝绿茶。",
+          "pinyin": "Nǐ hǎo! Qù, wǒ hē lǜchá.",
+          "meaningId": "Halo! Pergi, saya minum teh hijau (biar hangat).",
+          "appropriatenessNote": "Tepat, ramah, dan memakai vokal ü dengan benar pada 绿茶 (lǜchá)."
+        },
+        {
+          "hanzi": "门很买。",
+          "pinyin": "Mén hěn mǎi.",
+          "meaningId": "Pintunya sangat membeli.",
+          "appropriatenessNote": "Tidak gramatikal dan tidak menjawab pertanyaan."
+        },
+        {
+          "hanzi": "我有八个路。",
+          "pinyin": "Wǒ yǒu bā gè lù.",
+          "meaningId": "Saya punya delapan jalan.",
+          "appropriatenessNote": "Salah memilih 路 (jalan) serta tidak nyambung."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Balas salam 你好 lalu jawab pertanyaan ya/tidak dengan mengulang 去.",
+      "explanation": "Sapaan ramah dan pengulangan kata kerja 去 membuat respons terdengar seperti penutur asli.",
+      "vocabId": "m0u04-v03"
+    },
+    {
+      "id": "m0u04-ex09",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "prompt": "Radikal manakah yang menjelaskan makna 'jalan' pada karakter 路 (lù)?",
+      "targetChar": "路",
+      "pinyin": "lù",
+      "meaningId": "jalan",
+      "options": [
+        { "radical": "足", "label": "Kaki / Langkah", "cue": "Berjalan, berlari, jalan" },
+        { "radical": "冫", "label": "Es / Dingin", "cue": "Terdapat pada karakter 冷" },
+        { "radical": "纟", "label": "Benang / Sutra", "cue": "Terdapat pada karakter 绿" },
+        { "radical": "门", "label": "Pintu", "cue": "Pintu, masuk, bertanya" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Jalan adalah tempat kaki melangkah.",
+      "explanation": "Radikal 足 (kaki) di sisi kiri menandakan hubungan langsung dengan berjalan dan jalan (路).",
+      "vocabId": "m0u04-v02"
+    },
+    {
+      "id": "m0u04-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 女 (perempuan) dengan 3 goresan anggun!",
+      "character": "女",
+      "pinyin": "nǚ",
+      "meaningId": "perempuan",
+      "radical": "女 (Perempuan)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Tarik tekukan kiri dulu (撇点), lalu miring kanan-bawah (撇), tutup mendatar (横).",
+      "strokes": 3,
+      "mascotHint": "Pastikan garis horizontal terakhir menyeimbangkan seluruh karakter.",
+      "explanation": "女 adalah radikal super produktif yang muncul di 妈, 好, dan 她!",
+      "vocabId": "m0u04-v01"
+    },
+    {
+      "id": "m0u04-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 车 (kendaraan) dengan 4 goresan!",
+      "character": "车",
+      "pinyin": "chē",
+      "meaningId": "kendaraan",
+      "radical": "车 (Kendaraan)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Mendatar atas, belok siku, mendatar bawah, baru tusuk poros tegak tengah!",
+      "strokes": 4,
+      "mascotHint": "Garis vertikal tengah (竖) ditarik paling terakhir.",
+      "explanation": "车 hanya punya 4 goresan dan dipakai pada banyak kata transportasi.",
+      "vocabId": "m0u04-v05"
+    },
+    {
+      "id": "m0u04-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 人 (orang) sesuai aturan miring kiri dulu!",
+      "character": "人",
+      "pinyin": "rén",
+      "meaningId": "orang",
+      "radical": "人 (Orang)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Dua kaki melangkah: miring kiri (撇) diikuti miring kanan (捺).",
+      "strokes": 2,
+      "mascotHint": "Kiri dulu baru kanan!",
+      "explanation": "人 adalah salah satu karakter paling dasar dan menjadi asal radikal 亻 (pada 你 dan 他).",
+      "vocabId": "m0u04-v06"
+    },
+    {
+      "id": "m0u04-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 门 (pintu) dengan 3 goresan!",
+      "character": "门",
+      "pinyin": "mén",
+      "meaningId": "pintu",
+      "radical": "门 (Pintu)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Titik kecil kiri atas dulu, lalu tiang kiri tegak, baru rangka atas-kanan berkait.",
+      "strokes": 3,
+      "mascotHint": "Titik kiri atas ditulis lebih dulu sebelum tiang vertikal.",
+      "explanation": "门 adalah radikal penanda pintu/ruangan yang juga dipakai pada 问 (bertanya).",
+      "vocabId": "m0u04-v07"
+    },
+    {
+      "id": "m0u04-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-07",
+      "prompt": "Temukan aturan pelafalan vokal '-i' yang keliru pada pasangan 四 (sì) dan 十 (shí)!",
+      "targetMeaningId": "Aturan G0-07 vokal -i apikal & retrofleks",
+      "segments": [
+        { "hanzi": "sì (四)", "pinyin": "dibaca seperti 'si' biasa" },
+        { "hanzi": "shí (十)", "pinyin": "lidah tekuk dengung" }
+      ],
+      "errorSegmentIndex": 0,
+      "correctionOptions": [
+        { "label": "Tahan desis 's' rata di gigi tanpa bunyi 'i' nyaring", "hanziDisplay": "sì", "pinyinDisplay": "-i apikal" },
+        { "label": "Ubah menjadi bunyi 'su' bulat penuh", "hanziDisplay": "sù", "pinyinDisplay": "salah vokal" },
+        { "label": "Tarik bibir lebar dan baca 'siiiii'", "hanziDisplay": "sīi", "pinyinDisplay": "terlalu nyaring" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "四 (sì) / 十 (shí)",
+      "correctedSentencePinyin": "huruf i = dengungan konsonannya",
+      "mascotHint": "Sesudah z/c/s dan zh/ch/sh/r, huruf i tidak diucapkan seperti 'i' pada 'ikan'.",
+      "explanation": "Menurut G0-07, vokal -i setelah z/c/s adalah perpanjangan dengungan konsonan dental itu sendiri."
+    },
+    {
+      "id": "m0u04-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-08",
+      "prompt": "Temukan karakter yang salah akhir nasal (-n vs -ng) pada frasa 'kesehatan tubuh'!",
+      "targetMeaningId": "Kesehatan tubuh sangat baik",
+      "segments": [
+        { "hanzi": "生", "pinyin": "shēng (-ng)" },
+        { "hanzi": "体", "pinyin": "tǐ" },
+        { "hanzi": "很好", "pinyin": "hěn hǎo" }
+      ],
+      "errorSegmentIndex": 0,
+      "correctionOptions": [
+        { "label": "Ganti ke 身 (shēn · -n depan = tubuh)", "hanziDisplay": "身", "pinyinDisplay": "shēn" },
+        { "label": "Ganti ke 冷 (lěng · dingin)", "hanziDisplay": "冷", "pinyinDisplay": "lěng" },
+        { "label": "Ganti ke 门 (mén · pintu)", "hanziDisplay": "门", "pinyinDisplay": "mén" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "身体很好。",
+      "correctedSentencePinyin": "shēntǐ hěn hǎo",
+      "mascotHint": "'Tubuh' menggunakan nasal depan -n (身), bukan -ng (生).",
+      "explanation": "Membedakan nasal depan (-n) dan belakang (-ng) penting agar 身 (tubuh) tidak tertukar dengan 生 (hidup).",
+      "vocabId": "m0u04-v08"
+    },
+    {
+      "id": "m0u04-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G0-08",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "prompt": "Susun kalimat Mandarin: 'Dia pergi belajar mengemudi'!",
+      "targetMeaningId": "Dia pergi belajar mengemudi",
+      "spokenText": "他去学车",
+      "spokenPinyin": "tā qù xué chē",
+      "wordBank": [
+        { "id": "t1", "hanzi": "学", "pinyin": "xué", "meaningId": "belajar" },
+        { "id": "t2", "hanzi": "车", "pinyin": "chē", "meaningId": "mobil/kendaraan" },
+        { "id": "t3", "hanzi": "他", "pinyin": "tā", "meaningId": "dia" },
+        { "id": "t4", "hanzi": "去", "pinyin": "qù", "meaningId": "pergi" }
+      ],
+      "correctOrder": ["他", "去", "学", "车"],
+      "mascotHint": "Urutan: Subjek + 去 (pergi) + 学 (belajar) + 车 (kendaraan).",
+      "explanation": "Menggabungkan spiral m0-u03 (去 qù) dan m0-u02 (他 tā) bersama kata baru 学 (xué) dan 车 (chē).",
+      "vocabId": "m0u04-v04"
+    }
+  ],
+  "videoImmersion": {
+    "title": "Jalan Hijau yang Dingin & Teh Hangat",
+    "settingLabel": "Gerbang Kampus Bambu",
+    "settingDescription": "Budi dan Bao Laoshi bertemu di depan pintu kampus yang sejuk sambil berlatih ü bulat dan nasal -n/-ng.",
+    "partnerName": "Budi",
+    "partnerRole": "Teman Belajar",
+    "durationSeconds": 30,
+    "dialogue": [
+      {
+        "id": "m0u04-d1",
+        "start": 0,
+        "end": 7,
+        "speaker": "A",
+        "speakerName": "Budi",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "你好！大门外人很多，很冷！",
+        "pinyin": "Nǐ hǎo! Dàmén wài rén hěn duō, hěn lěng!",
+        "meaningId": "Halo! Di luar gerbang utama orang banyak sekali, dan sangat dingin!",
+        "tokens": [
+          { "hanzi": "大门", "pinyin": "dàmén", "meaningId": "gerbang utama (-n)" },
+          { "hanzi": "人", "pinyin": "rén", "meaningId": "orang (-n)" },
+          { "hanzi": "冷", "pinyin": "lěng", "meaningId": "dingin (-ng)" }
+        ]
+      },
+      {
+        "id": "m0u04-d2",
+        "start": 7,
+        "end": 15,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "是啊，身体好最重要！喝绿茶吗？",
+        "pinyin": "Shì a, shēntǐ hǎo zuì zhòngyào! Hē lǜchá ma?",
+        "meaningId": "Iya, kesehatan tubuh paling penting! Mau minum teh hijau?",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "身体", "pinyin": "shēntǐ", "meaningId": "tubuh / kesehatan (-n)" },
+          { "hanzi": "绿茶", "pinyin": "lǜchá", "meaningId": "teh hijau (ü bulat)" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" }
+        ]
+      },
+      {
+        "id": "m0u04-d3",
+        "start": 15,
+        "end": 22,
+        "speaker": "A",
+        "speakerName": "Budi",
+        "speakerRole": "Teman Belajar",
+        "hanzi": "喝！那个女生也去学车吗？",
+        "pinyin": "Hē! Nàge nǚshēng yě qù xué chē ma?",
+        "meaningId": "Mau! Apakah siswi itu juga pergi belajar mengemudi?",
+        "tokens": [
+          { "hanzi": "女生", "pinyin": "nǚshēng", "meaningId": "siswi (ü + -eng)" },
+          { "hanzi": "学", "pinyin": "xué", "meaningId": "belajar (x+ü)" },
+          { "hanzi": "车", "pinyin": "chē", "meaningId": "kendaraan (e=ɤ)" }
+        ]
+      },
+      {
+        "id": "m0u04-d4",
+        "start": 22,
+        "end": 30,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "对！我们走大路去吧。",
+        "pinyin": "Duì! Wǒmen zǒu dàlù qù ba.",
+        "meaningId": "Benar! Yuk kita jalan lewat jalan besar ke sana.",
+        "mood": "teacher",
+        "tokens": [
+          { "hanzi": "大路", "pinyin": "dàlù", "meaningId": "jalan raya (u biasa)" },
+          { "hanzi": "去", "pinyin": "qù", "meaningId": "pergi (q+ü)" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "m0u04-cp1",
+        "pauseAtSeconds": 15,
+        "question": "Pasangan kata manakah yang sama-sama memuat vokal bulat ü?",
+        "options": [
+          "绿茶 (lǜchá) dan 女生 (nǚshēng) / 学 (xué)",
+          "大门 (dàmén) dan 人 (rén)",
+          "身体 (shēntǐ) dan 车 (chē)"
+        ],
+        "correctIndex": 0,
+        "explanation": "绿 (lǜ) dan 女 (nǚ) menuliskan titik dua ü, sedangkan 学 (xué) menyembunyikan titik dua setelah x."
+      },
+      {
+        "id": "m0u04-cp2",
+        "pauseAtSeconds": 22,
+        "question": "Apa perbedaan bunyi vokal pada 大路 (dàlù) dengan 绿茶 (lǜchá)?",
+        "options": [
+          "路 memakai u biasa (belakang), 绿 memakai ü bulat (lidah depan)",
+          "Keduanya diucapkan sama persis",
+          "路 memakai Nada 1 dan 绿 memakai Nada 2"
+        ],
+        "correctIndex": 0,
+        "explanation": "u pada 路 ditarik di belakang mulut, sedangkan ü pada 绿 diucapkan dengan lidah di posisi 'i' tapi bibir bulat."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-m0-u04",
+      "title": "Misi Roleplay: Bertemu di Gerbang Kampus & Memesan Teh Hijau",
+      "settingLabel": "Gerbang Kampus Bambu",
+      "userRole": "Pelajar baru",
+      "laoshiRole": "Bao Laoshi (Teman senior)",
+      "communicativeGoal": "Membedakan secara jelas pengucapan 绿茶 (lǜchá) vs 大路 (dàlù), menyebut 女生/学车, serta membedakan akhir -n (门/人/身) dan -ng (生/冷).",
+      "register": "neutral",
+      "targetVocabIds": ["m0u04-v01", "m0u04-v02", "m0u04-v03", "m0u04-v04", "m0u04-v05", "m0u04-v08", "m0u04-v10"],
+      "targetGrammarIds": ["G0-07", "G0-08"],
+      "starterPrompt": {
+        "hanzi": "你好！今天很冷，你喝绿茶吗？",
+        "pinyin": "Nǐ hǎo! Jīntiān hěn lěng, nǐ hē lǜchá ma?",
+        "meaningId": "Halo! Hari ini sangat dingin, apakah kamu minum teh hijau?"
+      },
+      "suggestedOpeners": [
+        "你好！我喝绿茶。",
+        "我去学车。",
+        "身体很好！"
+      ],
+      "canDoPassCriteria": [
+        "Mengucapkan 绿 (lǜ) dan 女 (nǚ) dengan vokal ü bulat depan tanpa tertukar u biasa (路 lù).",
+        "Membedakan nasal depan -n (人/门/身) dan nasal belakang -ng (生/冷) secara jelas.",
+        "Mengucapkan 车 (chē) dengan vokal e belakang (ɤ) dan aturan sandhi 很冷 → hén lěng."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

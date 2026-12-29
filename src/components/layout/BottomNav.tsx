@@ -24,7 +24,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({ activeTab, onChangeTab }) 
       aria-label="Navigasi utama"
       className="sticky bottom-0 z-30 bg-white/95 backdrop-blur-md border-t-2 border-cream-300 px-2 pt-1.5 pb-2"
     >
-      <div className="grid grid-cols-4 gap-1">
+      <div className="grid grid-cols-4 gap-1 max-w-xl mx-auto">
         {NAV_ITEMS.map(({ id, label, Icon }) => {
           const isActive = activeTab === id;
           return (

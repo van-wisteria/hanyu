@@ -1,0 +1,583 @@
+{
+  "checkpointId": "m0-cp-02",
+  "levelId": "M0",
+  "blockId": "m0-b02",
+  "hsk3Band": 0,
+  "cefrLevel": "Pre-A1",
+  "title": "Ujian Fondasi Pre-A1: Siap Masuk HSK 3.0 Level 1",
+  "isLevelFinalExam": true,
+  "sourceUnitIds": [
+    "m0-u01",
+    "m0-u02",
+    "m0-u03",
+    "m0-u04",
+    "m0-u05",
+    "m0-u06"
+  ],
+  "passAccuracyPercent": 75,
+  "exercises": [
+    {
+      "id": "m0cp02-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-01",
+      "prompt": "[m0-u01] Dengarkan audio! Apakah ini 妈 (ibu, Nada 1) atau 马 (kuda, Nada 3)?",
+      "spokenText": "马",
+      "spokenPinyin": "mǎ",
+      "contrastLabel": "Nada 1 vs Nada 3",
+      "pairOptions": [
+        { "hanzi": "妈", "pinyin": "mā", "meaningId": "ibu" },
+        { "hanzi": "马", "pinyin": "mǎ", "meaningId": "kuda" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Nada rendah yang turun dalam adalah ciri khas Nada 3.",
+      "explanation": "马 (mǎ) memakai Nada 3 rendah, berbeda dengan 妈 (mā) yang datar tinggi di Nada 1."
+    },
+    {
+      "id": "m0cp02-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-01",
+      "prompt": "[m0-u01] Kontras paling penting saat belanja! Mana yang kamu dengar: 买 (membeli) atau 卖 (menjual)?",
+      "spokenText": "买",
+      "spokenPinyin": "mǎi",
+      "contrastLabel": "Nada 3 vs Nada 4",
+      "pairOptions": [
+        { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli" },
+        { "hanzi": "卖", "pinyin": "mài", "meaningId": "menjual" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Dengarkan apakah nada jatuh tegas singkat (N4) atau rendah tertahan (N3).",
+      "explanation": "买 (mǎi, membeli) memakai Nada 3, sedangkan 卖 (mài, menjual) memakai Nada 4."
+    },
+    {
+      "id": "m0cp02-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "[m0-u02] Uji hembusan udara! Pilih suku kata b/p yang sesuai.",
+      "spokenText": "趴",
+      "spokenPinyin": "pā",
+      "contrastLabel": "b vs p (aspirasi)",
+      "pairOptions": [
+        { "hanzi": "八", "pinyin": "bā", "meaningId": "delapan" },
+        { "hanzi": "趴", "pinyin": "pā", "meaningId": "tengkurap" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Ada letupan angin kuat yang meniup tisu di depan mulut.",
+      "explanation": "趴 (pā) menggunakan konsonan p teraspirasi (berangin kuat), berbeda dari 八 (bā)."
+    },
+    {
+      "id": "m0cp02-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "[m0-u02] Kontras g vs k! Pilih karakter yang terdengar pada audio.",
+      "spokenText": "哥",
+      "spokenPinyin": "gē",
+      "contrastLabel": "g vs k (aspirasi)",
+      "pairOptions": [
+        { "hanzi": "哥", "pinyin": "gē", "meaningId": "kakak laki-laki" },
+        { "hanzi": "科", "pinyin": "kē", "meaningId": "jurusan / ilmu" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Jika bunyinya lembut tanpa semburan udara kuat, pilih konsonan g.",
+      "explanation": "哥 (gē) adalah non-aspirasi (tanpa letupan angin keras), sedangkan 科 (kē) teraspirasi kuat."
+    },
+    {
+      "id": "m0cp02-ex05",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-05",
+      "prompt": "[m0-u03] Uji retrofleks! Pilih kata yang diucapkan Bao Laoshi.",
+      "spokenText": "差",
+      "spokenPinyin": "chà",
+      "contrastLabel": "c vs ch",
+      "pairOptions": [
+        { "hanzi": "菜", "pinyin": "cài", "meaningId": "sayur / lauk" },
+        { "hanzi": "差", "pinyin": "chà", "meaningId": "kurang" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Lidah ditarik sedikit ke langit-langit atas pada ch.",
+      "explanation": "差 (chà) memakai konsonan retrofleks ch dan vokal a, kontras dengan 菜 (cài)."
+    },
+    {
+      "id": "m0cp02-ex06",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-06",
+      "prompt": "[m0-u03] Uji palatal j/q/x! Pilih kata yang terdengar di audio.",
+      "spokenText": "西",
+      "spokenPinyin": "xī",
+      "contrastLabel": "q vs x (palatal)",
+      "pairOptions": [
+        { "hanzi": "七", "pinyin": "qī", "meaningId": "tujuh" },
+        { "hanzi": "西", "pinyin": "xī", "meaningId": "barat" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Bunyi desis halus seperti 'sy' ringan menandakan konsonan x.",
+      "explanation": "西 (xī) menggunakan geseran halus x, berbeda dari 七 (qī) yang meletup berangin."
+    },
+    {
+      "id": "m0cp02-ex07",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u04",
+      "grammarId": "G0-07",
+      "prompt": "[m0-u04] Kontras u biasa vs vokal bulat ü! Mana yang terdengar?",
+      "spokenText": "绿",
+      "spokenPinyin": "lǜ",
+      "contrastLabel": "u vs ü",
+      "pairOptions": [
+        { "hanzi": "路", "pinyin": "lù", "meaningId": "jalan" },
+        { "hanzi": "绿", "pinyin": "lǜ", "meaningId": "hijau" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Untuk ü, posisikan lidah seperti 'i' sambil membulatkan bibir rapat.",
+      "explanation": "绿 (lǜ) memakai vokal bulat depan ü, berbeda tegas dengan 路 (lù) yang memakai u belakang."
+    },
+    {
+      "id": "m0cp02-ex08",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u04",
+      "grammarId": "G0-08",
+      "prompt": "[m0-u04] Kontras akhiran nasal -n vs -ng! Mana yang diucapkan?",
+      "spokenText": "身",
+      "spokenPinyin": "shēn",
+      "contrastLabel": "-n vs -ng",
+      "pairOptions": [
+        { "hanzi": "身", "pinyin": "shēn", "meaningId": "tubuh" },
+        { "hanzi": "生", "pinyin": "shēng", "meaningId": "hidup / tumbuh" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Ujung lidah menyentuh pangkal gigi atas di akhir bunyi -n.",
+      "explanation": "身 (shēn) diakhiri -n depan, kontras dengan 生 (shēng) yang berdengung di belakang."
+    },
+    {
+      "id": "m0cp02-ex09",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-09",
+      "prompt": "[m0-u05] Uji Tone Sandhi 不! Mana yang diucapkan: bù hǎo (N4) atau bú duì (N2)?",
+      "spokenText": "不对",
+      "spokenPinyin": "bú duì",
+      "contrastLabel": "bù vs bú",
+      "pairOptions": [
+        { "hanzi": "不好", "pinyin": "bù hǎo", "meaningId": "tidak baik" },
+        { "hanzi": "不对", "pinyin": "bú duì", "meaningId": "tidak benar" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Sebelum Nada 4 (duì), nada 不 wajib naik menjadi Nada 2.",
+      "explanation": "不对 dilafalkan bú duì (N2+N4) karena 对 ber-Nada 4."
+    },
+    {
+      "id": "m0cp02-ex10",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-10",
+      "prompt": "[m0-u05] Uji Tone Sandhi 一! Pilih frasa yang terdengar di audio.",
+      "spokenText": "一天",
+      "spokenPinyin": "yì tiān",
+      "contrastLabel": "yì (N4) vs yí (N2)",
+      "pairOptions": [
+        { "hanzi": "一天", "pinyin": "yì tiān", "meaningId": "satu hari" },
+        { "hanzi": "一个", "pinyin": "yí gè", "meaningId": "satu buah" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Turun tegas 'yì' terjadi tepat sebelum Nada 1 (tiān).",
+      "explanation": "一天 memakai yì (Nada 4) di depan Nada 1, berbeda dengan 一个 (yí gè) yang naik Nada 2."
+    },
+    {
+      "id": "m0cp02-ex11",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-10",
+      "prompt": "[Ujian Lisan] Tirukan kalimat rangkuman Modul 0 ini dengan transisi nada sealami mungkin!",
+      "targetHanzi": "你好！我今天不去买茶，明天一起去！",
+      "targetPinyin": "Ní hǎo! Wǒ jīntiān bú qù mǎi chá, míngtiān yìqǐ qù!",
+      "meaningId": "Halo! Hari ini saya tidak pergi beli teh, besok kita pergi bersama!",
+      "prosodyFocus": "Gabungkan ní hǎo (3+3), bú qù (sandhi 不), dan yìqǐ (sandhi 一) dalam satu napas alami.",
+      "stressTokens": ["你好", "不去", "一起去"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jeda pendek di koma sebelum bagian kedua.",
+      "explanation": "Kalimat kelulusan Pre-A1 ini menguji seluruh aturan sandhi, nada utama, dan artikulasi Modul 0 secara terpadu."
+    },
+    {
+      "id": "m0cp02-ex12",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "grammarId": "G0-12",
+      "prompt": "[Ujian Percakapan] Bao Laoshi menanyakan arti karakter baru yang punya radikal 艹. Pilih respons terbaik!",
+      "scenarioContext": "Ujian lisan akhir Modul 0 di studio Bao Laoshi.",
+      "register": "neutral",
+      "interlocutorName": "Bao Laoshi",
+      "interlocutorLine": {
+        "hanzi": "这个新字上面有艹，你觉得是什么？",
+        "pinyin": "Zhège xīn zì shàngmiàn yǒu 艹, nǐ juéde shì shénme?",
+        "meaningId": "Karakter baru ini di atasnya ada 艹, menurutmu tentang apa?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "有艹，可能跟茶或菜有关！",
+          "pinyin": "Yǒu 艹, kěnéng gēn chá huò cài yǒuguān!",
+          "meaningId": "Ada radikal rumput, kemungkinan terkait teh, sayur, atau tumbuhan!",
+          "appropriatenessNote": "Tepat sekali—memanfaatkan radikal semantik dari 24 radikal inti."
+        },
+        {
+          "hanzi": "不对，是下雨。",
+          "pinyin": "Bú duì, shì xiàyǔ.",
+          "meaningId": "Salah, itu hujan.",
+          "appropriatenessNote": "Kurang tepat—hujan memakai radikal 雨, bukan 艹."
+        },
+        {
+          "hanzi": "我去买车。",
+          "pinyin": "Wǒ qù mǎi chē.",
+          "meaningId": "Saya pergi membeli mobil.",
+          "appropriatenessNote": "Tidak menjawab pertanyaan Bao Laoshi."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Ingat contoh paling akrab dari radikal 艹: 茶 (teh) dan 菜 (sayur).",
+      "explanation": "Mengenali 艹 sebagai penunjuk tumbuhan membuktikan kesiapanmu membaca kosa kata HSK 3.0 Level 1."
+    },
+    {
+      "id": "m0cp02-ex13",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "grammarId": "G0-12",
+      "prompt": "[m0-u06] Karakter 钱 (uang) memiliki radikal penunjuk makna di sisi kiri. Apa radikalnya?",
+      "targetChar": "钱",
+      "pinyin": "qián",
+      "meaningId": "uang",
+      "options": [
+        { "radical": "钅", "label": "Jīnzìpáng", "cue": "Logam / uang (varian 金)" },
+        { "radical": "氵", "label": "Sāndiǎnshuǐ", "cue": "Air / cairan" },
+        { "radical": "艹", "label": "Cǎozìtóu", "cue": "Rumput / tumbuhan" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Uang zaman dahulu dibuat dari kepingan logam mulia!",
+      "explanation": "Radikal 钅 (bentuk samping dari 金, logam/emas) menandai kata terkait logam dan uang seperti 钱 dan 银."
+    },
+    {
+      "id": "m0cp02-ex14",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "grammarId": "G0-12",
+      "prompt": "[m0-u06] Karakter 问 (bertanya) memakai radikal pembingkai di luar. Apa radikalnya?",
+      "targetChar": "问",
+      "pinyin": "wèn",
+      "meaningId": "bertanya",
+      "options": [
+        { "radical": "门", "label": "Ménzìkuàng", "cue": "Pintu" },
+        { "radical": "宀", "label": "Bǎogàitóu", "cue": "Atap rumah" },
+        { "radical": "足", "label": "Zúzìpáng", "cue": "Kaki / jalan" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Bayangkan mulut (口) mengetuk pintu (门) untuk bertanya!",
+      "explanation": "问 terdiri dari radikal 门 (pintu) di luar dan komponen 口 (mulut) di dalamnya."
+    },
+    {
+      "id": "m0cp02-ex15",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-11",
+      "prompt": "[Ujian Tulis 1/5] Tuliskan karakter 女 (perempuan) dengan 3 goresan berurutan.",
+      "character": "女",
+      "pinyin": "nǚ",
+      "meaningId": "perempuan",
+      "radical": "女",
+      "phoneticComponent": "—",
+      "mnemonic": "Miring-tekuk dulu, lanjut miring kiri, lalu tutup garis mendatar terakhir.",
+      "strokes": 3,
+      "mascotHint": "Garis horizontal paling akhir memotong kedua goresan diagonal.",
+      "explanation": "女 (nǚ) adalah salah satu dari 24 radikal inti dan muncul di 妈, 好, serta 姐."
+    },
+    {
+      "id": "m0cp02-ex16",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u04",
+      "grammarId": "G0-11",
+      "prompt": "[Ujian Tulis 2/5] Tuliskan karakter 车 (kendaraan) dengan 4 goresan rapi.",
+      "character": "车",
+      "pinyin": "chē",
+      "meaningId": "kendaraan",
+      "radical": "车",
+      "phoneticComponent": "—",
+      "mnemonic": "Garis atas mendatar, siku kiri, garis tengah mendatar, lalu poros tegak penutup.",
+      "strokes": 4,
+      "mascotHint": "Tarik poros vertikal paling terakhir agar lurus seimbang.",
+      "explanation": "车 (chē) memiliki tepat 4 goresan dan merupakan radikal kendaraan dalam daftar 24 radikal inti."
+    },
+    {
+      "id": "m0cp02-ex17",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-11",
+      "prompt": "[Ujian Tulis 3/5] Tuliskan karakter 不 (tidak) dengan 4 goresan tepat.",
+      "character": "不",
+      "pinyin": "bù",
+      "meaningId": "tidak",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Atap mendatar, miring kiri, tegak tengah, titik kanan.",
+      "strokes": 4,
+      "mascotHint": "Selesaikan tiang tengah sebelum titik di kanan.",
+      "explanation": "不 (bù) adalah kata negasi utama yang wajib ditulis tepat 4 goresan."
+    },
+    {
+      "id": "m0cp02-ex18",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "grammarId": "G0-11",
+      "prompt": "[Ujian Tulis 4/5] Tuliskan karakter 小 (kecil) mematuhi aturan simetri (tengah dulu!).",
+      "character": "小",
+      "pinyin": "xiǎo",
+      "meaningId": "kecil",
+      "radical": "小",
+      "phoneticComponent": "—",
+      "mnemonic": "Poros tegak berkait dulu, baru titik kiri dan titik kanan.",
+      "strokes": 3,
+      "mascotHint": "Jangan lupa kait kecil di ujung bawah garis tengah.",
+      "explanation": "小 (xiǎo) mempraktikkan aturan ke-7: tengah dulu baru kedua sisi."
+    },
+    {
+      "id": "m0cp02-ex19",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "grammarId": "G0-11",
+      "prompt": "[Ujian Tulis 5/5] Ujian puncak tulis Pre-A1: tuliskan 国 (negara) — bingkai, isi 玉, tutup bawah!",
+      "character": "国",
+      "pinyin": "guó",
+      "meaningId": "negara",
+      "radical": "囗",
+      "phoneticComponent": "玉",
+      "mnemonic": "先外，后里，再封口 — tutup paling bawah paling akhir.",
+      "strokes": 8,
+      "mascotHint": "Isi 玉 seluruhnya selesai dulu baru tarik garis penutup paling bawah.",
+      "explanation": "国 (guó) menguji penguasaan aturan ke-6 (masuk dulu, baru tutup bawah) dalam tepat 8 goresan."
+    },
+    {
+      "id": "m0cp02-ex20",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-02",
+      "prompt": "[G0-02] Perbaiki penerapan tone sandhi 3+3 pada sapaan 你好!",
+      "targetMeaningId": "Halo!",
+      "segments": [
+        { "hanzi": "你", "pinyin": "nǐ (dilafalkan rendah)" },
+        { "hanzi": "好", "pinyin": "hǎo" }
+      ],
+      "errorSegmentIndex": 0,
+      "correctionOptions": [
+        { "label": "Lafalkan ní (Nada 2 naik)", "hanziDisplay": "你", "pinyinDisplay": "ní" },
+        { "label": "Lafalkan nì (Nada 4)", "hanziDisplay": "你", "pinyinDisplay": "nì" },
+        { "label": "Hapus 你", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "你好！",
+      "correctedSentencePinyin": "Ní hǎo!",
+      "mascotHint": "Dua Nada 3 berturut-turut selalu berubah menjadi 2 + 3 saat diucapkan.",
+      "explanation": "Sandhi 3+3 → 2+3 adalah aturan fonetik nomor satu di Mandarin percakapan."
+    },
+    {
+      "id": "m0cp02-ex21",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-09",
+      "prompt": "[G0-09] Temukan kesalahan pelafalan sandhi 不 sebelum 是!",
+      "targetMeaningId": "Dia bukan guru.",
+      "segments": [
+        { "hanzi": "他", "pinyin": "tā" },
+        { "hanzi": "不", "pinyin": "bù (tetap N4)" },
+        { "hanzi": "是老师", "pinyin": "shì lǎoshī" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Ubah menjadi bú (Nada 2)", "hanziDisplay": "不", "pinyinDisplay": "bú" },
+        { "label": "Ubah menjadi bǔ (Nada 3)", "hanziDisplay": "不", "pinyinDisplay": "bǔ" },
+        { "label": "Hapus 不", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "他不是老师。",
+      "correctedSentencePinyin": "Tā bú shì lǎoshī.",
+      "mascotHint": "是 (shì) adalah Nada 4 sehingga 不 wajib naik.",
+      "explanation": "不 di depan Nada 4 selalu dilafalkan bú (bú shì)."
+    },
+    {
+      "id": "m0cp02-ex22",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-10",
+      "prompt": "[G0-10] Temukan kesalahan pelafalan sandhi 一 pada frasa 'satu hari' (一天)!",
+      "targetMeaningId": "Saya belajar satu hari.",
+      "segments": [
+        { "hanzi": "我学", "pinyin": "wǒ xué" },
+        { "hanzi": "一", "pinyin": "yí (N2 salah)" },
+        { "hanzi": "天", "pinyin": "tiān" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Ubah menjadi yì (Nada 4)", "hanziDisplay": "一", "pinyinDisplay": "yì" },
+        { "label": "Ubah menjadi yī (Nada 1)", "hanziDisplay": "一", "pinyinDisplay": "yī" },
+        { "label": "Hapus 一", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "我学一天。",
+      "correctedSentencePinyin": "Wǒ xué yì tiān.",
+      "mascotHint": "Hanya di depan Nada 4 一 menjadi yí; di depan Nada 1/2/3 ia menjadi yì.",
+      "explanation": "Karena 天 (tiān) Nada 1, angka 一 turun tegas menjadi yì tiān."
+    },
+    {
+      "id": "m0cp02-ex23",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "grammarId": "G0-12",
+      "prompt": "[G0-12] Temukan keterangan pasangan radikal yang KELIRU!",
+      "targetMeaningId": "Makna tepat 3 radikal inti",
+      "segments": [
+        { "hanzi": "口 = mulut", "pinyin": "kǒu" },
+        { "hanzi": "目 = kaki", "pinyin": "salah!" },
+        { "hanzi": "火 = api", "pinyin": "huǒ" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "目 = mata (lihat 看 / tidur 睡)", "hanziDisplay": "目 = mata", "pinyinDisplay": "mù" },
+        { "label": "目 = air (cuci 洗)", "hanziDisplay": "目 = air", "pinyinDisplay": "shuǐ" },
+        { "label": "Hapus 目", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "目 = mata (mù)",
+      "correctedSentencePinyin": "kàn / shuì",
+      "mascotHint": "Radikal kaki adalah 足, sedangkan 目 berbentuk seperti bola mata tegak.",
+      "explanation": "目 (mù) berarti mata (seperti 看 dan 睡), sedangkan kaki adalah radikal 足 (zú)."
+    },
+    {
+      "id": "m0cp02-ex24",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G0-09",
+      "prompt": "[Ujian Akhir] Susun kalimat Mandarin yang alami: 'Kita hari ini tidak pergi membeli satu buah.'",
+      "targetMeaningId": "Kita hari ini tidak pergi membeli satu buah.",
+      "spokenText": "我们今天不去买一个。",
+      "spokenPinyin": "Wǒmen jīntiān bú qù mǎi yí gè.",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "我们", "pinyin": "wǒmen", "meaningId": "kita" },
+        { "id": "wb-2", "hanzi": "今天", "pinyin": "jīntiān", "meaningId": "hari ini" },
+        { "id": "wb-3", "hanzi": "不去", "pinyin": "bú qù", "meaningId": "tidak pergi" },
+        { "id": "wb-4", "hanzi": "买一个", "pinyin": "mǎi yí gè", "meaningId": "membeli satu buah" }
+      ],
+      "correctOrder": ["我们", "今天", "不去", "买一个"],
+      "mascotHint": "Subjek (我们) → Waktu (今天) → Predikat negatif (不去) → Objek (买一个).",
+      "explanation": "Kalimat penutup Pre-A1 ini merangkum pola waktu SVO sekaligus sandhi 不 (bú qù) dan 一 (yí gè)!"
+    }
+  ],
+  "roleplayMission": {
+    "scenarioId": "rp-m0-cp-02",
+    "title": "Misi Kelulusan Pre-A1: Siap Masuk HSK 3.0 Level 1",
+    "settingLabel": "Gerbang Akademi Hanyu · Bao Laoshi",
+    "userRole": "Calon lulusan Modul 0 (Pre-A1)",
+    "laoshiRole": "Bao Laoshi (Penguji Utama Modul 0)",
+    "communicativeGoal": "Lakukan percakapan penutup singkat minimal 4 giliran: sapa dengan sandhi 你好, buat satu kalimat memakai sandhi 不 atau 一, bedakan satu pasangan bunyi rawan (b/p, s/sh, atau -n/-ng), dan jelaskan 1–2 radikal inti Hanzi.",
+    "register": "neutral",
+    "targetVocabIds": [
+      "m0u01-v01",
+      "m0u02-v01",
+      "m0u03-v01",
+      "m0u03-v02",
+      "m0u04-v01",
+      "m0u05-v03",
+      "m0u05-v08",
+      "m0u06-v04"
+    ],
+    "targetGrammarIds": ["G0-01", "G0-02", "G0-03", "G0-05", "G0-08", "G0-09", "G0-10", "G0-11", "G0-12"],
+    "starterPrompt": {
+      "hanzi": "你好！恭喜你完成第零模块！我们一起去买茶，好吗？然后请告诉我“国”字怎么写！",
+      "pinyin": "Ní hǎo! Gōngxǐ nǐ wánchéng dì líng mókuài! Wǒmen yìqǐ qù mǎi chá, hǎo ma? Ránhòu qǐng gàosu wǒ “guó” zì zěnme xiě!",
+      "meaningId": "Halo! Selamat kamu menyelesaikan Modul 0! Kita pergi beli teh bersama yuk, mau? Lalu tolong beri tahu saya bagaimana urutan menulis karakter 国!"
+    },
+    "suggestedOpeners": [
+      "你好！今天我不去，明天一起去。",
+      "“国”要先外，后里，再封口。",
+      "水(氵)跟饮料有关，艹跟茶和菜有关。"
+    ],
+    "canDoPassCriteria": [
+      "Melafalkan 你好 dengan sandhi ní hǎo dan nada netral kata keluarga dengan natural.",
+      "Menerapkan minimal satu sandhi 不 (bú) dan satu sandhi 一 (yí/yì) secara akurat.",
+      "Membedakan pasangan konsonan/vokal rawan (b/p, d/t, z/zh/j, u/ü, -n/-ng) tanpa tertukar.",
+      "Menjelaskan urutan tulis 国 (先外，后里，再封口) dan fungsi minimal 2 radikal dari 24 radikal inti.",
+      "Menyelesaikan minimal 4 giliran percakapan dengan lancar bersama Bao Laoshi."
+    ],
+    "targetTurns": 4
+  }
+}

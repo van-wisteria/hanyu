@@ -1,0 +1,1382 @@
+{
+  "unitId": "hsk3-l1-u01",
+  "unitCode": "HSK 3.0 L1 · Unit 1",
+  "level": "A1 · HSK 3.0 Level 1",
+  "cefrLevel": "A1",
+  "hsk3Band": 1,
+  "blockId": "hsk3-l1-b01",
+  "title": "Sapaan & Kalimat Identitas 是",
+  "subtitle": "Menyapa sopan dan mengenalkan nama/profesi dengan 是 serta 吗",
+  "recommendedMood": "happy",
+  "estimatedMinutes": 20,
+  "baseXpReward": 60,
+  "canDoObjectives": [
+    "Memperkenalkan diri dan mengajukan pertanyaan ya/tidak dengan 吗.",
+    "Mengintegrasikan kosakata unit ini dalam dialog nyata setara CEFR A1."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G1-01",
+    "G1-02",
+    "G1-03"
+  ],
+  "syllablesIntroduced": [
+    "ni",
+    "hao",
+    "nin",
+    "wo",
+    "ta",
+    "shi",
+    "ma",
+    "ne",
+    "jiao",
+    "ming",
+    "zi",
+    "lao",
+    "xie",
+    "qing"
+  ],
+  "spiralReviewRatio": 0.22,
+  "spiralSourceUnitIds": [
+    "m0-u06",
+    "m0-u04"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Sapaan, Pronomina Dasar & Partikel Tanya (13 kata)",
+    "Sesi 2 · Kosakata B: Identitas, Perkenalan & Ungkapan Sopan (12 kata)",
+    "Sesi 3 · Teacher Talk: Formula 是, 吗 & 呢 Tanpa Jebakan Terjemahan",
+    "Sesi 4 · Latihan Terpadu: 18 Soal (50/30/20 + 4 Soal Spiral Modul 0)",
+    "Sesi 5 · Dialog Immersion & Roleplay Perkenalan Pertama"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Sapaan, Pronomina & Partikel Tanya",
+      "estimatedMinutes": 4,
+      "vocabIds": [
+        "hsk3l1u01-v01", "hsk3l1u01-v02", "hsk3l1u01-v03", "hsk3l1u01-v04", "hsk3l1u01-v05",
+        "hsk3l1u01-v06", "hsk3l1u01-v07", "hsk3l1u01-v08", "hsk3l1u01-v09", "hsk3l1u01-v10",
+        "hsk3l1u01-v11", "hsk3l1u01-v12", "hsk3l1u01-v13"
+      ]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Identitas, Perkenalan & Ungkapan Sopan",
+      "estimatedMinutes": 4,
+      "vocabIds": [
+        "hsk3l1u01-v14", "hsk3l1u01-v15", "hsk3l1u01-v16", "hsk3l1u01-v17", "hsk3l1u01-v18",
+        "hsk3l1u01-v19", "hsk3l1u01-v20", "hsk3l1u01-v21", "hsk3l1u01-v22", "hsk3l1u01-v23",
+        "hsk3l1u01-v24", "hsk3l1u01-v25"
+      ]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: Kalimat 是, Tanya 吗 & Balik 呢",
+      "estimatedMinutes": 4,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 18 Soal (50/30/20 + Spiral M0)",
+      "estimatedMinutes": 5,
+      "exerciseIds": [
+        "hsk3l1u01-ex01", "hsk3l1u01-ex02", "hsk3l1u01-ex03", "hsk3l1u01-ex04",
+        "hsk3l1u01-ex05", "hsk3l1u01-ex06", "hsk3l1u01-ex07", "hsk3l1u01-ex08",
+        "hsk3l1u01-ex09", "hsk3l1u01-ex10", "hsk3l1u01-ex11", "hsk3l1u01-ex12",
+        "hsk3l1u01-ex13", "hsk3l1u01-ex14", "hsk3l1u01-ex15", "hsk3l1u01-ex16",
+        "hsk3l1u01-ex17", "hsk3l1u01-ex18"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Immersion & Roleplay Perkenalan Pertama",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "hsk3l1u01-v01",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3",
+      "meaningId": "kamu / Anda (akrab)",
+      "radical": "亻",
+      "phoneticComponent": "尔",
+      "mnemonic": "Radikal orang berdiri (亻) di sebelah kiri menunjuk langsung ke teman di depanmu: 'kamu'.",
+      "strokes": 7,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v01.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+        { "hanzi": "你呢", "pinyin": "nǐ ne", "meaningId": "kalau kamu?" }
+      ],
+      "exampleSentence": {
+        "hanzi": "你好！你呢？",
+        "pinyin": "Nǐ hǎo! Nǐ ne?",
+        "meaningId": "Halo! Kalau kamu?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v01-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v02",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3",
+      "meaningId": "baik / bagus",
+      "radical": "女",
+      "phoneticComponent": "—",
+      "mnemonic": "Gabungan 女 (ibu) dan 子 (anak): pemandangan ibu bersama anak adalah lambang 'baik'.",
+      "strokes": 6,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v02.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat baik" },
+        { "hanzi": "好吗", "pinyin": "hǎo ma", "meaningId": "apa kabar / baik-baik saja?" }
+      ],
+      "commonMistakeNoteId": "Jangan selipkan 是 sebelum 好 (salah: 我是很好). Cukup ucapkan 我很好.",
+      "exampleSentence": {
+        "hanzi": "我很好。",
+        "pinyin": "Wǒ hěn hǎo.",
+        "meaningId": "Saya baik-baik saja.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v02-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v03",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3",
+      "meaningId": "saya / aku",
+      "radical": "戈",
+      "phoneticComponent": "—",
+      "mnemonic": "Bayangkan tangan memegang tombak (戈) untuk menjaga diri sendiri: 'saya'.",
+      "strokes": 7,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v03.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "我是", "pinyin": "wǒ shì", "meaningId": "saya adalah" },
+        { "hanzi": "我叫", "pinyin": "wǒ jiào", "meaningId": "nama saya" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我是学生。",
+        "pinyin": "Wǒ shì xuéshēng.",
+        "meaningId": "Saya adalah mahasiswa.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v03-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v04",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4",
+      "meaningId": "adalah / ialah",
+      "radical": "日",
+      "phoneticComponent": "—",
+      "mnemonic": "Matahari (日) tegak di atas garis lurus: menegaskan kebenaran identitas ('memang benar / adalah').",
+      "strokes": 9,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v04.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "是老师", "pinyin": "shì lǎoshī", "meaningId": "adalah guru" },
+        { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" }
+      ],
+      "commonMistakeNoteId": "Gunakan 是 hanya sebelum kata benda/identitas (G1-01), jangan sebelum kata sifat.",
+      "exampleSentence": {
+        "hanzi": "她是老师。",
+        "pinyin": "Tā shì lǎoshī.",
+        "meaningId": "Dia adalah guru.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v04-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v05",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "toneNumbers": [0],
+      "toneLabel": "Nada Netral",
+      "meaningId": "apakah (partikel tanya ya/tidak)",
+      "radical": "口",
+      "phoneticComponent": "马",
+      "mnemonic": "Mulut (口) + bunyi kuda (马, mǎ): mulut mengucap bunyi ringan 'ma' di ujung kalimat tanya.",
+      "strokes": 6,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v05.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "part",
+      "collocations": [
+        { "hanzi": "好吗", "pinyin": "hǎo ma", "meaningId": "baik tidak?" },
+        { "hanzi": "是吗", "pinyin": "shì ma", "meaningId": "benarkah?" }
+      ],
+      "commonMistakeNoteId": "Tempel 吗 di akhir kalimat pernyataan tanpa membalik urutan kata (G1-02).",
+      "exampleSentence": {
+        "hanzi": "你是老师吗？",
+        "pinyin": "Nǐ shì lǎoshī ma?",
+        "meaningId": "Apakah kamu seorang guru?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v05-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v06",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "toneNumbers": [3, 3],
+      "toneLabel": "Sandhi 3+3 → N2+N3",
+      "meaningId": "halo",
+      "radical": "亻",
+      "phoneticComponent": "—",
+      "mnemonic": "Gabungan 你 dan 好. Saat diucapkan, nada 3 pertama otomatis naik: ní hǎo.",
+      "strokes": 13,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v06.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "老师你好", "pinyin": "lǎoshī nǐ hǎo", "meaningId": "halo guru" },
+        { "hanzi": "你好吗", "pinyin": "nǐ hǎo ma", "meaningId": "apa kabarmu?" }
+      ],
+      "exampleSentence": {
+        "hanzi": "你好！很高兴认识你。",
+        "pinyin": "Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+        "meaningId": "Halo! Senang berkenalan denganmu.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v06-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v07",
+      "hanzi": "您",
+      "pinyin": "nín",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2",
+      "meaningId": "Anda (bentuk hormat)",
+      "radical": "心",
+      "phoneticComponent": "你",
+      "mnemonic": "你 (kamu) diletakkan di atas 心 (hati): menempatkan lawan bicara di hati sebagai tanda hormat.",
+      "strokes": 11,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v07.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "formal",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "您好", "pinyin": "nín hǎo", "meaningId": "halo (sopan)" },
+        { "hanzi": "谢谢您", "pinyin": "xièxie nín", "meaningId": "terima kasih Anda (hormat)" }
+      ],
+      "exampleSentence": {
+        "hanzi": "老师，您好！",
+        "pinyin": "Lǎoshī, nín hǎo!",
+        "meaningId": "Guru, halo (hormat)!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v07-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v08",
+      "hanzi": "您好",
+      "pinyin": "nín hǎo",
+      "toneNumbers": [2, 3],
+      "toneLabel": "Nada 2 + Nada 3",
+      "meaningId": "halo (kepada guru/orang lebih tua)",
+      "radical": "心",
+      "phoneticComponent": "—",
+      "mnemonic": "Versi sopan dari 你好; gunakan kepada dosen, atasan, klien, atau orang yang baru dikenal.",
+      "strokes": 17,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v08.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "formal",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "您好，请问", "pinyin": "nín hǎo, qǐngwèn", "meaningId": "halo, permisi tanya" }
+      ],
+      "exampleSentence": {
+        "hanzi": "您好！请问您是老师吗？",
+        "pinyin": "Nín hǎo! Qǐngwèn nín shì lǎoshī ma?",
+        "meaningId": "Halo! Permisi, apakah Anda guru?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v08-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v09",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1",
+      "meaningId": "dia (laki-laki)",
+      "radical": "亻",
+      "phoneticComponent": "也",
+      "mnemonic": "Radikal orang (亻) + 也: merujuk orang ketiga laki-laki atau umum.",
+      "strokes": 5,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v09.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "他是", "pinyin": "tā shì", "meaningId": "dia adalah" },
+        { "hanzi": "他叫", "pinyin": "tā jiào", "meaningId": "dia bernama" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他是学生，他叫安迪。",
+        "pinyin": "Tā shì xuéshēng, tā jiào Āndí.",
+        "meaningId": "Dia mahasiswa, namanya Andi.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v09-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v10",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1",
+      "meaningId": "dia (perempuan)",
+      "radical": "女",
+      "phoneticComponent": "也",
+      "mnemonic": "Bunyi persis sama dengan 他 (tā), tetapi radikal kiri 女 (perempuan) membedakannya saat ditulis.",
+      "strokes": 6,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v10.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "pron",
+      "collocations": [
+        { "hanzi": "她叫", "pinyin": "tā jiào", "meaningId": "dia (pr) bernama" },
+        { "hanzi": "她很好", "pinyin": "tā hěn hǎo", "meaningId": "dia (pr) baik-baik saja" }
+      ],
+      "exampleSentence": {
+        "hanzi": "她是老师，她很好。",
+        "pinyin": "Tā shì lǎoshī, tā hěn hǎo.",
+        "meaningId": "Dia (pr) adalah guru, dia baik-baik saja.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v10-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v11",
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "toneNumbers": [0],
+      "toneLabel": "Nada Netral",
+      "meaningId": "bagaimana dengan ...? (tanya balik)",
+      "radical": "口",
+      "phoneticComponent": "尼",
+      "mnemonic": "Mulut (口) melempar balik pertanyaan singkat: 'kalau kamu?'.",
+      "strokes": 8,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v11.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "part",
+      "collocations": [
+        { "hanzi": "你呢", "pinyin": "nǐ ne", "meaningId": "kalau kamu?" },
+        { "hanzi": "他呢", "pinyin": "tā ne", "meaningId": "kalau dia?" }
+      ],
+      "commonMistakeNoteId": "Hindari menambahkan 吗 setelah 呢 (G1-03). Salah: 你呢吗？ Benar: 你呢？",
+      "exampleSentence": {
+        "hanzi": "我是学生，你呢？",
+        "pinyin": "Wǒ shì xuéshēng, nǐ ne?",
+        "meaningId": "Saya mahasiswa, kalau kamu?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v11-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v12",
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4",
+      "meaningId": "bernama / dipanggil",
+      "radical": "口",
+      "phoneticComponent": "丩",
+      "mnemonic": "Mulut (口) memanggil nama seseorang dengan jelas: 'jiào!'.",
+      "strokes": 5,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v12.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "我叫", "pinyin": "wǒ jiào", "meaningId": "nama saya" },
+        { "hanzi": "他叫", "pinyin": "tā jiào", "meaningId": "namanya" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我叫林娜。",
+        "pinyin": "Wǒ jiào Línnà.",
+        "meaningId": "Nama saya Linna.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v12-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v13",
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "toneNumbers": [2, 0],
+      "toneLabel": "Nada 2 + Nada Netral",
+      "meaningId": "nama",
+      "radical": "夕",
+      "phoneticComponent": "—",
+      "mnemonic": "名 (sebutan saat senja) + 字 (aksara tulisan): 'nama' lengkap seseorang.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v13.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "好名字", "pinyin": "hǎo míngzi", "meaningId": "nama yang bagus" }
+      ],
+      "exampleSentence": {
+        "hanzi": "好名字！我叫安妮。",
+        "pinyin": "Hǎo míngzi! Wǒ jiào Ānnī.",
+        "meaningId": "Nama yang bagus! Saya Annie.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v13-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v14",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "toneNumbers": [3, 1],
+      "toneLabel": "Nada 3 + Nada 1",
+      "meaningId": "guru / dosen",
+      "radical": "耂",
+      "phoneticComponent": "—",
+      "mnemonic": "老 (berpengalaman) + 师 (pengajar): sosok yang dihormati sebagai guru.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v14.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "是老师", "pinyin": "shì lǎoshī", "meaningId": "adalah guru" },
+        { "hanzi": "谢谢老师", "pinyin": "xièxie lǎoshī", "meaningId": "terima kasih guru" }
+      ],
+      "exampleSentence": {
+        "hanzi": "您好！您是老师吗？",
+        "pinyin": "Nín hǎo! Nín shì lǎoshī ma?",
+        "meaningId": "Halo! Apakah Anda guru?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v14-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v15",
+      "hanzi": "学生",
+      "pinyin": "xuéshēng",
+      "toneNumbers": [2, 0],
+      "toneLabel": "Nada 2 + Nada Netral",
+      "meaningId": "pelajar / mahasiswa",
+      "radical": "子",
+      "phoneticComponent": "—",
+      "mnemonic": "学 (belajar) + 生 (insan): orang yang aktif belajar.",
+      "strokes": 13,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v15.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "好学生", "pinyin": "hǎo xuéshēng", "meaningId": "murid teladan" },
+        { "hanzi": "是学生", "pinyin": "shì xuéshēng", "meaningId": "adalah pelajar" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我不是老师，我是学生。",
+        "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuéshēng.",
+        "meaningId": "Saya bukan guru, saya pelajar.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v15-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v16",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "toneNumbers": [2, 0],
+      "toneLabel": "Nada 2 + Nada Netral",
+      "meaningId": "teman / sahabat",
+      "radical": "月",
+      "phoneticComponent": "—",
+      "mnemonic": "Dua bulan berdampingan (朋) dan dua tangan berpegangan (友): 'teman'.",
+      "strokes": 12,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v16.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "好朋友", "pinyin": "hǎo péngyou", "meaningId": "teman baik" },
+        { "hanzi": "是朋友", "pinyin": "shì péngyou", "meaningId": "adalah teman" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他是我好朋友。",
+        "pinyin": "Tā shì wǒ hǎo péngyou.",
+        "meaningId": "Dia adalah teman baik saya.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v16-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v17",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2",
+      "meaningId": "orang / manusia",
+      "radical": "人",
+      "phoneticComponent": "—",
+      "mnemonic": "Dua garis saling menopang seperti sepasang kaki manusia yang berjalan.",
+      "strokes": 2,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v17.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "好人", "pinyin": "hǎo rén", "meaningId": "orang baik" }
+      ],
+      "exampleSentence": {
+        "hanzi": "老师是好人。",
+        "pinyin": "Lǎoshī shì hǎo rén.",
+        "meaningId": "Guru adalah orang yang baik.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v17-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v18",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3",
+      "meaningId": "sangat (juga penyeimbang kata sifat)",
+      "radical": "彳",
+      "phoneticComponent": "艮",
+      "mnemonic": "Sebelum kata sifat seperti 好 atau 高兴, orang Mandarin lazim menaruh 很 sebagai penghubung alami.",
+      "strokes": 9,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v18.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "adv",
+      "collocations": [
+        { "hanzi": "很好", "pinyin": "hěn hǎo", "meaningId": "sangat baik" },
+        { "hanzi": "很高兴", "pinyin": "hěn gāoxìng", "meaningId": "sangat senang" }
+      ],
+      "exampleSentence": {
+        "hanzi": "他很好。",
+        "pinyin": "Tā hěn hǎo.",
+        "meaningId": "Dia baik-baik saja.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v18-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v19",
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "toneNumbers": [1, 4],
+      "toneLabel": "Nada 1 + Nada 4",
+      "meaningId": "senang / gembira",
+      "radical": "高",
+      "phoneticComponent": "—",
+      "mnemonic": "Semangat menjulang tinggi (高) penuh gairah (兴): 'senang'.",
+      "strokes": 16,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v19.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "adj",
+      "collocations": [
+        { "hanzi": "很高兴", "pinyin": "hěn gāoxìng", "meaningId": "sangat senang" }
+      ],
+      "exampleSentence": {
+        "hanzi": "我很高兴！",
+        "pinyin": "Wǒ hěn gāoxìng!",
+        "meaningId": "Saya sangat senang!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v19-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v20",
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "toneNumbers": [4, 0],
+      "toneLabel": "Nada 4 + Nada Netral",
+      "meaningId": "kenal / berkenalan",
+      "radical": "讠",
+      "phoneticComponent": "—",
+      "mnemonic": "Kedua huruf memakai radikal bicara (讠): saling menyapa dan bertukar kata untuk 'berkenalan'.",
+      "strokes": 11,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v20.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "认识你", "pinyin": "rènshi nǐ", "meaningId": "berkenalan denganmu" },
+        { "hanzi": "很高兴认识你", "pinyin": "hěn gāoxìng rènshi nǐ", "meaningId": "senang berkenalan denganmu" }
+      ],
+      "exampleSentence": {
+        "hanzi": "很高兴认识你！",
+        "pinyin": "Hěn gāoxìng rènshi nǐ!",
+        "meaningId": "Senang berkenalan denganmu!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v20-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v21",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "toneNumbers": [4, 0],
+      "toneLabel": "Nada 4 + Nada Netral",
+      "meaningId": "terima kasih",
+      "radical": "讠",
+      "phoneticComponent": "射",
+      "mnemonic": "Suku kata kedua dibaca pendek dan ringan (xièxie).",
+      "strokes": 24,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v21.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "谢谢你", "pinyin": "xièxie nǐ", "meaningId": "terima kasih padamu" },
+        { "hanzi": "谢谢老师", "pinyin": "xièxie lǎoshī", "meaningId": "terima kasih guru" }
+      ],
+      "exampleSentence": {
+        "hanzi": "谢谢你！",
+        "pinyin": "Xièxie nǐ!",
+        "meaningId": "Terima kasih!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v21-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v22",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "toneNumbers": [4, 4],
+      "toneLabel": "Nada 4 + Nada 4",
+      "meaningId": "sampai jumpa",
+      "radical": "见",
+      "phoneticComponent": "—",
+      "mnemonic": "再 (lagi) + 见 (bertemu): harapan untuk bertemu lagi nanti.",
+      "strokes": 10,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v22.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "老师再见", "pinyin": "lǎoshī zàijiàn", "meaningId": "sampai jumpa guru" }
+      ],
+      "exampleSentence": {
+        "hanzi": "谢谢老师，再见！",
+        "pinyin": "Xièxie lǎoshī, zàijiàn!",
+        "meaningId": "Terima kasih guru, sampai jumpa!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v22-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v23",
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "toneNumbers": [3, 4],
+      "toneLabel": "Nada 3 + Nada 4",
+      "meaningId": "permisi, boleh tanya",
+      "radical": "讠",
+      "phoneticComponent": "—",
+      "mnemonic": "请 (mohon/silakan) + 问 (bertanya): pembuka sopan sebelum mengajukan pertanyaan.",
+      "strokes": 16,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v23.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "formal",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "请问，你是", "pinyin": "qǐngwèn, nǐ shì", "meaningId": "permisi, apakah kamu..." }
+      ],
+      "exampleSentence": {
+        "hanzi": "请问，您是老师吗？",
+        "pinyin": "Qǐngwèn, nín shì lǎoshī ma?",
+        "meaningId": "Permisi, apakah Anda seorang guru?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v23-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v24",
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "toneNumbers": [4, 0, 3],
+      "toneLabel": "Nada 4 + Netral + Nada 3",
+      "meaningId": "maaf (permintaan maaf tulus)",
+      "radical": "寸",
+      "phoneticComponent": "—",
+      "mnemonic": "Suku kata tengah 不 dilemahkan menjadi nada netral: duìbuqǐ.",
+      "strokes": 19,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v24.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "对不起，老师", "pinyin": "duìbuqǐ, lǎoshī", "meaningId": "maaf, guru" }
+      ],
+      "exampleSentence": {
+        "hanzi": "对不起！我不是学生。",
+        "pinyin": "Duìbuqǐ! Wǒ bú shì xuéshēng.",
+        "meaningId": "Maaf! Saya bukan pelajar.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v24-ex.mp3"
+      }
+    },
+    {
+      "id": "hsk3l1u01-v25",
+      "hanzi": "没关系",
+      "pinyin": "méi guānxi",
+      "toneNumbers": [2, 1, 0],
+      "toneLabel": "Nada 2 + Nada 1 + Netral",
+      "meaningId": "tidak apa-apa",
+      "radical": "氵",
+      "phoneticComponent": "—",
+      "mnemonic": "Jawaban pasangan alami setiap kali seseorang mengatakan 对不起.",
+      "strokes": 20,
+      "audioUrl": "/assets/audio/hsk3-l1-u01/v25.mp3",
+      "hsk3Band": 1,
+      "hanziTrack": "read_only",
+      "register": "spoken",
+      "pos": "expr",
+      "collocations": [
+        { "hanzi": "没关系！", "pinyin": "méi guānxi!", "meaningId": "tidak masalah!" }
+      ],
+      "exampleSentence": {
+        "hanzi": "没关系，很高兴认识你！",
+        "pinyin": "Méi guānxi, hěn gāoxìng rènshi nǐ!",
+        "meaningId": "Tidak apa-apa, senang berkenalan denganmu!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/v25-ex.mp3"
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Kalimat Identitas 是 & Dua Partikel Tanya Ajaib",
+    "episodeLabel": "HSK 3.0 L1 · Episode 1 (G1-01 · G1-02 · G1-03)",
+    "podcastAudioUrl": "/assets/audio/hsk3-l1-u01/podcast.mp3",
+    "durationSeconds": 95,
+    "podcastScript": "Selamat datang di HSK 3.0 Level 1! Setelah menuntaskan fondasi Modul 0, sekarang kita merangkai kalimat percakapan nyata pertama. Ada tiga formula emas hari ini. Pertama, G1-01: kata 是 dipakai khusus untuk identitas atau profesi, seperti 我是学生 (saya mahasiswa) atau 她是老师 (dia guru). Jebakan nomor satu bagi penutur Indonesia adalah menaruh 是 sebelum kata sifat seperti '我是很好' — ini salah! Untuk kata sifat, cukup gunakan 很: 我很好. Kedua, G1-02: membuat pertanyaan ya atau tidak di Mandarin jauh lebih simpel daripada bahasa Inggris. Kamu tidak perlu membalik kata kerja; cukup tempel partikel ringan 吗 di ujung kalimat pernyataan. Contoh: 你是老师吗？ Ketiga, G1-03: saat ingin bertanya balik 'kalau kamu?' atau 'kalau dia?', cukup pakai Topik + 呢？ seperti 你呢？ Jangan pernah menumpuk 呢 dan 吗 sekaligus!",
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "HSK 3.0 Level 1 · Blok 1",
+        "headline": "Tiga Kunci Memperkenalkan Diri",
+        "subheadline": "Kuasai 是 untuk identitas, 吗 untuk tanya ya/tidak, dan 呢 untuk memantulkan pertanyaan."
+      },
+      {
+        "type": "formula_box",
+        "label": "G1-01 · Kalimat Identitas",
+        "formula": "Subjek + 是 + Kata Benda (Identitas / Profesi)",
+        "explanation": "Gunakan 是 hanya untuk menghubungkan subjek dengan kata benda. Untuk kata sifat (seperti 好 atau 高兴), ganti dengan 很 tanpa 是.",
+        "examples": [
+          { "hanzi": "我是学生。", "pinyin": "Wǒ shì xuéshēng.", "meaningId": "Saya adalah pelajar." },
+          { "hanzi": "她不是老师。", "pinyin": "Tā bú shì lǎoshī.", "meaningId": "Dia bukan guru." }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "G1-02 & G1-03 · Tanya Ya/Tidak & Tanya Balik",
+        "formula": "Pernyataan + 吗？   |   Topik + 呢？",
+        "explanation": "Tidak perlu membalik urutan kata. Tambahkan 吗 di ujung pernyataan untuk tanya ya/tidak, atau pakai 呢 untuk menyingkat pertanyaan balik.",
+        "examples": [
+          { "hanzi": "你是老师吗？", "pinyin": "Nǐ shì lǎoshī ma?", "meaningId": "Apakah kamu seorang guru?" },
+          { "hanzi": "我很好，你呢？", "pinyin": "Wǒ hěn hǎo, nǐ ne?", "meaningId": "Saya baik-baik saja, kalau kamu?" }
+        ]
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Koridor kampus saat hari orientasi",
+        "lines": [
+          { "speaker": "A", "speakerName": "Andi", "hanzi": "您好！请问您是老师吗？", "pinyin": "Nín hǎo! Qǐngwèn nín shì lǎoshī ma?", "meaningId": "Halo! Permisi, apakah Anda guru?" },
+          { "speaker": "B", "speakerName": "Lina", "hanzi": "我不是老师，我是学生。你呢？", "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuéshēng. Nǐ ne?", "meaningId": "Saya bukan guru, saya pelajar. Kalau kamu?" },
+          { "speaker": "A", "speakerName": "Andi", "hanzi": "对不起！很高兴认识你！", "pinyin": "Duìbuqǐ! Hěn gāoxìng rènshi nǐ!", "meaningId": "Maaf! Senang berkenalan denganmu!" }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Jebakan Terjemahan Penutur Indonesia",
+        "wrongExample": "他是很好。",
+        "wrongPinyin": "Tā shì hěn hǎo.",
+        "rightExample": "他很好。",
+        "rightPinyin": "Tā hěn hǎo.",
+        "correction": "Jangan menyamakan kata sifat dengan identitas. Di depan 好 atau 高兴, cukup gunakan 很 tanpa 是. Dan ingat: jangan pernah menulis 你呢吗？"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "hsk3l1u01-ex01",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan sapaan ini! Kapan ungkapan ini paling tepat digunakan?",
+      "spokenText": "您好！请问您是老师吗？",
+      "spokenPinyin": "Nín hǎo! Qǐngwèn nín shì lǎoshī ma?",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex01.mp3",
+      "options": [
+        { "label": "Menyapa sopan dan menanyakan apakah lawan bicara guru", "sublabel": "Register hormat (您)" },
+        { "label": "Berpamitan dengan teman dekat setelah makan", "sublabel": "Sapaan perpisahan" },
+        { "label": "Meminta maaf karena terlambat datang", "sublabel": "Permintaan maaf" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Tangkap kata 您好 (halo hormat) dan 请问 (permisi tanya).",
+      "explanation": "您好 dan 请问 menunjukkan kesopanan saat menyapa serta bertanya kepada guru atau orang yang lebih tua.",
+      "vocabId": "hsk3l1u01-v08"
+    },
+    {
+      "id": "hsk3l1u01-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Ulasan Spiral Modul 0: Bedakan Nada 1 dan Nada Netral pada suku kata 'ma'!",
+      "spokenText": "吗",
+      "spokenPinyin": "ma",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex02.mp3",
+      "contrastLabel": "Nada 1 (mā) vs Nada Netral (ma)",
+      "pairOptions": [
+        { "hanzi": "妈", "pinyin": "mā", "meaningId": "ibu (Nada 1 datar tinggi)" },
+        { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya (Nada Netral ringan)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Bunyi partikel tanya 吗 terdengar sangat pendek dan ringan, tidak ditahan datar panjang.",
+      "explanation": "Sesuai fondasi nada m0-u01, 吗 ber-nada netral (singkat dan ringan), berbeda dari 妈 yang datar panjang di Nada 1.",
+      "vocabId": "hsk3l1u01-v05"
+    },
+    {
+      "id": "hsk3l1u01-ex03",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan kalimat perkenalan ini. Apa arti yang tepat?",
+      "spokenText": "我是学生，她很好。",
+      "spokenPinyin": "Wǒ shì xuéshēng, tā hěn hǎo.",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex03.mp3",
+      "options": [
+        { "label": "Saya mahasiswa, dia baik-baik saja.", "sublabel": "Identitas + keadaan" },
+        { "label": "Saya guru, dia mahasiswa.", "sublabel": "Dua profesi" },
+        { "label": "Dia bukan mahasiswa.", "sublabel": "Kalimat negatif" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Dengarkan baik-baik bagian pertama (学生) dan bagian kedua (很好).",
+      "explanation": "我是学生 berarti 'saya mahasiswa', diikuti 她很好 yang berarti 'dia (pr) baik-baik saja' tanpa 是.",
+      "vocabId": "hsk3l1u01-v15"
+    },
+    {
+      "id": "hsk3l1u01-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "prompt": "Ulasan Spiral Modul 0: Pilih kata yang diucapkan — konsonan retrofleks sh vs dental s!",
+      "spokenText": "是",
+      "spokenPinyin": "shì",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex04.mp3",
+      "contrastLabel": "shì (retrofleks sh) vs sì (dental s)",
+      "pairOptions": [
+        { "hanzi": "是", "pinyin": "shì", "meaningId": "adalah (lidah melengkung)" },
+        { "hanzi": "四", "pinyin": "sì", "meaningId": "empat (lidah datar ke gigi)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Dengarkan desis tebal karena ujung lidah melengkung sedikit ke atas langit-langit.",
+      "explanation": "Sesuai m0-u03, 是 (shì) memakai konsonan retrofleks sh (desis lebih tebal), sedangkan 四 (sì) memakai s dental yang tajam dan tipis.",
+      "vocabId": "hsk3l1u01-v04"
+    },
+    {
+      "id": "hsk3l1u01-ex05",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-02",
+      "prompt": "Tirukan sapaan dan pertanyaan ini dengan sandhi 3+3 yang mulus!",
+      "targetHanzi": "你好！你是老师吗？",
+      "targetPinyin": "Nǐ hǎo! Nǐ shì lǎoshī ma?",
+      "meaningId": "Halo! Apakah kamu seorang guru?",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex05.mp3",
+      "prosodyFocus": "Sandhi ní hǎo (N2+N3) + partikel 吗 ringan di ujung kalimat",
+      "stressTokens": ["你好", "老师", "吗"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan tekan 吗 terlalu keras; biarkan naik lembut sebagai nada tanya.",
+      "explanation": "Pelafalan alami memadukan sandhi ní hǎo dengan akhiran ringan ma pada pertanyaan ya/tidak.",
+      "vocabId": "hsk3l1u01-v06"
+    },
+    {
+      "id": "hsk3l1u01-ex06",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-01",
+      "prompt": "Pilih balasan yang paling sopan saat bertemu dosen baru di kampus!",
+      "scenarioContext": "Kamu berpapasan dengan dosen bahasa Mandarin yang lebih tua.",
+      "register": "formal",
+      "interlocutorName": "Guru Wang",
+      "interlocutorLine": {
+        "hanzi": "你好！我是老师。",
+        "pinyin": "Nǐ hǎo! Wǒ shì lǎoshī.",
+        "meaningId": "Halo! Saya adalah guru.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/ex06.mp3"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "您好！很高兴认识您！",
+          "pinyin": "Nín hǎo! Hěn gāoxìng rènshi nín!",
+          "meaningId": "Halo (hormat)! Senang berkenalan dengan Anda!",
+          "appropriatenessNote": "Sangat sopan dan sesuai etika menyapa guru."
+        },
+        {
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!",
+          "meaningId": "Sampai jumpa!",
+          "appropriatenessNote": "Kurang tepat karena percakapan baru saja dimulai."
+        },
+        {
+          "hanzi": "没关系。",
+          "pinyin": "Méi guānxi.",
+          "meaningId": "Tidak apa-apa.",
+          "appropriatenessNote": "Hanya dipakai untuk menjawab permintaan maaf."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Gunakan kata hormat 您 kepada guru!",
+      "explanation": "Balasan ideal kepada guru memadukan 您好 dan 很高兴认识您 untuk menunjukkan respek.",
+      "vocabId": "hsk3l1u01-v07"
+    },
+    {
+      "id": "hsk3l1u01-ex07",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "prompt": "Temanmu tak sengaja mengira kamu seorang guru. Bagaimana kamu membalas permintaan maafnya?",
+      "scenarioContext": "Mahasiswa baru di ruang tunggu kelas.",
+      "register": "spoken",
+      "interlocutorName": "Lina",
+      "interlocutorLine": {
+        "hanzi": "对不起！你是老师吗？",
+        "pinyin": "Duìbuqǐ! Nǐ shì lǎoshī ma?",
+        "meaningId": "Maaf! Apakah kamu seorang guru?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/ex07.mp3"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "没关系！很高兴认识你！",
+          "pinyin": "Méi guānxi! Hěn gāoxìng rènshi nǐ!",
+          "meaningId": "Tidak apa-apa! Senang berkenalan denganmu!",
+          "appropriatenessNote": "Ramah, natural, dan langsung mencairkan suasana."
+        },
+        {
+          "hanzi": "请问。",
+          "pinyin": "Qǐngwèn.",
+          "meaningId": "Permisi tanya.",
+          "appropriatenessNote": "Dipakai sebelum bertanya, bukan menjawab maaf."
+        },
+        {
+          "hanzi": "谢谢老师。",
+          "pinyin": "Xièxie lǎoshī.",
+          "meaningId": "Terima kasih guru.",
+          "appropriatenessNote": "Tidak nyambung dengan situasi permintaan maaf."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Pasangan wajib untuk 对不起 adalah 没关系!",
+      "explanation": "没关系 berarti 'tidak apa-apa' dan menjadi jawaban santun otomatis setelah 对不起.",
+      "vocabId": "hsk3l1u01-v25"
+    },
+    {
+      "id": "hsk3l1u01-ex08",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-03",
+      "prompt": "Latih kelancaran mengenalkan nama dan melempar balik pertanyaan dengan 呢!",
+      "targetHanzi": "我叫安妮，很高兴认识你！你呢？",
+      "targetPinyin": "Wǒ jiào Ānnī, hěn gāoxìng rènshi nǐ! Nǐ ne?",
+      "meaningId": "Nama saya Annie, senang berkenalan denganmu! Kalau kamu?",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex08.mp3",
+      "prosodyFocus": "Jeda sejenak setelah koma + rènshi netral + nǐ ne ringan",
+      "stressTokens": ["安妮", "很高兴", "你呢"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Pertahankan tempo santai seperti mengobrol dengan teman baru.",
+      "explanation": "Penggabungan 我叫..., 很高兴认识你, dan pertanyaan balik 你呢 adalah alur pembuka percakapan paling populer.",
+      "vocabId": "hsk3l1u01-v20"
+    },
+    {
+      "id": "hsk3l1u01-ex09",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "grammarId": "G1-01",
+      "prompt": "Dengarkan kalimat identitas berikut! Mana terjemahan yang paling tepat?",
+      "spokenText": "他不是老师，他是学生。",
+      "spokenPinyin": "Tā bú shì lǎoshī, tā shì xuéshēng.",
+      "audioUrl": "/assets/audio/hsk3-l1-u01/ex09.mp3",
+      "options": [
+        { "label": "Dia bukan guru, dia adalah pelajar.", "sublabel": "Pola 不是 / 是 (G1-01)" },
+        { "label": "Dia adalah guru, bukan pelajar.", "sublabel": "Makna terbalik" },
+        { "label": "Dia teman baik saya.", "sublabel": "Tidak ada negasi" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Perhatikan bagian pertama (不是老师) dan bagian kedua (是学生).",
+      "explanation": "Bentuk negatif identitas memakai 不是 (bú shì), lalu diikuti identitas sebenarnya dengan 是.",
+      "vocabId": "hsk3l1u01-v04"
+    },
+    {
+      "id": "hsk3l1u01-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 你 (kamu) sesuai 7 urutan goresan!",
+      "character": "你",
+      "pinyin": "nǐ",
+      "meaningId": "kamu",
+      "radical": "亻",
+      "phoneticComponent": "尔",
+      "mnemonic": "Selesaikan radikal kiri 亻 dulu (2 goresan), lalu komponen kanan 尔 dari atas ke bawah.",
+      "strokes": 7,
+      "mascotHint": "Aturan kiri ke kanan: tulis radikal orang berdiri 亻 terlebih dahulu.",
+      "explanation": "你 terdiri dari 7 goresan: 2 goresan radikal 亻 diikuti 5 goresan bagian kanan 尔.",
+      "vocabId": "hsk3l1u01-v01"
+    },
+    {
+      "id": "hsk3l1u01-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 好 (baik) dalam 6 goresan berurutan!",
+      "character": "好",
+      "pinyin": "hǎo",
+      "meaningId": "baik / bagus",
+      "radical": "女",
+      "phoneticComponent": "—",
+      "mnemonic": "Tulis 女 (3 goresan) di kiri, kemudian 子 (3 goresan) di kanan.",
+      "strokes": 6,
+      "mascotHint": "Keseimbangan kiri-kanan membuat 好 terlihat rapi.",
+      "explanation": "好 memiliki 6 goresan (3 goresan 女 + 3 goresan 子), mengikuti aturan kiri sebelum kanan.",
+      "vocabId": "hsk3l1u01-v02"
+    },
+    {
+      "id": "hsk3l1u01-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 我 (saya) dengan 7 goresan tepat!",
+      "character": "我",
+      "pinyin": "wǒ",
+      "meaningId": "saya",
+      "radical": "戈",
+      "phoneticComponent": "—",
+      "mnemonic": "Mulai dari goresan miring kiri atas, tarik garis horizontal panjang, lalu selesaikan lengkungan kanan dan titik terakhir.",
+      "strokes": 7,
+      "mascotHint": "Jangan lupa titik kecil paling kanan atas sebagai goresan ke-7!",
+      "explanation": "我 terdiri dari 7 goresan dengan garis miring tajam khas radikal senjata (戈).",
+      "vocabId": "hsk3l1u01-v03"
+    },
+    {
+      "id": "hsk3l1u01-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Tulis karakter kuota wajib 是 (adalah) sesuai 9 urutan goresan!",
+      "character": "是",
+      "pinyin": "shì",
+      "meaningId": "adalah",
+      "radical": "日",
+      "phoneticComponent": "—",
+      "mnemonic": "Tutup kotak 日 (4 goresan) di atas terlebih dulu, lalu gambar kaki bawah (5 goresan).",
+      "strokes": 9,
+      "mascotHint": "Aturan atas ke bawah: selesaikan 日 sebelum garis horizontal pembatas tengah.",
+      "explanation": "是 terdiri dari 9 goresan: bagian atas 日 (4 goresan) dan bagian bawah 𤴓 (5 goresan).",
+      "vocabId": "hsk3l1u01-v04"
+    },
+    {
+      "id": "hsk3l1u01-ex14",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u06",
+      "prompt": "Ulasan Spiral Radikal Modul 0: Identifikasi radikal kiri pada karakter kuota tulis 吗!",
+      "targetChar": "吗",
+      "pinyin": "ma",
+      "meaningId": "partikel tanya ya/tidak",
+      "options": [
+        { "radical": "口", "label": "Kǒuzìpáng", "cue": "Mulut / bunyi / partikel ucapan" },
+        { "radical": "亻", "label": "Dānrénpáng", "cue": "Orang berdiri" },
+        { "radical": "女", "label": "Nǚzìpáng", "cue": "Perempuan" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Partikel lisan seperti 吗 dan 呢 hampir selalu membawa gambar kotak kecil di sebelah kiri.",
+      "explanation": "Mengulas radikal produktif m0-u06: radikal 口 (mulut) pada 吗 menandakan fungsi lisan/pertanyaan, sementara 马 memberi petunjuk bunyi 'ma'.",
+      "vocabId": "hsk3l1u01-v05"
+    },
+    {
+      "id": "hsk3l1u01-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G1-01",
+      "prompt": "Temukan kesalahan umum penutur Indonesia pada kalimat 'Dia baik-baik saja'!",
+      "targetMeaningId": "Dia baik-baik saja.",
+      "segments": [
+        { "hanzi": "他", "pinyin": "tā" },
+        { "hanzi": "是", "pinyin": "shì" },
+        { "hanzi": "很好", "pinyin": "hěn hǎo" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Hapus 是 (kata sifat tidak memakai 是)", "hanziDisplay": "—", "isDelete": true },
+        { "label": "Ganti dengan 吗", "hanziDisplay": "吗", "pinyinDisplay": "ma" },
+        { "label": "Ganti dengan 呢", "hanziDisplay": "呢", "pinyinDisplay": "ne" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "他很好。",
+      "correctedSentencePinyin": "Tā hěn hǎo.",
+      "mascotHint": "好 adalah kata sifat, bukan profesi atau benda!",
+      "explanation": "Sesuai aturan G1-01, 是 hanya untuk kalimat identitas/profesi. Hapus 是 sehingga menjadi 他很好.",
+      "vocabId": "hsk3l1u01-v04"
+    },
+    {
+      "id": "hsk3l1u01-ex16",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G1-03",
+      "prompt": "Ada partikel yang berlebih pada pertanyaan balik 'Kalau kamu?' ini!",
+      "targetMeaningId": "Saya baik-baik saja, kalau kamu?",
+      "segments": [
+        { "hanzi": "我很好，", "pinyin": "wǒ hěn hǎo," },
+        { "hanzi": "你呢", "pinyin": "nǐ ne" },
+        { "hanzi": "吗？", "pinyin": "ma?" }
+      ],
+      "errorSegmentIndex": 2,
+      "correctionOptions": [
+        { "label": "Hapus 吗 (cukup pakai 呢？)", "hanziDisplay": "—", "isDelete": true },
+        { "label": "Ganti 吗 dengan 是", "hanziDisplay": "是", "pinyinDisplay": "shì" },
+        { "label": "Ganti 吗 dengan 好", "hanziDisplay": "好", "pinyinDisplay": "hǎo" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "我很好，你呢？",
+      "correctedSentencePinyin": "Wǒ hěn hǎo, nǐ ne?",
+      "mascotHint": "Partikel 呢 sudah berfungsi membuat pertanyaan balik—jangan ditumpuk dengan 吗!",
+      "explanation": "Menurut aturan G1-03, dilarang menambahkan 吗 setelah 呢. Bentuk benar: 我很好，你呢？",
+      "vocabId": "hsk3l1u01-v11"
+    },
+    {
+      "id": "hsk3l1u01-ex17",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G1-02",
+      "prompt": "Susun pertanyaan ya/tidak: 'Apakah kamu seorang mahasiswa?'",
+      "targetMeaningId": "Apakah kamu seorang mahasiswa?",
+      "spokenText": "你是学生吗？",
+      "spokenPinyin": "Nǐ shì xuéshēng ma?",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "你", "pinyin": "nǐ", "meaningId": "kamu" },
+        { "id": "wb-2", "hanzi": "是", "pinyin": "shì", "meaningId": "adalah" },
+        { "id": "wb-3", "hanzi": "学生", "pinyin": "xuéshēng", "meaningId": "mahasiswa" },
+        { "id": "wb-4", "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya" }
+      ],
+      "correctOrder": ["你", "是", "学生", "吗"],
+      "mascotHint": "Susun kalimat pernyataan dulu, lalu taruh 吗 paling akhir!",
+      "explanation": "Formula G1-02: Pernyataan (你是学生) + 吗.",
+      "vocabId": "hsk3l1u01-v05"
+    },
+    {
+      "id": "hsk3l1u01-ex18",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u05",
+      "grammarId": "G1-01",
+      "prompt": "Ulasan Spiral Sandhi 不: Susun kalimat 'Saya bukan guru, saya mahasiswa.'",
+      "targetMeaningId": "Saya bukan guru, saya mahasiswa.",
+      "spokenText": "我不是老师，我是学生。",
+      "spokenPinyin": "Wǒ bú shì lǎoshī, wǒ shì xuéshēng.",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "我", "pinyin": "wǒ", "meaningId": "saya" },
+        { "id": "wb-2", "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" },
+        { "id": "wb-3", "hanzi": "老师，", "pinyin": "lǎoshī,", "meaningId": "guru" },
+        { "id": "wb-4", "hanzi": "我是", "pinyin": "wǒ shì", "meaningId": "saya adalah" },
+        { "id": "wb-5", "hanzi": "学生", "pinyin": "xuéshēng", "meaningId": "mahasiswa" }
+      ],
+      "correctOrder": ["我", "不是", "老师，", "我是", "学生"],
+      "mascotHint": "Ingat negasi identitas selalu menggunakan 不是 (bú shì).",
+      "explanation": "Memadukan G1-01 dengan sandhi m0-u05 (bú shì): 我不是老师，我是学生。",
+      "vocabId": "hsk3l1u01-v14"
+    }
+  ],
+  "videoImmersion": {
+    "title": "Perkenalan Pertama di Ruang Kelas",
+    "settingLabel": "Lobi Kampus · Pagi",
+    "settingDescription": "Andi dan Lina baru tiba di kelas pertama bahasa Mandarin dan saling memperkenalkan diri dengan sopan.",
+    "partnerName": "Lina",
+    "partnerRole": "Mahasiswa Baru",
+    "durationSeconds": 42,
+    "dialogue": [
+      {
+        "id": "hsk3l1u01-d1",
+        "start": 0,
+        "end": 10,
+        "speaker": "A",
+        "speakerName": "Andi",
+        "speakerRole": "Mahasiswa Baru",
+        "hanzi": "你好！请问你是老师吗？",
+        "pinyin": "Nǐ hǎo! Qǐngwèn nǐ shì lǎoshī ma?",
+        "meaningId": "Halo! Permisi, apakah kamu seorang guru?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/d1.mp3",
+        "tokens": [
+          { "hanzi": "你好", "pinyin": "nǐ hǎo", "meaningId": "halo" },
+          { "hanzi": "请问", "pinyin": "qǐngwèn", "meaningId": "permisi tanya" },
+          { "hanzi": "你是", "pinyin": "nǐ shì", "meaningId": "apakah kamu" },
+          { "hanzi": "老师", "pinyin": "lǎoshī", "meaningId": "guru" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya" }
+        ]
+      },
+      {
+        "id": "hsk3l1u01-d2",
+        "start": 10,
+        "end": 22,
+        "speaker": "B",
+        "speakerName": "Lina",
+        "speakerRole": "Mahasiswa Baru",
+        "hanzi": "我不是老师，我是学生。我叫林娜，你呢？",
+        "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuéshēng. Wǒ jiào Línnà, nǐ ne?",
+        "meaningId": "Saya bukan guru, saya pelajar. Nama saya Linna, kalau kamu?",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/d2.mp3",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "不是", "pinyin": "bú shì", "meaningId": "bukan" },
+          { "hanzi": "学生", "pinyin": "xuéshēng", "meaningId": "pelajar" },
+          { "hanzi": "我叫", "pinyin": "wǒ jiào", "meaningId": "nama saya" },
+          { "hanzi": "你呢", "pinyin": "nǐ ne", "meaningId": "kalau kamu?" }
+        ]
+      },
+      {
+        "id": "hsk3l1u01-d3",
+        "start": 22,
+        "end": 32,
+        "speaker": "A",
+        "speakerName": "Andi",
+        "speakerRole": "Mahasiswa Baru",
+        "hanzi": "对不起！我叫安迪，我是学生。",
+        "pinyin": "Duìbuqǐ! Wǒ jiào Āndí, wǒ shì xuéshēng.",
+        "meaningId": "Maaf! Nama saya Andi, saya adalah pelajar.",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/d3.mp3",
+        "tokens": [
+          { "hanzi": "对不起", "pinyin": "duìbuqǐ", "meaningId": "maaf" },
+          { "hanzi": "我叫", "pinyin": "wǒ jiào", "meaningId": "nama saya" },
+          { "hanzi": "我是", "pinyin": "wǒ shì", "meaningId": "saya adalah" },
+          { "hanzi": "学生", "pinyin": "xuéshēng", "meaningId": "pelajar" }
+        ]
+      },
+      {
+        "id": "hsk3l1u01-d4",
+        "start": 32,
+        "end": 42,
+        "speaker": "B",
+        "speakerName": "Lina",
+        "speakerRole": "Mahasiswa Baru",
+        "hanzi": "没关系！很高兴认识你！谢谢，再见！",
+        "pinyin": "Méi guānxi! Hěn gāoxìng rènshi nǐ! Xièxie, zàijiàn!",
+        "meaningId": "Tidak apa-apa! Senang berkenalan denganmu! Terima kasih, sampai jumpa!",
+        "audioUrl": "/assets/audio/hsk3-l1-u01/d4.mp3",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "没关系", "pinyin": "méi guānxi", "meaningId": "tidak apa-apa" },
+          { "hanzi": "很高兴", "pinyin": "hěn gāoxìng", "meaningId": "sangat senang" },
+          { "hanzi": "认识你", "pinyin": "rènshi nǐ", "meaningId": "berkenalan denganmu" },
+          { "hanzi": "再见", "pinyin": "zàijiàn", "meaningId": "sampai jumpa" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "hsk3l1u01-vc1",
+        "pauseAtSeconds": 20,
+        "question": "Mengapa Lina menjawab dengan '你呢？' alih-alih mengulang kalimat panjang?",
+        "options": [
+          "Karena 呢 (G1-03) memantulkan topik pertanyaan yang sama secara ringkas.",
+          "Karena 呢 dipakai khusus untuk meminta maaf.",
+          "Karena Lina tidak boleh memakai kata 吗."
+        ],
+        "correctIndex": 0,
+        "explanation": "Setelah memperkenalkan diri dengan 我叫林娜, Lina cukup mengucapkan 你呢？ untuk menanyakan nama Andi."
+      },
+      {
+        "id": "hsk3l1u01-vc2",
+        "pauseAtSeconds": 34,
+        "question": "Bagaimana Andi harus mengucapkan permintaan maaf dan jawaban Lina yang tepat?",
+        "options": [
+          "Andi: 对不起！ → Lina: 没关系！",
+          "Andi: 谢谢！ → Lina: 再见！",
+          "Andi: 请问！ → Lina: 老师好！"
+        ],
+        "correctIndex": 0,
+        "explanation": "Pasangan ungkapan sopan standar adalah 对不起 (maaf) yang dijawab dengan 没关系 (tidak apa-apa)."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-hsk3-l1-u01",
+      "title": "Berkenalan Pertama Kali di Kelas Mandarin",
+      "settingLabel": "Kelas Bahasa Mandarin · Pagi",
+      "userRole": "Pelajar baru yang baru tiba di kelas",
+      "laoshiRole": "Bao Laoshi",
+      "communicativeGoal": "Sapa Bao Laoshi secara sopan, kenalkan namamu (我叫...), sebutkan identitasmu (我是学生), ajukan pertanyaan balik dengan 呢 atau 吗, dan akhiri dengan salam sopan.",
+      "register": "formal",
+      "targetVocabIds": ["hsk3l1u01-v08", "hsk3l1u01-v04", "hsk3l1u01-v05", "hsk3l1u01-v11", "hsk3l1u01-v20"],
+      "targetGrammarIds": ["G1-01", "G1-02", "G1-03"],
+      "starterPrompt": {
+        "hanzi": "你好！我是宝老师。请问你是学生吗？",
+        "pinyin": "Nǐ hǎo! Wǒ shì Bǎo Lǎoshī. Qǐngwèn nǐ shì xuéshēng ma?",
+        "meaningId": "Halo! Saya Bao Laoshi. Permisi, apakah kamu pelajar?"
+      },
+      "suggestedOpeners": [
+        "您好！我是学生。我叫...",
+        "老师您好！很高兴认识您！",
+        "我很好，您呢？"
+      ],
+      "canDoPassCriteria": [
+        "Menyapa dengan tepat memakai 您好 kepada guru.",
+        "Menggunakan pola identitas 我是... / 我叫... tanpa menyelipkan 是 sebelum kata sifat.",
+        "Mengajukan minimal satu pertanyaan memakai 吗 atau pertanyaan balik 呢 tanpa menumpuk keduanya.",
+        "Menyelesaikan minimal 3 giliran percakapan dengan penutup sopan."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

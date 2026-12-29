@@ -1,0 +1,895 @@
+{
+  "unitId": "m0-u03",
+  "unitCode": "Modul 0 · Unit 3",
+  "level": "Pre-A1 · Modul 0",
+  "cefrLevel": "Pre-A1",
+  "hsk3Band": 0,
+  "blockId": "m0-b01",
+  "title": "Trio Tersulit: z/c/s vs zh/ch/sh vs j/q/x",
+  "subtitle": "Posisikan lidah akurat untuk tiga kelompok konsonan khas Mandarin",
+  "recommendedMood": "thinking",
+  "estimatedMinutes": 16,
+  "baseXpReward": 40,
+  "canDoObjectives": [
+    "Mengidentifikasi dan menirukan posisi lidah z/c/s, zh/ch/sh, serta j/q/x.",
+    "Menirukan audio pelafalan dengan jeda dan kontur nada yang konsisten."
+  ],
+  "skillWeights": {
+    "listenSpeak": 0.5,
+    "hanzi": 0.3,
+    "grammar": 0.2
+  },
+  "grammarPointIds": [
+    "G0-05",
+    "G0-06"
+  ],
+  "syllablesIntroduced": [
+    "zi",
+    "zhi",
+    "cai",
+    "cha",
+    "si",
+    "shi",
+    "ji",
+    "qi",
+    "xi",
+    "qu"
+  ],
+  "spiralReviewRatio": 0.25,
+  "spiralSourceUnitIds": [
+    "m0-u01",
+    "m0-u02"
+  ],
+  "stagesOverview": [
+    "Sesi 1 · Kosakata A: Dental vs Retrofleks (四/十, 字/纸, 菜)",
+    "Sesi 2 · Kosakata B: Retrofleks & Palatal (茶, 鸡, 七, 西, 去)",
+    "Sesi 3 · Teacher Talk: Peta Posisi Lidah & Rahasia j/q/x",
+    "Sesi 4 · Latihan Terpadu: 16 Soal (25% Spiral m0-u01/u02)",
+    "Sesi 5 · Dialog Immersion & Roleplay Belanja di Pasar"
+  ],
+  "sessions": [
+    {
+      "sessionId": "s1",
+      "order": 1,
+      "kind": "vocab_a",
+      "title": "Dental z/c/s vs Retrofleks zh/ch/sh",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u03-v01",
+        "m0u03-v02",
+        "m0u03-v03",
+        "m0u03-v04",
+        "m0u03-v05"
+      ]
+    },
+    {
+      "sessionId": "s2",
+      "order": 2,
+      "kind": "vocab_b",
+      "title": "Palatal j/q/x & Aturan ü",
+      "estimatedMinutes": 3,
+      "vocabIds": [
+        "m0u03-v06",
+        "m0u03-v07",
+        "m0u03-v08",
+        "m0u03-v09",
+        "m0u03-v10"
+      ]
+    },
+    {
+      "sessionId": "s3",
+      "order": 3,
+      "kind": "teacher_talk",
+      "title": "Teacher Talk: Posisi Lidah & Senyum Tipis j/q/x",
+      "estimatedMinutes": 3,
+      "includesTeacherTalk": true
+    },
+    {
+      "sessionId": "s4",
+      "order": 4,
+      "kind": "integrated_practice",
+      "title": "Latihan Terpadu 16 Soal (25% Spiral)",
+      "estimatedMinutes": 4,
+      "exerciseIds": [
+        "m0u03-ex01",
+        "m0u03-ex02",
+        "m0u03-ex03",
+        "m0u03-ex04",
+        "m0u03-ex05",
+        "m0u03-ex06",
+        "m0u03-ex07",
+        "m0u03-ex08",
+        "m0u03-ex09",
+        "m0u03-ex10",
+        "m0u03-ex11",
+        "m0u03-ex12",
+        "m0u03-ex13",
+        "m0u03-ex14",
+        "m0u03-ex15",
+        "m0u03-ex16"
+      ]
+    },
+    {
+      "sessionId": "s5",
+      "order": 5,
+      "kind": "immersion_roleplay",
+      "title": "Dialog Pasar & Roleplay Can-Do",
+      "estimatedMinutes": 3,
+      "includesImmersion": true,
+      "includesRoleplay": true
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "m0u03-v01",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Dental (s)",
+      "meaningId": "empat",
+      "radical": "囗 (Bingkai / Kotak)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Kotak dengan dua tirai terbuka di dalam = angka 4. Ujung lidah rata menempel ringan di belakang gigi depan saat bilang 'sì'.",
+      "strokes": 5,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "num",
+      "collocations": [
+        { "hanzi": "四个", "pinyin": "sì gè", "meaningId": "empat buah" },
+        { "hanzi": "四月", "pinyin": "sì yuè", "meaningId": "bulan April" }
+      ],
+      "commonMistakeNoteId": "Jangan tekuk ujung lidah ke atas agar tidak terdengar seperti 十 (shí = sepuluh).",
+      "exampleSentence": {
+        "hanzi": "四个菜。",
+        "pinyin": "Sì gè cài.",
+        "meaningId": "Empat jenis hidangan sayur/lauk."
+      }
+    },
+    {
+      "id": "m0u03-v02",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 · Retrofleks (sh)",
+      "meaningId": "sepuluh",
+      "radical": "十 (Sepuluh)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Satu garis mendatar disilang satu garis tegak: melambangkan angka lengkap 10. Tekuk ujung lidah ke langit-langit atas.",
+      "strokes": 2,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "num",
+      "collocations": [
+        { "hanzi": "十个", "pinyin": "shí gè", "meaningId": "sepuluh buah" },
+        { "hanzi": "十四", "pinyin": "shísì", "meaningId": "empat belas" }
+      ],
+      "exampleSentence": {
+        "hanzi": "十四和四十。",
+        "pinyin": "Shísì hé sìshí.",
+        "meaningId": "Empat belas dan empat puluh."
+      }
+    },
+    {
+      "id": "m0u03-v03",
+      "hanzi": "字",
+      "pinyin": "zì",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Dental (z)",
+      "meaningId": "huruf / karakter",
+      "radical": "子 (Anak)",
+      "phoneticComponent": "宀 (atap) + 子 (anak)",
+      "mnemonic": "Seorang anak (子) belajar menulis huruf di bawah atap rumah (宀). Bunyi 'z' mirip 'dz' tajam dengan lidah rata di gigi.",
+      "strokes": 6,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "汉字", "pinyin": "hànzì", "meaningId": "aksara Han / Hanzi" },
+        { "hanzi": "写字", "pinyin": "xiě zì", "meaningId": "menulis huruf" }
+      ],
+      "exampleSentence": {
+        "hanzi": "这是汉字。",
+        "pinyin": "Zhè shì hànzì.",
+        "meaningId": "Ini adalah karakter Hanzi."
+      }
+    },
+    {
+      "id": "m0u03-v04",
+      "hanzi": "纸",
+      "pinyin": "zhǐ",
+      "toneNumbers": [3],
+      "toneLabel": "Nada 3 · Retrofleks (zh)",
+      "meaningId": "kertas",
+      "radical": "纟 (Benang / Serat)",
+      "phoneticComponent": "氏 (shì)",
+      "mnemonic": "Dulu kertas dibuat dari serat tanaman/benang (纟). Tekuk ujung lidah ke langit-langit untuk 'zh' tebal.",
+      "strokes": 7,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "白纸", "pinyin": "báizhǐ", "meaningId": "kertas putih" },
+        { "hanzi": "一张纸", "pinyin": "yì zhāng zhǐ", "meaningId": "selembar kertas" }
+      ],
+      "exampleSentence": {
+        "hanzi": "买纸。",
+        "pinyin": "Mǎi zhǐ.",
+        "meaningId": "Membeli kertas."
+      }
+    },
+    {
+      "id": "m0u03-v05",
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Dental Aspirasi (c)",
+      "meaningId": "sayur / lauk",
+      "radical": "艹 (Rumput / Tumbuhan)",
+      "phoneticComponent": "采 (cǎi — memetik)",
+      "mnemonic": "Tumbuhan (艹) yang dipetik (采) untuk dimasak jadi lauk. Ucapkan 'c' seperti 'ts' sambil meniup udara kuat!",
+      "strokes": 11,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "买菜", "pinyin": "mǎi cài", "meaningId": "belanja sayur" },
+        { "hanzi": "好菜", "pinyin": "hǎo cài", "meaningId": "masakan enak" }
+      ],
+      "commonMistakeNoteId": "Jangan ucapkan 'c' Mandarin seperti 'c' bahasa Indonesia ('cari'); dekatkan ke desis 'ts' berhembus.",
+      "exampleSentence": {
+        "hanzi": "我去买菜。",
+        "pinyin": "Wǒ qù mǎi cài.",
+        "meaningId": "Saya pergi membeli sayur."
+      }
+    },
+    {
+      "id": "m0u03-v06",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "toneNumbers": [2],
+      "toneLabel": "Nada 2 · Retrofleks Aspirasi (ch)",
+      "meaningId": "teh",
+      "radical": "艹 (Tumbuhan)",
+      "phoneticComponent": "人 (orang) + 木 (pohon)",
+      "mnemonic": "Orang (人) berteduh di bawah daun (艹) dan pohon (木) sambil menikmati teh hangat. Tekuk lidah + tiup udara 'ch'!",
+      "strokes": 9,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "买茶", "pinyin": "mǎi chá", "meaningId": "membeli teh" },
+        { "hanzi": "喝茶", "pinyin": "hē chá", "meaningId": "minum teh" }
+      ],
+      "exampleSentence": {
+        "hanzi": "爸爸喝茶。",
+        "pinyin": "Bàba hē chá.",
+        "meaningId": "Ayah minum teh."
+      }
+    },
+    {
+      "id": "m0u03-v07",
+      "hanzi": "鸡",
+      "pinyin": "jī",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Palatal (j)",
+      "meaningId": "ayam",
+      "radical": "鸟 (Burung / Unggas)",
+      "phoneticComponent": "又 (yòu)",
+      "mnemonic": "Komponen kanan 鸟 (burung) menandakan unggas. Tarik sudut bibir seperti tersenyum tipis untuk 'j' lembut.",
+      "strokes": 7,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "鸡蛋", "pinyin": "jīdàn", "meaningId": "telur ayam" },
+        { "hanzi": "鸡肉", "pinyin": "jīròu", "meaningId": "daging ayam" }
+      ],
+      "exampleSentence": {
+        "hanzi": "吃鸡肉。",
+        "pinyin": "Chī jīròu.",
+        "meaningId": "Makan daging ayam."
+      }
+    },
+    {
+      "id": "m0u03-v08",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Palatal Aspirasi (q)",
+      "meaningId": "tujuh",
+      "radical": "一 (Satu)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Hanya 2 goresan: garis mendatar miring lalu kail melengkung ke kanan. Bunyi 'q' = 'c' tersenyum dengan hembusan udara kuat!",
+      "strokes": 2,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "num",
+      "collocations": [
+        { "hanzi": "七个", "pinyin": "qī gè", "meaningId": "tujuh buah" },
+        { "hanzi": "七月", "pinyin": "qī yuè", "meaningId": "bulan Juli" }
+      ],
+      "commonMistakeNoteId": "Hindari mengucapkan q seperti 'k' Indonesia; 'q' selalu berada di depan lidah dengan bibir tersenyum + tiupan udara.",
+      "exampleSentence": {
+        "hanzi": "七个鸡。",
+        "pinyin": "Qī gè jī.",
+        "meaningId": "Tujuh ekor ayam."
+      }
+    },
+    {
+      "id": "m0u03-v09",
+      "hanzi": "西",
+      "pinyin": "xī",
+      "toneNumbers": [1],
+      "toneLabel": "Nada 1 · Palatal Gesek (x)",
+      "meaningId": "barat",
+      "radical": "襾 (Penutup)",
+      "phoneticComponent": "Piktograf sarang burung",
+      "mnemonic": "Konon menyerupai sarang burung saat matahari terbenam di BARAT. Ucapkan 'x' seperti 'sy' lembut sambil tersenyum tipis.",
+      "strokes": 6,
+      "hsk3Band": 0,
+      "hanziTrack": "read_and_write",
+      "register": "neutral",
+      "pos": "n",
+      "collocations": [
+        { "hanzi": "西瓜", "pinyin": "xīguā", "meaningId": "semangka" },
+        { "hanzi": "西边", "pinyin": "xībiān", "meaningId": "sebelah barat" }
+      ],
+      "exampleSentence": {
+        "hanzi": "西边有茶。",
+        "pinyin": "Xībiān yǒu chá.",
+        "meaningId": "Di sebelah barat ada teh."
+      }
+    },
+    {
+      "id": "m0u03-v10",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "toneNumbers": [4],
+      "toneLabel": "Nada 4 · Palatal q + ü (ditulis u)",
+      "meaningId": "pergi",
+      "radical": "厶 (Pribadi)",
+      "phoneticComponent": "土 (tanah) + 厶",
+      "mnemonic": "Bayangkan orang meninggalkan tanah (土) lalu pergi keluar. Ingat aturan G0-05: setelah j/q/x, huruf u selalu dibaca ü bulat!",
+      "strokes": 5,
+      "hsk3Band": 0,
+      "hanziTrack": "read_only",
+      "register": "neutral",
+      "pos": "v",
+      "collocations": [
+        { "hanzi": "去买菜", "pinyin": "qù mǎi cài", "meaningId": "pergi membeli sayur" },
+        { "hanzi": "去喝茶", "pinyin": "qù hē chá", "meaningId": "pergi minum teh" }
+      ],
+      "commonMistakeNoteId": "Jangan dibaca 'ku'; bulatkan bibir seperti bunyi 'i' yang dipmonyongkan rapat untuk 'qù' (qǜ).",
+      "exampleSentence": {
+        "hanzi": "他去买菜。",
+        "pinyin": "Tā qù mǎi cài.",
+        "meaningId": "Dia pergi membeli sayur."
+      }
+    }
+  ],
+  "teacherTalk": {
+    "title": "Peta Lidah Trio Tersulit: z/c/s, zh/ch/sh & j/q/x",
+    "episodeLabel": "Teacher Talk · M0 Ep. 3",
+    "durationSeconds": 115,
+    "podcastScript": "Halo! Di episode ketiga Teacher Talk ini, Bao Laoshi mau mengajak kamu menaklukkan tiga trio konsonan yang paling terkenal bikin bingung pemula: z, c, s; zh, ch, sh; dan j, q, x! Kuncinya ternyata bukan hafalan panjang, melainkan posisi ujung lidah. Bayangkan mulutmu punya tiga zona. Zona pertama: Dental z, c, s. Ujung lidah rata menyentuh lembut belakang gigi depan bawah, lalu desiskan seperti s pada kata 四 (sì = empat), dz tajam pada 字 (zì = huruf), dan ts berhembus kuat pada 菜 (cài = sayur). Zona kedua: Retrofleks zh, ch, sh. Tarik ujung lidah sedikit ke belakang lalu tekuk ke langit-langit atas seperti bunyi tebal pada 十 (shí = sepuluh), 纸 (zhǐ = kertas), dan 茶 (chá = teh). Zona ketiga: Palatal j, q, x. Tarik kedua sudut bibir sedikit ke samping seperti sedang tersenyum tipis! Di posisi senyum ini, ucapkan 鸡 (jī = ayam) lembut tanpa tiupan, 七 (qī = tujuh) dengan hembusan udara kuat, dan 西 (xī = barat) seperti sy halus. Oh iya, rahasia super penting tata ejaan Pinyin G0-05: kelompok j, q, dan x TIDAK PERNAH bertemu vokal u biasa! Jadi ketika kamu melihat kata 去 yang dieja q-u, sebenarnya bunyinya adalah q + ü bulat. Jaga bibirmu tetap monyong kecil, bukan membaca 'ku'! Sebagai jembatan ke unit empat nanti, perhatikan juga bahwa e Mandarin berbunyi sedikit di belakang tenggorokan mirip ɤ, dan kita akan melatih vokal ü lebih dalam lagi!",
+    "visualPosterBlocks": [
+      {
+        "type": "hook_header",
+        "kicker": "Fonetik Inti G0-05 & Jembatan G0-06",
+        "headline": "Tiga Posisi Lidah = Tiga Dunia Bunyi",
+        "subheadline": "z/c/s (lidah rata gigi) · zh/ch/sh (ujung lidah tekuk atas) · j/q/x (senyum tipis bibir)."
+      },
+      {
+        "type": "formula_box",
+        "label": "Tiga Zona Konsonan Khas Mandarin",
+        "formula": "Dental (z/c/s)  ·  Retrofleks (zh/ch/sh)  ·  Palatal (j/q/x)",
+        "explanation": "Bandingkan pasangan minimalnya satu per satu supaya telinga langsung membedakan tipis vs tebal.",
+        "examples": [
+          { "hanzi": "四 / 十", "pinyin": "sì / shí", "meaningId": "empat (rata) / sepuluh (tekuk)" },
+          { "hanzi": "字 / 纸", "pinyin": "zì / zhǐ", "meaningId": "huruf (rata) / kertas (tekuk)" },
+          { "hanzi": "菜 / 茶", "pinyin": "cài / chá", "meaningId": "sayur (ts+tiup) / teh (ch+tiup)" },
+          { "hanzi": "鸡 / 七 / 西", "pinyin": "jī / qī / xī", "meaningId": "ayam / tujuh (+tiup) / barat (sy halus)" }
+        ]
+      },
+      {
+        "type": "formula_box",
+        "label": "Aturan Ejaan Khusus j/q/x + ü (G0-05)",
+        "formula": "j/q/x + ü  →  titik dua dilepas, ditulis ju / qu / xu",
+        "explanation": "Meski tertulis huruf u, bibir tetap membulat rapat seperti mengucapkan 'i' yang dimonyongkan (contoh: 去 qù).",
+        "examples": [
+          { "hanzi": "去", "pinyin": "qù (dibaca qǜ)", "meaningId": "pergi" }
+        ]
+      },
+      {
+        "type": "comic_dialogue",
+        "scenario": "Rencana belanja di pasar pagi",
+        "lines": [
+          {
+            "speaker": "A",
+            "speakerName": "Lina",
+            "hanzi": "你去买菜还是买茶？",
+            "pinyin": "Nǐ qù mǎi cài háishi mǎi chá?",
+            "meaningId": "Kamu pergi membeli sayur atau membeli teh?"
+          },
+          {
+            "speaker": "B",
+            "speakerName": "Bao Laoshi",
+            "hanzi": "我去买四个菜和七杯茶！",
+            "pinyin": "Wǒ qù mǎi sì gè cài hé qī bēi chá!",
+            "meaningId": "Saya pergi membeli 4 lauk sayur dan 7 cangkir teh!"
+          }
+        ]
+      },
+      {
+        "type": "common_pitfall",
+        "warningTitle": "Jangan Baca 去 (qù) seperti 'Ku'!",
+        "wrongExample": "qù dibaca 'ku'",
+        "wrongPinyin": "Salah posisi lidah & vokal u biasa",
+        "rightExample": "qù = q (senyum + tiup) + ü (bulat)",
+        "rightPinyin": "Bibir bulat rapat, lidah di depan gigi",
+        "correction": "Setiap kali j/q/x bertemu huruf u dalam Pinyin, selalu ucapkan dengan vokal ü bulat dan hembusan tipis untuk q."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "m0u03-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Bedakan desis dental (s) rata vs retrofleks (sh) tekuk!",
+      "spokenText": "四",
+      "spokenPinyin": "sì",
+      "contrastLabel": "Dental (s) vs Retrofleks (sh)",
+      "pairOptions": [
+        { "hanzi": "四", "pinyin": "sì", "meaningId": "empat (lidah rata)" },
+        { "hanzi": "十", "pinyin": "shí", "meaningId": "sepuluh (lidah tekuk)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Apakah suaranya tipis-tajam (Nada 4) atau tebal-naik (Nada 2)?",
+      "explanation": "四 (sì) memakai konsonan dental 's' dengan lidah rata di belakang gigi dan Nada 4 jatuh cepat.",
+      "vocabId": "m0u03-v01"
+    },
+    {
+      "id": "m0u03-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan bunyi awal: apakah ini 菜 (cài) atau 茶 (chá)?",
+      "spokenText": "茶",
+      "spokenPinyin": "chá",
+      "contrastLabel": "Dental Aspirasi (c) vs Retrofleks (ch)",
+      "pairOptions": [
+        { "hanzi": "菜", "pinyin": "cài", "meaningId": "sayur / lauk (ts+tiup)" },
+        { "hanzi": "茶", "pinyin": "chá", "meaningId": "teh (ch tekuk+tiup)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "茶 memakai ujung lidah tertekuk ke langit-langit dan Nada 2 naik.",
+      "explanation": "茶 (chá) adalah retrofleks aspirasi 'ch' dengan Nada 2 naik, berbeda dari 菜 (cài) dental 'c'.",
+      "vocabId": "m0u03-v06"
+    },
+    {
+      "id": "m0u03-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "prompt": "Kontras palatal: apakah yang diucapkan 鸡 (jī) atau 七 (qī)?",
+      "spokenText": "七",
+      "spokenPinyin": "qī",
+      "contrastLabel": "Palatal (j) vs Palatal Aspirasi (q)",
+      "pairOptions": [
+        { "hanzi": "鸡", "pinyin": "jī", "meaningId": "ayam (tanpa tiupan)" },
+        { "hanzi": "七", "pinyin": "qī", "meaningId": "tujuh (berhembus kuat)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Ingat tes tisu dari Unit 2: 'q' mengeluarkan hembusan udara jelas!",
+      "explanation": "七 (qī) membutuhkan semburan udara kuat di posisi bibir tersenyum, sedangkan 鸡 (jī) lembut.",
+      "vocabId": "m0u03-v08"
+    },
+    {
+      "id": "m0u03-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "prompt": "Ulasan Spiral m0-u02: Bedakan konsonan b/p pada 爸 vs 怕!",
+      "spokenText": "怕",
+      "spokenPinyin": "pà",
+      "contrastLabel": "Spiral m0-u02 · b vs p",
+      "pairOptions": [
+        { "hanzi": "爸", "pinyin": "bà", "meaningId": "ayah (non-aspirasi)" },
+        { "hanzi": "怕", "pinyin": "pà", "meaningId": "takut (aspirasi kuat)" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Dengarkan tiupan udara kuat di awal kata.",
+      "explanation": "Ulasan Unit 2: 怕 (pà) memakai 'p' berhembus kuat sehingga tidak tertukar dengan 爸 (bà)."
+    },
+    {
+      "id": "m0u03-ex05",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "listening_speaking",
+      "prompt": "Dengarkan audio ini! Kelompok lidah manakah yang terdengar?",
+      "spokenText": "字",
+      "spokenPinyin": "zì",
+      "options": [
+        { "label": "Dental (z) — ujung lidah rata di gigi", "sublabel": "字 (zì · huruf)" },
+        { "label": "Retrofleks (zh) — ujung lidah tekuk atas", "sublabel": "纸 (zhǐ · kertas)" },
+        { "label": "Palatal (x) — bibir senyum tipis", "sublabel": "西 (xī · barat)" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Suaranya tajam dan datar di bagian depan gigi, dengan Nada 4 jatuh.",
+      "explanation": "字 (zì) memakai bunyi dental 'z' dengan Nada 4 tegas.",
+      "vocabId": "m0u03-v03"
+    },
+    {
+      "id": "m0u03-ex06",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "prompt": "Latihan Shadowing: Gabungkan palatal qù, dental cài, dan retrofleks chá!",
+      "targetHanzi": "我去买菜和茶。",
+      "targetPinyin": "wǒ qù mǎi cài hé chá.",
+      "meaningId": "Saya pergi membeli sayur dan teh.",
+      "prosodyFocus": "Bulatkan bibir pada 去 (qǜ), desiskan 菜 (tsài), lalu tekuk lidah pada 茶 (chá).",
+      "stressTokens": ["qù", "cài", "chá"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Rasakan perpindahan bibir bulat → gigi rata → lidah tekuk.",
+      "explanation": "Satu kalimat ringkas ini merangkum tiga zona bunyi utama Mandarin sekaligus mengulas 买 (mǎi).",
+      "vocabId": "m0u03-v05"
+    },
+    {
+      "id": "m0u03-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "prompt": "Shadowing Spiral m0-u02: Transisi t (aspirasi), q (palatal+ü), ch, dan j!",
+      "targetHanzi": "他去吃鸡。",
+      "targetPinyin": "tā qù chī jī.",
+      "meaningId": "Dia pergi makan ayam.",
+      "prosodyFocus": "Tiup udara pada 他 (t), 去 (q), dan 吃 (ch), lalu tahan lembut pada 鸡 (j).",
+      "stressTokens": ["tā", "qù", "chī", "jī"],
+      "recommendedSpeed": 1.0,
+      "mascotHint": "Tiga huruf pertama berhembus kuat, huruf terakhir lembut tersenyum!",
+      "explanation": "Latihan efektif memadukan aspirasi t (m0-u02) dengan trio baru q, ch, dan j.",
+      "vocabId": "m0u03-v07"
+    },
+    {
+      "id": "m0u03-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Ulasan Spiral m0-u01: Pilih balasan alami saat ditanya rencana belanja di pasar!",
+      "scenarioContext": "Teman bertemu kamu di jalan menuju pasar pagi.",
+      "register": "neutral",
+      "interlocutorName": "Lina",
+      "interlocutorLine": {
+        "hanzi": "你好！你去买菜吗？",
+        "pinyin": "Nǐ hǎo! Nǐ qù mǎi cài ma?",
+        "meaningId": "Halo! Apakah kamu pergi membeli sayur?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "你好！去，我买菜和茶。",
+          "pinyin": "Nǐ hǎo! Qù, wǒ mǎi cài hé chá.",
+          "meaningId": "Halo! Pergi, saya membeli sayur dan teh.",
+          "appropriatenessNote": "Menjawab pertanyaan dengan ramah dan memakai sandhi ní hǎo serta kosakata unit ini."
+        },
+        {
+          "hanzi": "十个字。",
+          "pinyin": "Shí gè zì.",
+          "meaningId": "Sepuluh karakter.",
+          "appropriatenessNote": "Tidak menjawab pertanyaan belanja."
+        },
+        {
+          "hanzi": "我怕鸡。",
+          "pinyin": "Wǒ pà jī.",
+          "meaningId": "Saya takut ayam.",
+          "appropriatenessNote": "Tidak nyambung dengan pertanyaan membeli sayur."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Jawab ya dengan mengulang kata kerja 去 lalu sebutkan belanjaanmu.",
+      "explanation": "Dalam bahasa Mandarin, menjawab pertanyaan ya/tidak sangat alami dengan mengulang kata kerjanya: 去！",
+      "vocabId": "m0u03-v10"
+    },
+    {
+      "id": "m0u03-ex09",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "prompt": "Radikal manakah yang menandakan 菜 (sayur) dan 茶 (teh) berasal dari tumbuhan?",
+      "targetChar": "菜",
+      "pinyin": "cài",
+      "meaningId": "sayur / lauk",
+      "options": [
+        { "radical": "艹", "label": "Rumput / Tumbuhan", "cue": "Sayur, teh, bunga, herbal" },
+        { "radical": "鸟", "label": "Burung / Unggas", "cue": "Terdapat pada karakter 鸡" },
+        { "radical": "纟", "label": "Benang / Serat", "cue": "Terdapat pada karakter 纸" },
+        { "radical": "子", "label": "Anak", "cue": "Terdapat pada karakter 字" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Lihat dua tunas hijau yang duduk di bagian paling atas karakter.",
+      "explanation": "Radikal 艹 (rumput/tumbuhan) muncul baik di atas 菜 (sayur) maupun 茶 (teh).",
+      "vocabId": "m0u03-v05"
+    },
+    {
+      "id": "m0u03-ex10",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 四 (empat) dengan aturan masuk dulu baru tutup!",
+      "character": "四",
+      "pinyin": "sì",
+      "meaningId": "empat",
+      "radical": "囗 (Kotak)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Buat dinding kiri-atas-kanan, isi dua goresan dalam, baru tutup garis bawah.",
+      "strokes": 5,
+      "mascotHint": "Ingat aturan urutan: masuk dulu, baru tutup bawah!",
+      "explanation": "四 memakai 5 goresan dan menerapkan aturan bingkai penuh.",
+      "vocabId": "m0u03-v01"
+    },
+    {
+      "id": "m0u03-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 十 (sepuluh) dengan aturan mendatar dulu baru tegak!",
+      "character": "十",
+      "pinyin": "shí",
+      "meaningId": "sepuluh",
+      "radical": "十 (Sepuluh)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Satu garis mendatar (横) dipotong lurus oleh satu garis tegak (竖).",
+      "strokes": 2,
+      "mascotHint": "Horizontal dulu, baru vertikal!",
+      "explanation": "十 adalah contoh paling klasik dari aturan urutan goresan pertama.",
+      "vocabId": "m0u03-v02"
+    },
+    {
+      "id": "m0u03-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 七 (tujuh) dengan 2 goresan lentur!",
+      "character": "七",
+      "pinyin": "qī",
+      "meaningId": "tujuh",
+      "radical": "一 (Satu)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Tarik garis miring mendatar (横), lalu melengkung turun-kanan-naik (竖弯钩).",
+      "strokes": 2,
+      "mascotHint": "Lengkungkan kait bawah ke atas tanpa mengangkat pena.",
+      "explanation": "七 hanya 2 goresan dan sangat sering dipakai untuk berhitung.",
+      "vocabId": "m0u03-v08"
+    },
+    {
+      "id": "m0u03-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "prompt": "Latih menulis karakter 西 (barat) dengan urutan luar→dalam→tutup!",
+      "character": "西",
+      "pinyin": "xī",
+      "meaningId": "barat",
+      "radical": "襾 (Penutup)",
+      "phoneticComponent": "Piktograf tunggal",
+      "mnemonic": "Tulis atap garis atas, bangun kotak luar, isi bagian tengah, baru tutup dasar.",
+      "strokes": 6,
+      "mascotHint": "Garis penutup paling bawah selalu ditulis paling akhir.",
+      "explanation": "西 memiliki 6 goresan dan sering muncul di kata 西瓜 (semangka) dan 西边 (barat).",
+      "vocabId": "m0u03-v09"
+    },
+    {
+      "id": "m0u03-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "grammarId": "G0-05",
+      "prompt": "Temukan ejaan/cara baca Pinyin yang salah pada aturan j/q/x!",
+      "targetMeaningId": "Aturan G0-05 untuk suku kata 去 (pergi)",
+      "segments": [
+        { "hanzi": "我 (wǒ)", "pinyin": "saya" },
+        { "hanzi": "去 (kù)", "pinyin": "pergi" },
+        { "hanzi": "买菜", "pinyin": "membeli sayur" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Tulis qù dan ucapkan vokal ü bulat (qǜ)", "hanziDisplay": "qù", "pinyinDisplay": "q + ü" },
+        { "label": "Tulis qü tetap memakai dua titik", "hanziDisplay": "qü", "pinyinDisplay": "salah eja" },
+        { "label": "Tulis gù tanpa hembusan", "hanziDisplay": "gù", "pinyinDisplay": "salah konsonan" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "我去买菜。",
+      "correctedSentencePinyin": "wǒ qù mǎi cài (q dibaca dengan ü bulat)",
+      "mascotHint": "Sesudah j/q/x, titik dua pada ü dihilangkan dalam ejaan Pinyin, tetapi bunyinya tetap ü.",
+      "explanation": "Menurut aturan G0-05, 去 dieja qù (tanpa titik dua) dan diucapkan dengan vokal ü bulat berhembus.",
+      "vocabId": "m0u03-v10"
+    },
+    {
+      "id": "m0u03-ex15",
+      "stage": "3_guided_recognition",
+      "type": "audio_choice",
+      "skillDomain": "grammar",
+      "grammarId": "G0-06",
+      "prompt": "Jembatan G0-06: Bagaimana cara mengucapkan vokal 'e' pada kata 喝 (hē) & 哥 (gē)?",
+      "spokenText": "哥",
+      "spokenPinyin": "gē",
+      "options": [
+        { "label": "Mirip bunyi ɤ agak ke belakang tenggorokan (bukan 'é')", "sublabel": "gē / hē" },
+        { "label": "Persis seperti huruf 'é' pada kata 'sate'", "sublabel": "kurang tepat" },
+        { "label": "Persis seperti huruf 'o' bulat penuh", "sublabel": "kurang tepat" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Dengarkan resonansinya yang sedikit dalam, tidak tajam di depan bibir seperti 'é'.",
+      "explanation": "Sesuai catatan G0-06, huruf 'e' tunggal Mandarin dilafalkan sebagai vokal belakang ɤ (bukan 'é' bahasa Indonesia)."
+    },
+    {
+      "id": "m0u03-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "grammarId": "G0-05",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Susun kalimat tanya 'Apakah dia pergi membeli teh?' menggunakan 去 dan partikel 吗!",
+      "targetMeaningId": "Apakah dia pergi membeli teh?",
+      "spokenText": "他去买茶吗",
+      "spokenPinyin": "tā qù mǎi chá ma",
+      "wordBank": [
+        { "id": "t1", "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" },
+        { "id": "t2", "hanzi": "去", "pinyin": "qù", "meaningId": "pergi" },
+        { "id": "t3", "hanzi": "他", "pinyin": "tā", "meaningId": "dia" },
+        { "id": "t4", "hanzi": "买茶", "pinyin": "mǎi chá", "meaningId": "beli teh" }
+      ],
+      "correctOrder": ["他", "去", "买茶", "吗"],
+      "mascotHint": "Urutan: Subjek + 去 (pergi) + tindakan (买茶) + 吗.",
+      "explanation": "Menggabungkan spiral m0-u01 (吗) dan m0-u02 (他) bersama kosakata baru 去 (qù) dan 茶 (chá).",
+      "vocabId": "m0u03-v10"
+    }
+  ],
+  "videoImmersion": {
+    "title": "Belanja Empat Sayur & Tujuh Teh",
+    "settingLabel": "Pasar Pagi Bambu",
+    "settingDescription": "Lina dan Bao Laoshi berbelanja sayur, ayam, dan teh sembari melatih kontras z/c/s, zh/ch/sh, dan j/q/x.",
+    "partnerName": "Lina",
+    "partnerRole": "Teman Belanja",
+    "durationSeconds": 30,
+    "dialogue": [
+      {
+        "id": "m0u03-d1",
+        "start": 0,
+        "end": 7,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Belanja",
+        "hanzi": "你好！你去西边买菜吗？",
+        "pinyin": "Nǐ hǎo! Nǐ qù xībiān mǎi cài ma?",
+        "meaningId": "Halo! Apakah kamu pergi ke sebelah barat membeli sayur?",
+        "tokens": [
+          { "hanzi": "去", "pinyin": "qù", "meaningId": "pergi (q+ü)" },
+          { "hanzi": "西边", "pinyin": "xībiān", "meaningId": "sebelah barat (x)" },
+          { "hanzi": "买菜", "pinyin": "mǎi cài", "meaningId": "membeli sayur (c dental)" },
+          { "hanzi": "吗", "pinyin": "ma", "meaningId": "apakah" }
+        ]
+      },
+      {
+        "id": "m0u03-d2",
+        "start": 7,
+        "end": 15,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "去！我买四个菜和十张纸。",
+        "pinyin": "Qù! Wǒ mǎi sì gè cài hé shí zhāng zhǐ.",
+        "meaningId": "Pergi! Saya membeli empat sayur dan sepuluh lembar kertas.",
+        "mood": "happy",
+        "tokens": [
+          { "hanzi": "四", "pinyin": "sì", "meaningId": "empat (s rata)" },
+          { "hanzi": "菜", "pinyin": "cài", "meaningId": "sayur (c aspirasi)" },
+          { "hanzi": "十", "pinyin": "shí", "meaningId": "sepuluh (sh tekuk)" },
+          { "hanzi": "纸", "pinyin": "zhǐ", "meaningId": "kertas (zh tekuk)" }
+        ]
+      },
+      {
+        "id": "m0u03-d3",
+        "start": 15,
+        "end": 22,
+        "speaker": "A",
+        "speakerName": "Lina",
+        "speakerRole": "Teman Belanja",
+        "hanzi": "好！我也去买鸡和茶。",
+        "pinyin": "Hǎo! Wǒ yě qù mǎi jī hé chá.",
+        "meaningId": "Baik! Saya juga pergi membeli ayam dan teh.",
+        "tokens": [
+          { "hanzi": "去", "pinyin": "qù", "meaningId": "pergi (q+ü)" },
+          { "hanzi": "鸡", "pinyin": "jī", "meaningId": "ayam (j palatal)" },
+          { "hanzi": "茶", "pinyin": "chá", "meaningId": "teh (ch retrofleks)" }
+        ]
+      },
+      {
+        "id": "m0u03-d4",
+        "start": 22,
+        "end": 30,
+        "speaker": "B",
+        "speakerName": "Bao Laoshi",
+        "speakerRole": "Guru Panda",
+        "hanzi": "太好了！我们买七杯茶吧。",
+        "pinyin": "Tài hǎo le! Wǒmen mǎi qī bēi chá ba.",
+        "meaningId": "Bagus sekali! Yuk kita beli tujuh gelas teh.",
+        "mood": "teacher",
+        "tokens": [
+          { "hanzi": "七", "pinyin": "qī", "meaningId": "tujuh (q aspirasi)" },
+          { "hanzi": "茶", "pinyin": "chá", "meaningId": "teh (ch retrofleks)" }
+        ]
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "m0u03-cp1",
+        "pauseAtSeconds": 15,
+        "question": "Di kalimat Bao Laoshi, pasangan manakah yang sama-sama termasuk konsonan retrofleks (lidah menekuk)?",
+        "options": [
+          "十 (shí) dan 纸 (zhǐ)",
+          "四 (sì) dan 菜 (cài)",
+          "西 (xī) dan 去 (qù)"
+        ],
+        "correctIndex": 0,
+        "explanation": "sh pada 十 dan zh pada 纸 sama-sama membutuhkan ujung lidah yang menekuk ke langit-langit atas."
+      },
+      {
+        "id": "m0u03-cp2",
+        "pauseAtSeconds": 22,
+        "question": "Huruf manakah pada baris terakhir yang memakai aspirasi kuat di posisi bibir tersenyum?",
+        "options": [
+          "七 (qī)",
+          "鸡 (jī)",
+          "字 (zì)"
+        ],
+        "correctIndex": 0,
+        "explanation": "七 (qī) adalah konsonan palatal aspirasi 'q' yang membutuhkan hembusan udara jelas."
+      }
+    ],
+    "roleplayScenario": {
+      "scenarioId": "rp-m0-u03",
+      "title": "Misi Roleplay: Belanja Sayur, Ayam & Teh di Pasar",
+      "settingLabel": "Pasar Pagi Bambu",
+      "userRole": "Pembeli",
+      "laoshiRole": "Bao Laoshi (Teman belanja / penjual)",
+      "communicativeGoal": "Menyebutkan jumlah (四/七/十) dan barang belanjaan (菜/茶/鸡) tanpa tertukar antara z/c/s, zh/ch/sh, serta j/q/x.",
+      "register": "neutral",
+      "targetVocabIds": ["m0u03-v01", "m0u03-v02", "m0u03-v05", "m0u03-v06", "m0u03-v07", "m0u03-v08", "m0u03-v10"],
+      "targetGrammarIds": ["G0-05", "G0-06"],
+      "starterPrompt": {
+        "hanzi": "你好！你去买什么？菜还是茶？",
+        "pinyin": "Nǐ hǎo! Nǐ qù mǎi shénme? Cài háishi chá?",
+        "meaningId": "Halo! Kamu pergi membeli apa? Sayur atau teh?"
+      },
+      "suggestedOpeners": [
+        "我去买菜和茶。",
+        "我买四个菜。",
+        "他去买七个鸡。"
+      ],
+      "canDoPassCriteria": [
+        "Membedakan 四 (sì) dan 十 (shí) dengan posisi lidah tepat.",
+        "Mengucapkan 菜 (cài) dan 茶 (chá) secara kontras jelas.",
+        "Melafalkan 去 (qù) sebagai q + ü bulat serta membedakan 鸡 (jī) vs 七 (qī)."
+      ],
+      "targetTurns": 3
+    }
+  }
+}

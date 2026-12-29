@@ -8,8 +8,12 @@ import {
   UnitCompletionSummary,
   UnitData,
 } from '../../types/app';
+import { UnitDataV2 } from '../../types/curriculum';
 import { stopAllAudio } from '../../utils/audioPlayer';
-import { computeUnitSummary } from '../../utils/lessonHelpers';
+import {
+  computeSkillDomainScores,
+  computeUnitSummary,
+} from '../../utils/lessonHelpers';
 import { qualityFromQuizResult } from '../../utils/srsEngine';
 import { TactileButton } from '../ui/TactileButton';
 import { LexicalWarmupStage } from './LexicalWarmupStage';
@@ -19,23 +23,25 @@ import { UnitCelebration } from './UnitCelebration';
 import { VideoImmersionPlayer } from './VideoImmersionPlayer';
 
 interface UnitPlayerProps {
-  unit: UnitData;
+  unit: UnitData | UnitDataV2;
   onClose: () => void;
   onGoToReview: () => void;
 }
 
 type LessonPhase =
-  | 'warmup'
+  | 'vocab_a'
+  | 'vocab_b'
   | 'teacher_talk'
   | 'quiz'
   | 'video_immersion'
   | 'celebration';
 
 const PHASE_STAGE_LABELS: Record<LessonPhase, string> = {
-  warmup: 'Tahap 1 · Kosakata & Radikal',
-  teacher_talk: 'Tahap 2 · Teacher Talk',
-  quiz: 'Tahap 3 & 4 · Kuis Interaktif',
-  video_immersion: 'Tahap 5 · Video Immersion (Boss Level)',
+  vocab_a: 'Sesi 1 · Kosakata A',
+  vocab_b: 'Sesi 2 · Kosakata B',
+  teacher_talk: 'Sesi 3 · Teacher Talk',
+  quiz: 'Sesi 4 · Latihan Terpadu',
+  video_immersion: 'Sesi 5 · Immersion & Roleplay',
   celebration: 'Selebrasi Lulus Unit',
 };
 
@@ -50,15 +56,17 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
     loseHeart,
     refillHearts,
     completeUnit,
+    markUnitSessionDone,
     recordSrsReview,
   } = useUserData();
+  const unitV2 = 'sessions' in unit ? unit : null;
   const {
     setActiveUnitContext,
     setActiveStageLabel,
     recordExerciseAttempt,
   } = useLearningContext();
 
-  const [phase, setPhase] = useState<LessonPhase>('warmup');
+  const [phase, setPhase] = useState<LessonPhase>('vocab_a');
   const [warmupIdx, setWarmupIdx] = useState(0);
   const [quizIdx, setQuizIdx] = useState(0);
   const [quizOutcomes, setQuizOutcomes] = useState<QuizAttemptOutcome[]>([]);
@@ -66,9 +74,13 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
   const [summary, setSummary] = useState<UnitCompletionSummary | null>(null);
   const scrollContainerRef = React.useRef<HTMLDivElement | null>(null);
 
+  const midpoint = Math.ceil(unit.vocabulary.length / 2);
+  const vocabA = useMemo(() => unit.vocabulary.slice(0, midpoint), [unit.vocabulary, midpoint]);
+  const vocabB = useMemo(() => unit.vocabulary.slice(midpoint), [unit.vocabulary, midpoint]);
+
   // Keep global LearningContext synchronized with active unit & stage
   useEffect(() => {
-    setActiveUnitContext(unit, PHASE_STAGE_LABELS.warmup);
+    setActiveUnitContext(unit, PHASE_STAGE_LABELS.vocab_a);
     return () => {
       setActiveUnitContext(null);
     };
@@ -100,22 +112,24 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
     id: Exclude<LessonPhase, 'celebration'>;
     shortLabel: string;
   }[] = [
-    { id: 'warmup', shortLabel: '1. Kartu' },
-    { id: 'teacher_talk', shortLabel: '2. Teacher Talk' },
-    { id: 'quiz', shortLabel: '3. Kuis' },
-    { id: 'video_immersion', shortLabel: '4. Immersion' },
+    { id: 'vocab_a', shortLabel: '1. Kosakata A' },
+    { id: 'vocab_b', shortLabel: '2. Kosakata B' },
+    { id: 'teacher_talk', shortLabel: '3. Teacher Talk' },
+    { id: 'quiz', shortLabel: '4. Latihan' },
+    { id: 'video_immersion', shortLabel: '5. Immersion & Roleplay' },
   ];
 
   const totalSteps = unit.vocabulary.length + 1 + unit.exercises.length + 1;
   const completedSteps = useMemo(() => {
-    if (phase === 'warmup') return warmupIdx;
+    if (phase === 'vocab_a') return warmupIdx;
+    if (phase === 'vocab_b') return vocabA.length + warmupIdx;
     if (phase === 'teacher_talk') return unit.vocabulary.length;
     if (phase === 'quiz') return unit.vocabulary.length + 1 + quizIdx;
     if (phase === 'video_immersion') {
       return unit.vocabulary.length + 1 + unit.exercises.length;
     }
     return totalSteps;
-  }, [phase, warmupIdx, quizIdx, unit.vocabulary.length, unit.exercises.length, totalSteps]);
+  }, [phase, warmupIdx, quizIdx, vocabA.length, unit.vocabulary.length, unit.exercises.length, totalSteps]);
 
   const progressPercent = Math.min(
     100,
@@ -165,6 +179,9 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
 
   const handleFinishQuiz = (outcomes: QuizAttemptOutcome[]) => {
     setQuizOutcomes(outcomes);
+    if (unitV2) {
+      markUnitSessionDone(unit.unitId, unitV2.hsk3Band, 's4');
+    }
     stopAllAudio();
     setPhase('video_immersion');
   };
@@ -177,7 +194,14 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
     );
     const quizXpAlreadyAwarded = quizOutcomes.reduce((acc, o) => acc + o.xpEarned, 0);
     const bonusToCredit = Math.max(0, computed.totalXpEarned - quizXpAlreadyAwarded);
-    completeUnit(unit.unitId, bonusToCredit, unit.vocabulary);
+    if (unitV2) {
+      markUnitSessionDone(unit.unitId, unitV2.hsk3Band, 's5');
+    }
+    completeUnit(unit.unitId, bonusToCredit, unit.vocabulary, {
+      accuracyPercent: computed.accuracyPercent,
+      hsk3Band: unitV2?.hsk3Band,
+      skillScores: unitV2 ? computeSkillDomainScores(quizOutcomes) : undefined,
+    });
     setSummary(computed);
     setPhase('celebration');
   };
@@ -188,11 +212,11 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
       role="dialog"
       aria-modal="true"
       aria-label={`Pelajaran ${unit.unitCode}: ${unit.title}`}
-      className="fixed inset-0 z-50 bg-cream-50 sm:bg-cream-200 flex justify-center overflow-y-auto overflow-x-hidden"
+      className="fixed inset-0 z-50 bg-cream-50 lg:bg-cream-200 flex justify-center overflow-y-auto overflow-x-hidden"
     >
-      <div className="relative w-full max-w-[430px] min-h-full h-max bg-cream-50 flex flex-col sm:border-x-2 sm:border-cream-300 overflow-x-clip">
+      <div className="relative w-full max-w-5xl min-h-dvh h-max bg-cream-50 flex flex-col lg:border-x-2 lg:border-cream-300 lg:shadow-[0_12px_48px_rgba(31,43,36,0.08)] overflow-x-clip">
         {/* Full-Screen Lesson Top Bar */}
-        <header className="sticky top-0 z-30 bg-cream-50 border-b border-cream-300 px-4 py-2.5 space-y-2">
+        <header className="sticky top-0 z-30 bg-cream-50/95 backdrop-blur-md border-b border-cream-300 px-4 sm:px-6 py-2.5 space-y-2">
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -235,11 +259,11 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
             </div>
           </div>
 
-          {/* Interactive 4-Stage Navigation Strip */}
+          {/* Interactive 5-Session Navigation Strip */}
           {phase !== 'celebration' && (
             <nav
-              aria-label="Tahap pelajaran"
-              className="grid grid-cols-4 gap-1 pt-0.5"
+              aria-label="Navigasi 5 sesi pelajaran"
+              className="flex md:grid md:grid-cols-5 gap-1.5 pt-0.5 overflow-x-auto pb-0.5"
             >
               {STAGE_NAV_ITEMS.map((item) => {
                 const isCurrent = phase === item.id;
@@ -249,7 +273,7 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
                     type="button"
                     onClick={() => handleJumpToPhase(item.id)}
                     aria-current={isCurrent ? 'step' : undefined}
-                    className={`min-h-[30px] px-1.5 py-1 rounded-xl text-[11px] font-bold truncate transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bamboo-500 ${
+                    className={`min-h-[32px] px-2.5 py-1 rounded-xl text-[11px] font-bold whitespace-nowrap shrink-0 md:truncate transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bamboo-500 ${
                       isCurrent
                         ? 'bg-bamboo-500 text-white border border-bamboo-600'
                         : 'bg-white text-ink-600 border border-cream-300 hover:bg-cream-100'
@@ -264,12 +288,36 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
         </header>
 
         {/* Stage Viewport */}
-        <div className="flex-1 flex flex-col px-4 pt-4">
-          {phase === 'warmup' && (
+        <div className="flex-1 flex flex-col px-4 sm:px-6 pt-5 pb-6">
+          {phase === 'vocab_a' && (
             <LexicalWarmupStage
-              vocabulary={unit.vocabulary}
-              onCardStepChange={setWarmupIdx}
+              vocabulary={vocabA}
+              sessionLabel="Sesi 1 · Kosakata A"
+              sessionTitle={unitV2?.sessions[0]?.title ?? 'Kenali Bentuk & Nada'}
+              nextButtonLabel="Lanjut ke Kosakata B"
+              onCardStepChange={(idx) => setWarmupIdx(idx)}
               onCompleteStage={() => {
+                if (unitV2) {
+                  markUnitSessionDone(unit.unitId, unitV2.hsk3Band, 's1');
+                }
+                setWarmupIdx(0);
+                stopAllAudio();
+                setPhase(vocabB.length > 0 ? 'vocab_b' : 'teacher_talk');
+              }}
+            />
+          )}
+
+          {phase === 'vocab_b' && (
+            <LexicalWarmupStage
+              vocabulary={vocabB.length > 0 ? vocabB : vocabA}
+              sessionLabel="Sesi 2 · Kosakata B"
+              sessionTitle={unitV2?.sessions[1]?.title ?? 'Lanjutan Kosakata & Radikal'}
+              nextButtonLabel="Lanjut ke Teacher Talk"
+              onCardStepChange={(idx) => setWarmupIdx(idx)}
+              onCompleteStage={() => {
+                if (unitV2) {
+                  markUnitSessionDone(unit.unitId, unitV2.hsk3Band, 's2');
+                }
                 stopAllAudio();
                 setPhase('teacher_talk');
               }}
@@ -280,6 +328,9 @@ export const UnitPlayer: React.FC<UnitPlayerProps> = ({
             <TeacherTalkView
               data={unit.teacherTalk}
               onCompleteStage={() => {
+                if (unitV2) {
+                  markUnitSessionDone(unit.unitId, unitV2.hsk3Band, 's3');
+                }
                 stopAllAudio();
                 setPhase('quiz');
               }}

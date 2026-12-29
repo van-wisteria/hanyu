@@ -1,0 +1,399 @@
+{
+  "checkpointId": "m0-cp-01",
+  "levelId": "M0",
+  "blockId": "m0-b01",
+  "hsk3Band": 0,
+  "cefrLevel": "Pre-A1",
+  "title": "Pos Evaluasi M0-1: Tes Telinga & Kontras Bunyi",
+  "isLevelFinalExam": false,
+  "sourceUnitIds": ["m0-u01", "m0-u02", "m0-u03"],
+  "passAccuracyPercent": 75,
+  "exercises": [
+    {
+      "id": "m0cp01-ex01",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-01",
+      "prompt": "Dengarkan audio. Apakah yang diucapkan Bao Laoshi Nada 1 (datar tinggi) atau Nada 3 (rendah dalam)?",
+      "spokenText": "妈",
+      "spokenPinyin": "mā",
+      "contrastLabel": "Nada 1 vs Nada 3",
+      "pairOptions": [
+        { "hanzi": "妈", "pinyin": "mā", "meaningId": "ibu" },
+        { "hanzi": "马", "pinyin": "mǎ", "meaningId": "kuda" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Suara datar dan stabil di atas adalah ciri Nada 1.",
+      "explanation": "妈 (mā) menggunakan Nada 1 (datar tinggi 5-5), berbeda dari 马 (mǎ) yang rendah dan bergetar di dasar suara.",
+      "vocabId": "m0u01-v01"
+    },
+    {
+      "id": "m0cp01-ex02",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-01",
+      "prompt": "Pasangan paling rawan di pasar! Mana yang terdengar: 'membeli' (Nada 3) atau 'menjual' (Nada 4)?",
+      "spokenText": "卖",
+      "spokenPinyin": "mài",
+      "contrastLabel": "Nada 3 vs Nada 4",
+      "pairOptions": [
+        { "hanzi": "买", "pinyin": "mǎi", "meaningId": "membeli" },
+        { "hanzi": "卖", "pinyin": "mài", "meaningId": "menjual" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Perhatikan jatuhnya nada yang tajam dan singkat seperti menyuruh tegas.",
+      "explanation": "卖 (mài) jatuh tajam (Nada 4), sedangkan 买 (mǎi) turun rendah dan tertahan (Nada 3).",
+      "vocabId": "m0u01-v04"
+    },
+    {
+      "id": "m0cp01-ex03",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "Tes letupan udara! Pilih suku kata yang sesuai dengan audio yang terdengar.",
+      "spokenText": "八",
+      "spokenPinyin": "bā",
+      "contrastLabel": "b vs p (aspirasi)",
+      "pairOptions": [
+        { "hanzi": "八", "pinyin": "bā", "meaningId": "delapan" },
+        { "hanzi": "趴", "pinyin": "pā", "meaningId": "tengkurap" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Jika tidak ada semburan angin keras, itu pasti konsonan tidak teraspirasi.",
+      "explanation": "八 (bā) tidak memiliki hembusan angin kuat (b), berbeda dari 趴 (pā) yang wajib menyemburkan udara.",
+      "vocabId": "m0u02-v01"
+    },
+    {
+      "id": "m0cp01-ex04",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "Fokus pada hembusan angin kuat setelah konsonan! Mana yang diucapkan?",
+      "spokenText": "踏",
+      "spokenPinyin": "tà",
+      "contrastLabel": "d vs t (aspirasi)",
+      "pairOptions": [
+        { "hanzi": "大", "pinyin": "dà", "meaningId": "besar" },
+        { "hanzi": "踏", "pinyin": "tà", "meaningId": "menginjak" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Bayangkan ada tisu di depan mulut yang bergerak tertiup angin.",
+      "explanation": "踏 (tà) diawali konsonan t teraspirasi dengan letupan angin kuat, kontras dengan 大 (dà) yang lembut tanpa udara.",
+      "vocabId": "m0u02-v03"
+    },
+    {
+      "id": "m0cp01-ex05",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-05",
+      "prompt": "Angka paling sering tertukar! Apakah kamu mendengar 四 (4) atau 十 (10)?",
+      "spokenText": "十",
+      "spokenPinyin": "shí",
+      "contrastLabel": "s vs sh (retrofleks)",
+      "pairOptions": [
+        { "hanzi": "四", "pinyin": "sì", "meaningId": "empat" },
+        { "hanzi": "十", "pinyin": "shí", "meaningId": "sepuluh" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Dengarkan bunyi 'sh' tebal yang lidahnya ditarik sedikit ke langit-langit plus nada naik.",
+      "explanation": "十 (shí) memakai retrofleks sh (lidah melengkung ke atas) dengan Nada 2 naik, sedangkan 四 (sì) memakai s datar depan dengan Nada 4.",
+      "vocabId": "m0u03-v02"
+    },
+    {
+      "id": "m0cp01-ex06",
+      "stage": "3_guided_recognition",
+      "type": "minimal_pair_tone",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-06",
+      "prompt": "Tes bunyi palatal halus! Mana yang terdengar pada audio ini?",
+      "spokenText": "七",
+      "spokenPinyin": "qī",
+      "contrastLabel": "j vs q (aspirasi palatal)",
+      "pairOptions": [
+        { "hanzi": "鸡", "pinyin": "jī", "meaningId": "ayam" },
+        { "hanzi": "七", "pinyin": "qī", "meaningId": "tujuh" }
+      ],
+      "correctIndex": 1,
+      "mascotHint": "Bunyi q terdengar seperti desis tipis berangin kuat di belakang gigi bawah.",
+      "explanation": "七 (qī) membawa aspirasi palatal q (berangin tajam), berbeda dengan 鸡 (jī) yang tidak teraspirasi.",
+      "vocabId": "m0u03-v08"
+    },
+    {
+      "id": "m0cp01-ex07",
+      "stage": "4_controlled_production",
+      "type": "shadowing_drill",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-02",
+      "prompt": "Tirukan sapaan hangat ini dengan sandhi 你好 (ní hǎo) dan nada netral ringan pada kata keluarga.",
+      "targetHanzi": "你好，爸爸妈妈！",
+      "targetPinyin": "Nǐ hǎo, bàba māma!",
+      "meaningId": "Halo, Ayah dan Ibu!",
+      "prosodyFocus": "Ucapkan 你 naik (ní) sebelum 好 (hǎo), lalu ringankan suku kata kedua pada bàba dan māma.",
+      "stressTokens": ["你好", "爸爸", "妈妈"],
+      "recommendedSpeed": 0.75,
+      "mascotHint": "Jangan tekan suku kata kedua 'ba' dan 'ma' terlalu keras—biarkan mengalir santai.",
+      "explanation": "Kalimat ini menggabungkan dua kunci Blok 1: tone sandhi 3+3→2+3 pada 你好 dan nada netral ringan pada reduplikasi keluarga 爸爸妈妈."
+    },
+    {
+      "id": "m0cp01-ex08",
+      "stage": "4_controlled_production",
+      "type": "conversational_turn",
+      "skillDomain": "listening_speaking",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-05",
+      "prompt": "Pilih balasan paling alami saat penjual di pasar menyapa dan menanyakan belanjaanmu.",
+      "scenarioContext": "Di kios sayur pagi hari bersama Bao Laoshi.",
+      "register": "spoken",
+      "interlocutorName": "Penjual Pasar",
+      "interlocutorLine": {
+        "hanzi": "你好！今天要买什么？",
+        "pinyin": "Nǐ hǎo! Jīntiān yào mǎi shénme?",
+        "meaningId": "Halo! Hari ini mau beli apa?"
+      },
+      "responseOptions": [
+        {
+          "hanzi": "你好！我要买菜。",
+          "pinyin": "Nǐ hǎo! Wǒ yào mǎi cài.",
+          "meaningId": "Halo! Saya mau membeli sayur.",
+          "appropriatenessNote": "Sopan, jelas, dan melatih bunyi aspirasi c + Nada 3 pada 买."
+        },
+        {
+          "hanzi": "你好！我要卖菜。",
+          "pinyin": "Nǐ hǎo! Wǒ yào mài cài.",
+          "meaningId": "Halo! Saya mau menjual sayur.",
+          "appropriatenessNote": "Salah nada: 卖 (mài) artinya menjual, padahal kamu pembeli."
+        },
+        {
+          "hanzi": "四十！",
+          "pinyin": "Sìshí!",
+          "meaningId": "Empat puluh!",
+          "appropriatenessNote": "Tidak nyambung karena penjual belum menyebutkan harga."
+        }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Pastikan memakai 买 (mǎi, Nada 3) untuk membeli, bukan 卖 (mài, Nada 4).",
+      "explanation": "Jawaban tepat adalah 你好！我要买菜。 Karena nada 买 berbeda dari 卖, pengucapan akurat mencegah salah paham saat transaksi."
+    },
+    {
+      "id": "m0cp01-ex09",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "prompt": "Pilih radikal penunjuk makna untuk karakter 怕 (takut).",
+      "targetChar": "怕",
+      "pinyin": "pà",
+      "meaningId": "takut",
+      "options": [
+        { "radical": "忄", "label": "Shùxīnpáng", "cue": "Hati berdiri / perasaan" },
+        { "radical": "女", "label": "Nǚzìpáng", "cue": "Perempuan / keluarga" },
+        { "radical": "口", "label": "Kǒuzìpáng", "cue": "Mulut / bunyi" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Rasa takut selalu berhubungan dengan hati.",
+      "explanation": "Radikal 忄 (bentuk samping dari 心, hati) menandai bahwa 怕 berkaitan dengan emosi/perasaan. Komponen kanannya 白 memberi petunjuk bunyi."
+    },
+    {
+      "id": "m0cp01-ex10",
+      "stage": "3_guided_recognition",
+      "type": "radical_match",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "prompt": "Identifikasi radikal di bagian atas karakter 菜 (sayur/hidangan).",
+      "targetChar": "菜",
+      "pinyin": "cài",
+      "meaningId": "sayuran / hidangan",
+      "options": [
+        { "radical": "艹", "label": "Cǎozìtóu", "cue": "Rumput / tumbuhan" },
+        { "radical": "木", "label": "Mùzìpáng", "cue": "Pohon / kayu" },
+        { "radical": "氵", "label": "Sāndiǎnshuǐ", "cue": "Air / cairan" }
+      ],
+      "correctIndex": 0,
+      "mascotHint": "Lihat 'atap daun' di bagian paling atas karakter 菜.",
+      "explanation": "Radikal 艹 (cǎozìtóu) di atas 菜 menandakan kategori tumbuhan/sayuran—sama seperti pada 茶 (téh)."
+    },
+    {
+      "id": "m0cp01-ex11",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "prompt": "Uji tulis Blok 1: tuliskan karakter 马 (kuda) dengan urutan goresan yang benar.",
+      "character": "马",
+      "pinyin": "mǎ",
+      "meaningId": "kuda",
+      "radical": "马",
+      "phoneticComponent": "—",
+      "mnemonic": "Seperti kuda ramping dengan leher tegak, kaki ditekuk ke bawah, lalu garis lurus mendatar sebagai lantai.",
+      "strokes": 3,
+      "mascotHint": "Tutup dengan garis horizontal paling bawah dari kiri ke kanan.",
+      "explanation": "Karakter 马 (mǎ) terdiri dari 3 goresan dasar dan sering muncul sebagai komponen bunyi di kata seperti 妈 (mā) dan 吗 (ma).",
+      "vocabId": "m0u01-v02"
+    },
+    {
+      "id": "m0cp01-ex12",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "prompt": "Uji tulis Blok 1: tuliskan karakter 大 (besar) dengan 3 goresan seimbang.",
+      "character": "大",
+      "pinyin": "dà",
+      "meaningId": "besar",
+      "radical": "大",
+      "phoneticComponent": "—",
+      "mnemonic": "Bayangkan orang berdiri tegak sambil merentangkan kedua tangannya selebar mungkin untuk menunjukkan ukuran besar.",
+      "strokes": 3,
+      "mascotHint": "Goresan horizontal dulu, lalu miring ke kiri, terakhir miring ke kanan.",
+      "explanation": "大 (dà) terdiri dari 3 goresan dan merupakan fondasi visual untuk banyak karakter lain seperti 太 (terlalu) dan 天 (langit/hari).",
+      "vocabId": "m0u02-v03"
+    },
+    {
+      "id": "m0cp01-ex13",
+      "stage": "4_controlled_production",
+      "type": "hanzi_stroke_practice",
+      "skillDomain": "hanzi",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "prompt": "Uji tulis Blok 1: tuliskan angka 七 (tujuh) dengan 2 goresan mantap.",
+      "character": "七",
+      "pinyin": "qī",
+      "meaningId": "tujuh",
+      "radical": "一",
+      "phoneticComponent": "—",
+      "mnemonic": "Satu garis melintang agak naik, lalu disilang dengan kait lengkung ke kanan.",
+      "strokes": 2,
+      "mascotHint": "Pastikan sudut lengkungan bawah terlihat luwes sebelum kait naik.",
+      "explanation": "七 (qī) hanya memiliki 2 goresan dan penting dikuasai untuk menyebutkan harga serta jam bersama 四 dan 十.",
+      "vocabId": "m0u03-v08"
+    },
+    {
+      "id": "m0cp01-ex14",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u01",
+      "grammarId": "G0-02",
+      "prompt": "Temukan bagian pelafalan yang belum menerapkan aturan Tone Sandhi (3 + 3 → 2 + 3)!",
+      "targetMeaningId": "Halo, kamu baik-baik saja?",
+      "segments": [
+        { "hanzi": "你", "pinyin": "nǐ (dilafalkan rendah)" },
+        { "hanzi": "好", "pinyin": "hǎo" },
+        { "hanzi": "吗", "pinyin": "ma" }
+      ],
+      "errorSegmentIndex": 0,
+      "correctionOptions": [
+        { "label": "Ubah lafal menjadi Nada 2 naik", "hanziDisplay": "你", "pinyinDisplay": "ní" },
+        { "label": "Ubah menjadi Nada 4 tegas", "hanziDisplay": "你", "pinyinDisplay": "nì" },
+        { "label": "Hapus suku kata 你", "hanziDisplay": "—", "isDelete": true }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "你好吗？",
+      "correctedSentencePinyin": "Ní hǎo ma?",
+      "mascotHint": "Saat dua Nada 3 bertemu berurutan, yang pertama berubah bunyi saat diucapkan.",
+      "explanation": "Meski ditulis nǐ hǎo, secara lisan wajib mengikuti tone sandhi 3 + 3 → 2 + 3 sehingga terdengar ní hǎo ma."
+    },
+    {
+      "id": "m0cp01-ex15",
+      "stage": "3_guided_recognition",
+      "type": "error_spotting",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u02",
+      "grammarId": "G0-03",
+      "prompt": "Kalimat ini bermaksud 'Apakah dia takut?'. Temukan karakter yang salah akibat tertukar konsonan b/p!",
+      "targetMeaningId": "Apakah dia takut?",
+      "segments": [
+        { "hanzi": "他", "pinyin": "tā" },
+        { "hanzi": "爸", "pinyin": "bà" },
+        { "hanzi": "吗", "pinyin": "ma" }
+      ],
+      "errorSegmentIndex": 1,
+      "correctionOptions": [
+        { "label": "Ganti dengan 怕 (pà = takut)", "hanziDisplay": "怕", "pinyinDisplay": "pà" },
+        { "label": "Ganti dengan 八 (bā = delapan)", "hanziDisplay": "八", "pinyinDisplay": "bā" },
+        { "label": "Ganti dengan 大 (dà = besar)", "hanziDisplay": "大", "pinyinDisplay": "dà" }
+      ],
+      "correctOptionIndex": 0,
+      "correctedSentenceHanzi": "他怕吗？",
+      "correctedSentencePinyin": "Tā pà ma?",
+      "mascotHint": "Kata 'takut' memakai konsonan p teraspirasi dan radikal hati 忄.",
+      "explanation": "爸 (bà) berarti ayah, sedangkan 怕 (pà) berarti takut. Kontras b/p mengubah makna total sebuah kalimat."
+    },
+    {
+      "id": "m0cp01-ex16",
+      "stage": "4_controlled_production",
+      "type": "sentence_builder",
+      "skillDomain": "grammar",
+      "isSpiralReview": true,
+      "sourceUnitId": "m0-u03",
+      "grammarId": "G0-06",
+      "prompt": "Susun kalimat tanya Mandarin yang benar: 'Apakah dia pergi membeli teh?'",
+      "targetMeaningId": "Apakah dia pergi membeli teh?",
+      "spokenText": "他去买茶吗？",
+      "spokenPinyin": "Tā qù mǎi chá ma?",
+      "wordBank": [
+        { "id": "wb-1", "hanzi": "他", "pinyin": "tā", "meaningId": "dia" },
+        { "id": "wb-2", "hanzi": "去", "pinyin": "qù", "meaningId": "pergi" },
+        { "id": "wb-3", "hanzi": "买茶", "pinyin": "mǎi chá", "meaningId": "membeli teh" },
+        { "id": "wb-4", "hanzi": "吗", "pinyin": "ma", "meaningId": "partikel tanya" }
+      ],
+      "correctOrder": ["他", "去", "买茶", "吗"],
+      "mascotHint": "Mulai dengan subjek 他, lalu kata kerja pergi 去, objek 买茶, dan tutup dengan 吗.",
+      "explanation": "Pola dasar SVO + 吗 sangat stabil: 他 (subjek) + 去 (pergi) + 买茶 (membeli teh) + 吗 (apakah)."
+    }
+  ],
+  "roleplayMission": {
+    "scenarioId": "rp-m0-cp-01",
+    "title": "Tes Percakapan Blok 1: Menyapa Keluarga & Belanja di Pasar",
+    "settingLabel": "Pasar Pagi · Beijing",
+    "userRole": "Pembeli pemula yang ramah",
+    "laoshiRole": "Bao Laoshi (Penjual Pasar & Penguji Blok 1)",
+    "communicativeGoal": "Sapa penjual dengan nada alami (termasuk sandhi 你好), sebutkan barang yang ingin dibeli (sayur/teh) dan jumlah (4/7/10), tanpa menukar 买/卖 atau 四/十.",
+    "register": "spoken",
+    "targetVocabIds": ["m0u01-v01", "m0u01-v04", "m0u02-v01", "m0u03-v01", "m0u03-v02", "m0u03-v06", "m0u03-v07"],
+    "targetGrammarIds": ["G0-01", "G0-02", "G0-03", "G0-05", "G0-06"],
+    "starterPrompt": {
+      "hanzi": "你好！欢迎光临！你今天要买什么？茶还是菜？",
+      "pinyin": "Nǐ hǎo! Huānyíng guānglín! Nǐ jīntiān yào mǎi shénme? Chá háishi cài?",
+      "meaningId": "Halo! Selamat datang! Hari ini kamu mau beli apa? Teh atau sayur?"
+    },
+    "suggestedOpeners": [
+      "你好！我要买茶。",
+      "你好！我要买菜。",
+      "四个还是十个？"
+    ],
+    "canDoPassCriteria": [
+      "Melafalkan sapaan 你好 dengan transisi sandhi ní hǎo yang halus.",
+      "Membedakan 买 (membeli) dan 卖 (menjual) secara tepat dalam balasan.",
+      "Menyebutkan angka 四 (4), 七 (7), atau 十 (10) dengan posisi lidah s/sh/q yang jelas.",
+      "Menyelesaikan minimal 3 giliran percakapan secara santun bersama Bao Laoshi."
+    ],
+    "targetTurns": 3
+  }
+}

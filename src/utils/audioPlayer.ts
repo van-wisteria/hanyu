@@ -1,18 +1,7 @@
-import {
-  GeminiTtsVoice,
-  TtsStylePreset,
-  buildTtsCacheKey,
-  normalizeTtsLanguage,
-} from './ttsConfig';
+import { GeminiTtsVoice, TtsStylePreset } from './ttsConfig';
 
 let currentAudioElement: HTMLAudioElement | null = null;
 let playbackToken = 0;
-
-// Bounded client-side Blob URL cache + persistent CacheStorage so reloads never re-spend quota
-const MAX_CLIENT_AUDIO_CACHE = 80;
-const BROWSER_TTS_CACHE_NAME = 'hanyu-tts-wav-v1';
-const clientAudioUrlCache = new Map<string, string>();
-const clientInFlightFetches = new Map<string, Promise<string>>();
 
 export interface SpeakOptions {
   rate?: number;
@@ -25,68 +14,8 @@ export interface SpeakOptions {
   onError?: (message: string) => void;
 }
 
-export interface FetchTtsParams {
-  text: string;
-  lang?: string;
-  voice?: GeminiTtsVoice;
-  stylePreset?: TtsStylePreset;
-}
-
-function getPersistentCacheRequestUrl(cacheKey: string): string {
-  return `https://hanyu-tts-cache.local/${encodeURIComponent(cacheKey)}`;
-}
-
-async function readPersistentAudioBlob(cacheKey: string): Promise<Blob | null> {
-  if (typeof window === 'undefined' || !('caches' in window)) return null;
-  try {
-    const cache = await window.caches.open(BROWSER_TTS_CACHE_NAME);
-    const matched = await cache.match(getPersistentCacheRequestUrl(cacheKey));
-    if (!matched) return null;
-    const blob = await matched.blob();
-    return blob.size > 0 ? blob : null;
-  } catch {
-    return null;
-  }
-}
-
-async function writePersistentAudioBlob(cacheKey: string, blob: Blob): Promise<void> {
-  if (typeof window === 'undefined' || !('caches' in window)) return;
-  try {
-    const cache = await window.caches.open(BROWSER_TTS_CACHE_NAME);
-    await cache.put(
-      getPersistentCacheRequestUrl(cacheKey),
-      new Response(blob, {
-        headers: { 'Content-Type': 'audio/wav' },
-      })
-    );
-  } catch {
-    // Ignore storage quota / private-browsing CacheStorage restrictions
-  }
-}
-
-function storeClientAudioUrl(key: string, blobUrl: string): void {
-  if (clientAudioUrlCache.has(key)) {
-    clientAudioUrlCache.delete(key);
-  }
-  clientAudioUrlCache.set(key, blobUrl);
-  if (clientAudioUrlCache.size > MAX_CLIENT_AUDIO_CACHE) {
-    const oldestKey = clientAudioUrlCache.keys().next().value;
-    if (oldestKey) {
-      const oldestUrl = clientAudioUrlCache.get(oldestKey);
-      clientAudioUrlCache.delete(oldestKey);
-      if (oldestUrl) {
-        try {
-          URL.revokeObjectURL(oldestUrl);
-        } catch {
-          // ignore revoke errors
-        }
-      }
-    }
-  }
-}
-
 /**
- * Stop any active audio playback and invalidate any in-flight play request.
+ * Stop any active static audio element or Web Speech API utterance.
  */
 export function stopAllAudio(): void {
   playbackToken += 1;
@@ -110,94 +39,165 @@ export function stopAllAudio(): void {
   }
 }
 
-/**
- * Fetch (or retrieve from memory / persistent browser cache) a natural Gemini AI Studio TTS WAV Blob URL.
- */
-export async function fetchTtsAudioUrl(params: FetchTtsParams): Promise<string> {
-  const cleanText = params.text.trim();
-  if (!cleanText) {
-    throw new Error('Teks audio kosong.');
-  }
+function normalizeBrowserSpeechLang(lang?: string): string {
+  const raw = (lang ?? 'zh-CN').trim().toLowerCase();
+  if (raw.startsWith('id')) return 'id-ID';
+  if (raw === 'cmn-cn' || raw.startsWith('zh')) return 'zh-CN';
+  return lang?.trim() || 'zh-CN';
+}
 
-  const language = normalizeTtsLanguage(params.lang);
-  const voice: GeminiTtsVoice = params.voice ?? 'Puck';
-  const stylePreset: TtsStylePreset =
-    params.stylePreset ?? (language === 'id-ID' ? 'indonesian_podcast' : 'mandarin_tutor');
+function pickBestBrowserVoice(targetLang: string): SpeechSynthesisVoice | null {
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return null;
+  const voices = window.speechSynthesis.getVoices();
+  if (!voices.length) return null;
 
-  const cacheKey = buildTtsCacheKey({
-    text: cleanText,
-    language,
-    voice,
-    stylePreset,
-  });
+  const lowerTarget = targetLang.toLowerCase();
+  const baseLang = lowerTarget.split('-')[0];
 
-  const cachedUrl = clientAudioUrlCache.get(cacheKey);
-  if (cachedUrl) {
-    storeClientAudioUrl(cacheKey, cachedUrl);
-    return cachedUrl;
-  }
-
-  const existingPromise = clientInFlightFetches.get(cacheKey);
-  if (existingPromise) {
-    return existingPromise;
-  }
-
-  const fetchPromise = (async () => {
-    // 1. Check persistent browser CacheStorage before touching the network
-    const persistedBlob = await readPersistentAudioBlob(cacheKey);
-    if (persistedBlob) {
-      const persistedUrl = URL.createObjectURL(persistedBlob);
-      storeClientAudioUrl(cacheKey, persistedUrl);
-      return persistedUrl;
-    }
-
-    // 2. Fetch natural neural WAV from /api/tts
-    const res = await fetch('/api/tts', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        text: cleanText,
-        lang: language,
-        voice,
-        stylePreset,
-      }),
-    });
-
-    if (!res.ok) {
-      let errMsg = 'Gagal memuat suara AI Studio.';
-      try {
-        const errJson = (await res.json()) as { error?: string };
-        if (errJson?.error) errMsg = errJson.error;
-      } catch {
-        // non-JSON response
-      }
-      throw new Error(errMsg);
-    }
-
-    const blob = await res.blob();
-    if (!blob || blob.size === 0) {
-      throw new Error('File audio AI Studio kosong.');
-    }
-
-    void writePersistentAudioBlob(cacheKey, blob);
-    const blobUrl = URL.createObjectURL(blob);
-    storeClientAudioUrl(cacheKey, blobUrl);
-    return blobUrl;
-  })().finally(() => {
-    clientInFlightFetches.delete(cacheKey);
-  });
-
-  clientInFlightFetches.set(cacheKey, fetchPromise);
-  return fetchPromise;
+  return (
+    voices.find((v) => v.lang.toLowerCase() === lowerTarget) ??
+    voices.find((v) => v.lang.toLowerCase().startsWith(baseLang)) ??
+    null
+  );
 }
 
 /**
- * Play Mandarin (or Indonesian) speech using natural Gemini AI Studio TTS (/api/tts).
- * Slow mode reuses the same cached normal clip with pitch-preserving playbackRate to halve API usage.
+ * Free browser-native fallback via Web Speech API (zh-CN / id-ID).
+ * Zero server cost and zero Gemini API quota usage.
+ */
+export function playBrowserSpeech(
+  text: string,
+  options: Pick<SpeakOptions, 'lang' | 'rate' | 'onStart' | 'onEnd' | 'onError'> = {},
+  tokenOverride?: number
+): Promise<boolean> {
+  const cleanText = text.trim();
+  const myToken = tokenOverride ?? playbackToken;
+
+  if (
+    !cleanText ||
+    typeof window === 'undefined' ||
+    !('speechSynthesis' in window) ||
+    typeof SpeechSynthesisUtterance === 'undefined'
+  ) {
+    if (myToken === playbackToken) {
+      options.onEnd?.();
+    }
+    return Promise.resolve(false);
+  }
+
+  const targetLang = normalizeBrowserSpeechLang(options.lang);
+  const clampedRate = Math.max(0.65, Math.min(1.6, options.rate ?? 1.0));
+
+  return new Promise<boolean>((resolve) => {
+    let settled = false;
+    const finish = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      if (myToken === playbackToken) {
+        options.onEnd?.();
+      }
+      resolve(ok);
+    };
+
+    try {
+      const utterance = new SpeechSynthesisUtterance(cleanText);
+      utterance.lang = targetLang;
+      utterance.rate = clampedRate;
+
+      const matchedVoice = pickBestBrowserVoice(targetLang);
+      if (matchedVoice) {
+        utterance.voice = matchedVoice;
+      }
+
+      utterance.onstart = () => {
+        if (myToken !== playbackToken) {
+          window.speechSynthesis.cancel();
+          finish(false);
+          return;
+        }
+        options.onStart?.();
+      };
+      utterance.onend = () => finish(true);
+      utterance.onerror = () => {
+        if (myToken === playbackToken) {
+          options.onError?.('Suara browser tidak tersedia di perangkat ini.');
+        }
+        finish(false);
+      };
+
+      window.speechSynthesis.speak(utterance);
+    } catch {
+      finish(false);
+    }
+  });
+}
+
+async function tryPlayStaticAudioUrl(
+  audioUrl: string,
+  rate: number,
+  myToken: number,
+  options: SpeakOptions
+): Promise<boolean> {
+  if (typeof Audio === 'undefined') return false;
+
+  const trimmed = audioUrl.trim();
+  if (!trimmed) return false;
+
+  const audio = new Audio(trimmed) as HTMLAudioElement & {
+    preservesPitch?: boolean;
+    webkitPreservesPitch?: boolean;
+  };
+  audio.preservesPitch = true;
+  audio.webkitPreservesPitch = true;
+  audio.playbackRate = Math.max(0.65, Math.min(1.6, rate));
+  currentAudioElement = audio;
+
+  return new Promise<boolean>((resolve) => {
+    let settled = false;
+    const cleanup = (ok: boolean) => {
+      if (settled) return;
+      settled = true;
+      if (currentAudioElement === audio) {
+        currentAudioElement = null;
+      }
+      if (ok && myToken === playbackToken) {
+        options.onEnd?.();
+      }
+      resolve(ok);
+    };
+
+    audio.onended = () => cleanup(true);
+    audio.onerror = () => cleanup(false);
+    audio.onpause = () => {
+      if (myToken !== playbackToken) {
+        cleanup(true);
+      }
+    };
+
+    audio
+      .play()
+      .then(() => {
+        if (myToken !== playbackToken) {
+          audio.pause();
+          cleanup(true);
+          return;
+        }
+        options.onStart?.();
+      })
+      .catch(() => {
+        cleanup(false);
+      });
+  });
+}
+
+/**
+ * Play Mandarin or Indonesian speech with ZERO paid /api/tts usage:
+ * 1. Prioritize static recording from `audioUrl` when provided and playable.
+ * 2. Seamlessly fall back to free browser Web Speech API (zh-CN / id-ID).
  */
 export async function playMandarinAudio(
   text: string,
-  _legacyAudioUrl?: string,
+  audioUrl?: string,
   options: SpeakOptions = {}
 ): Promise<void> {
   stopAllAudio();
@@ -206,93 +206,45 @@ export async function playMandarinAudio(
   const {
     rate = 1.0,
     lang = 'zh-CN',
-    voice = 'Puck',
-    stylePreset,
     onLoading,
     onStart,
     onEnd,
     onError,
   } = options;
 
-  const normalizedLang = normalizeTtsLanguage(lang);
-  const isSlowMandarin = normalizedLang === 'cmn-CN' && rate < 0.8;
-  // Reuse mandarin_tutor WAV for slow playback so Pelan never doubles Gemini RPM usage
-  const resolvedStyle: TtsStylePreset =
-    stylePreset && stylePreset !== 'mandarin_slow'
-      ? stylePreset
-      : normalizedLang === 'id-ID'
-        ? 'indonesian_podcast'
-        : 'mandarin_tutor';
+  const normalizedLang = normalizeBrowserSpeechLang(lang);
+  const resolvedRate =
+    normalizedLang === 'zh-CN' && rate < 0.8
+      ? Math.max(0.68, rate)
+      : Math.max(0.65, Math.min(1.6, rate));
 
-  try {
-    onLoading?.();
-    const blobUrl = await fetchTtsAudioUrl({
-      text,
-      lang,
-      voice,
-      stylePreset: resolvedStyle,
-    });
+  onLoading?.();
 
-    // Abort if user started another sound or left the screen while audio was synthesizing
-    if (myToken !== playbackToken) {
-      onEnd?.();
-      return;
-    }
-
-    if (typeof Audio === 'undefined') {
-      onEnd?.();
-      return;
-    }
-
-    const audio = new Audio(blobUrl) as HTMLAudioElement & {
-      preservesPitch?: boolean;
-      webkitPreservesPitch?: boolean;
-    };
-    audio.preservesPitch = true;
-    audio.webkitPreservesPitch = true;
-    audio.playbackRate = isSlowMandarin ? 0.74 : Math.max(0.65, Math.min(1.6, rate));
-    currentAudioElement = audio;
-
-    await new Promise<void>((resolve) => {
-      let settled = false;
-      const finish = () => {
-        if (settled) return;
-        settled = true;
-        if (currentAudioElement === audio) {
-          currentAudioElement = null;
-        }
+  if (audioUrl && audioUrl.trim().length > 0) {
+    const playedStatic = await tryPlayStaticAudioUrl(
+      audioUrl,
+      resolvedRate,
+      myToken,
+      options
+    );
+    if (playedStatic || myToken !== playbackToken) {
+      if (myToken !== playbackToken) {
         onEnd?.();
-        resolve();
-      };
-
-      audio.onended = finish;
-      audio.onerror = finish;
-      audio.onpause = () => {
-        if (myToken !== playbackToken) {
-          finish();
-        }
-      };
-
-      audio
-        .play()
-        .then(() => {
-          if (myToken !== playbackToken) {
-            audio.pause();
-            finish();
-            return;
-          }
-          onStart?.();
-        })
-        .catch(() => {
-          finish();
-        });
-    });
-  } catch (err) {
-    const message =
-      err instanceof Error ? err.message : 'Gagal memutar suara AI Studio.';
-    if (myToken === playbackToken) {
-      onError?.(message);
-      onEnd?.();
+      }
+      return;
     }
   }
+
+  // Fallback to free browser Web Speech API (zh-CN / id-ID)
+  await playBrowserSpeech(
+    text,
+    {
+      lang: normalizedLang,
+      rate: resolvedRate,
+      onStart,
+      onEnd,
+      onError,
+    },
+    myToken
+  );
 }

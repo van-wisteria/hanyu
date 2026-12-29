@@ -4,16 +4,19 @@ import {
   CheckCircle2,
   Film,
   Flag,
+  MessageCircle,
   Pause,
   Play,
   RotateCcw,
   SkipBack,
   SkipForward,
   Sparkles,
+  Target,
   Volume2,
   X,
   XCircle,
 } from 'lucide-react';
+import { useLearningContext } from '../../context/LearningContext';
 import {
   DialogueSubtitleLine,
   PandaMood,
@@ -21,6 +24,7 @@ import {
   VideoCheckpoint,
   VideoImmersionData,
 } from '../../types/app';
+import { VideoImmersionDataV2 } from '../../types/curriculum';
 import {
   playMandarinAudio,
   stopAllAudio,
@@ -39,7 +43,7 @@ import { PandaMascot } from '../mascot/PandaMascot';
 import { TactileButton } from '../ui/TactileButton';
 
 interface VideoImmersionPlayerProps {
-  data: VideoImmersionData;
+  data: VideoImmersionData | VideoImmersionDataV2;
   unitCode: string;
   onCompleteStage: () => void;
 }
@@ -49,6 +53,8 @@ export const VideoImmersionPlayer: React.FC<VideoImmersionPlayerProps> = ({
   unitCode,
   onCompleteStage,
 }) => {
+  const { openLaoshiChat } = useLearningContext();
+  const roleplayScenario = 'roleplayScenario' in data ? data.roleplayScenario : undefined;
   const duration = useMemo(
     () => getEffectiveImmersionDuration(data.durationSeconds, data.dialogue),
     [data.durationSeconds, data.dialogue]
@@ -321,7 +327,7 @@ export const VideoImmersionPlayer: React.FC<VideoImmersionPlayerProps> = ({
           <div>
             <p className="text-xs font-bold text-bamboo-600 flex items-center gap-1.5">
               <Film className="w-3.5 h-3.5" />
-              <span>Tahap 5 · Video Immersion (Boss Level)</span>
+              <span>Sesi 5 · Immersion &amp; Roleplay</span>
             </p>
             <h1 className="text-lg font-extrabold text-ink-900 mt-0.5 leading-snug">
               {data.title}
@@ -332,6 +338,9 @@ export const VideoImmersionPlayer: React.FC<VideoImmersionPlayerProps> = ({
           </span>
         </div>
 
+        {/* Responsive 2-column desktop stage: Left = Video/Stage + Subtitles, Right = Transcript + Roleplay */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] gap-4 items-start">
+        <div className="space-y-4">
         {/* Main Video OR Interactive Visual Novel Stage */}
         <section
           aria-label="Panggung percakapan Video Immersion"
@@ -853,7 +862,9 @@ export const VideoImmersionPlayer: React.FC<VideoImmersionPlayerProps> = ({
             </motion.div>
           )}
         </AnimatePresence>
+        </div>
 
+        <div className="space-y-4">
         {/* Clickable Synchronized Transcript */}
         <section
           aria-label="Transkrip dialog tersinkronisasi"
@@ -974,6 +985,106 @@ export const VideoImmersionPlayer: React.FC<VideoImmersionPlayerProps> = ({
             })}
           </div>
         </section>
+
+        {/* UnitDataV2 Roleplay Mission & Can-Do Criteria */}
+        {roleplayScenario && (
+          <section
+            aria-label="Misi Roleplay dan Kriteria Can-Do"
+            className="rounded-3xl bg-honey-50/80 border-2 border-honey-300 p-4 space-y-3"
+          >
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0">
+                <p className="text-[11px] font-extrabold text-honey-700 flex items-center gap-1.5">
+                  <Target className="w-3.5 h-3.5 shrink-0" />
+                  Misi Roleplay Can-Do · {roleplayScenario.targetTurns} Giliran
+                </p>
+                <h2 className="text-sm font-extrabold text-ink-900 mt-0.5 leading-snug">
+                  {roleplayScenario.title}
+                </h2>
+              </div>
+              <span className="text-[10px] font-extrabold text-bamboo-700 bg-white border border-bamboo-200 px-2 py-0.5 rounded-lg shrink-0 capitalize">
+                {roleplayScenario.register === 'spoken' ? 'Santai' : roleplayScenario.register === 'formal' ? 'Formal' : 'Netral'}
+              </span>
+            </div>
+
+            <p className="text-xs text-ink-700 leading-relaxed">
+              {roleplayScenario.communicativeGoal}
+            </p>
+
+            {/* Starter Prompt with Audio */}
+            <div className="rounded-2xl bg-white border border-honey-200 p-3 flex items-center justify-between gap-3">
+              <div className="min-w-0">
+                <p className="text-[10px] font-bold text-ink-500">
+                  Pembuka dari {roleplayScenario.laoshiRole}:
+                </p>
+                <p className="font-hanzi text-base font-bold text-ink-900 mt-0.5">
+                  {roleplayScenario.starterPrompt.hanzi}
+                </p>
+                <p className="text-[11px] font-semibold text-bamboo-700">
+                  {roleplayScenario.starterPrompt.pinyin}
+                </p>
+                <p className="text-[11px] text-ink-600">
+                  “{roleplayScenario.starterPrompt.meaningId}”
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() =>
+                  void playMandarinAudio(roleplayScenario.starterPrompt.hanzi, undefined, {
+                    rate: 0.94,
+                  })
+                }
+                aria-label="Putar kalimat pembuka roleplay"
+                className="w-10 h-10 rounded-xl bg-honey-100 border border-honey-300 flex items-center justify-center text-honey-700 shrink-0 cursor-pointer"
+              >
+                <Volume2 className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Suggested Openers */}
+            {roleplayScenario.suggestedOpeners.length > 0 && (
+              <div className="space-y-1.5">
+                <p className="text-[11px] font-bold text-ink-700">Contoh Kalimat Pembuka:</p>
+                <div className="flex flex-wrap gap-1.5">
+                  {roleplayScenario.suggestedOpeners.map((opener) => (
+                    <button
+                      key={opener}
+                      type="button"
+                      onClick={() => void playMandarinAudio(opener, undefined, { rate: 0.9 })}
+                      className="rounded-xl bg-white border border-cream-300 hover:border-bamboo-400 px-2.5 py-1.5 font-hanzi text-xs font-bold text-ink-900 cursor-pointer"
+                    >
+                      {opener}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Can-Do Pass Criteria */}
+            <div className="space-y-1 pt-1 border-t border-honey-200">
+              <p className="text-[11px] font-extrabold text-ink-800">Kriteria Lulus Can-Do:</p>
+              <ul className="space-y-1">
+                {roleplayScenario.canDoPassCriteria.map((criterion) => (
+                  <li key={criterion} className="flex items-start gap-1.5 text-[11px] text-ink-700 leading-relaxed">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-bamboo-600 shrink-0 mt-0.5" />
+                    <span>{criterion}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onClick={openLaoshiChat}
+              className="w-full min-h-[42px] rounded-2xl bg-white border-2 border-bamboo-400 hover:bg-bamboo-50 px-3.5 py-2 flex items-center justify-center gap-2 text-xs font-extrabold text-bamboo-700 transition-colors cursor-pointer"
+            >
+              <MessageCircle className="w-4 h-4" />
+              <span>Latihan Roleplay Langsung Bersama Bao Laoshi</span>
+            </button>
+          </section>
+        )}
+        </div>
+        </div>
       </div>
 
       {/* Stage 5 Completion Action */}

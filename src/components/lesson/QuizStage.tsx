@@ -2,8 +2,11 @@ import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   CheckCircle2,
+  Ear,
   Heart,
   MessageCircle,
+  Mic,
+  Puzzle,
   RotateCcw,
   Turtle,
   Volume2,
@@ -19,10 +22,20 @@ import {
   QuizExercise,
   SentenceBuilderExercise,
 } from '../../types/app';
+import {
+  ConversationalTurnExercise,
+  MinimalPairToneExercise,
+  QuizExerciseV2,
+  RadicalMatchExercise,
+  ShadowingDrillExercise,
+} from '../../types/curriculum';
 import { playMandarinAudio, stopAllAudio } from '../../utils/audioPlayer';
 import {
   checkAudioChoice,
+  checkConversationalTurn,
   checkErrorSpotting,
+  checkMinimalPairTone,
+  checkRadicalMatch,
   checkSentenceOrder,
 } from '../../utils/lessonHelpers';
 import {
@@ -34,7 +47,7 @@ import { MandarinText } from '../ui/MandarinText';
 import { TactileButton } from '../ui/TactileButton';
 
 interface QuizStageProps {
-  exercises: QuizExercise[];
+  exercises: (QuizExercise | QuizExerciseV2)[];
   hearts: number;
   onAnswerEvaluated: (outcome: QuizAttemptOutcome) => void;
   onRefillHearts: () => void;
@@ -68,6 +81,8 @@ export const QuizStage: React.FC<QuizStageProps> = ({
   const [selectedSegmentIdx, setSelectedSegmentIdx] = useState<number | null>(null);
   const [selectedFixOption, setSelectedFixOption] = useState<number | null>(null);
   const [strokeResult, setStrokeResult] = useState<StrokePracticeResult | null>(null);
+  const [shadowingListenedCount, setShadowingListenedCount] = useState(0);
+  const [shadowingSelfChecked, setShadowingSelfChecked] = useState<'ready' | null>(null);
   const [isSpeaking, setIsSpeaking] = useState(false);
 
   const exercise = exercises[questionIndex];
@@ -79,8 +94,16 @@ export const QuizStage: React.FC<QuizStageProps> = ({
     setSelectedSegmentIdx(null);
     setSelectedFixOption(null);
     setStrokeResult(null);
+    setShadowingListenedCount(0);
+    setShadowingSelfChecked(null);
     setFeedback(null);
-    setMascotMood(exercise?.type === 'hanzi_stroke_practice' ? 'artist' : 'thinking');
+    setMascotMood(
+      exercise?.type === 'hanzi_stroke_practice' || exercise?.type === 'radical_match'
+        ? 'artist'
+        : exercise?.type === 'shadowing_drill' || exercise?.type === 'conversational_turn'
+          ? 'teacher'
+          : 'thinking'
+    );
     stopAllAudio();
   }, [questionIndex, onQuestionIndexChange, exercise?.type]);
 
@@ -99,11 +122,26 @@ export const QuizStage: React.FC<QuizStageProps> = ({
         ? 'Rakit Kalimat'
         : exercise.type === 'hanzi_stroke_practice'
           ? 'Tulis Hanzi'
-          : 'Temukan Kesalahan';
+          : exercise.type === 'minimal_pair_tone'
+            ? 'Pasangan Minimal'
+            : exercise.type === 'shadowing_drill'
+              ? 'Shadowing'
+              : exercise.type === 'conversational_turn'
+                ? 'Balas Dialog'
+                : exercise.type === 'radical_match'
+                  ? 'Cocokkan Radikal'
+                  : 'Temukan Kesalahan';
+
+  const skillDomain = 'skillDomain' in exercise ? exercise.skillDomain : undefined;
+  const isSpiralReview = 'isSpiralReview' in exercise ? Boolean(exercise.isSpiralReview) : false;
 
   const canCheck =
     !feedback &&
     ((exercise.type === 'audio_choice' && selectedAudioOption !== null) ||
+      (exercise.type === 'minimal_pair_tone' && selectedAudioOption !== null) ||
+      (exercise.type === 'conversational_turn' && selectedAudioOption !== null) ||
+      (exercise.type === 'radical_match' && selectedAudioOption !== null) ||
+      (exercise.type === 'shadowing_drill' && shadowingSelfChecked === 'ready') ||
       (exercise.type === 'sentence_builder' && selectedTileIds.length > 0) ||
       (exercise.type === 'error_spotting' &&
         selectedSegmentIdx !== null &&
@@ -139,6 +177,28 @@ export const QuizStage: React.FC<QuizStageProps> = ({
       correctAnswer = right
         ? `${right.label}${right.sublabel ? ` (${right.sublabel})` : ''}`
         : '';
+    } else if (exercise.type === 'minimal_pair_tone') {
+      isCorrect = checkMinimalPairTone(selectedAudioOption!, exercise.correctIndex);
+      const picked = exercise.pairOptions[selectedAudioOption!];
+      const right = exercise.pairOptions[exercise.correctIndex];
+      userAnswer = picked ? `${picked.hanzi} (${picked.pinyin})` : '';
+      correctAnswer = `${right.hanzi} (${right.pinyin} — ${right.meaningId})`;
+    } else if (exercise.type === 'conversational_turn') {
+      isCorrect = checkConversationalTurn(selectedAudioOption!, exercise.correctIndex);
+      const picked = exercise.responseOptions[selectedAudioOption!];
+      const right = exercise.responseOptions[exercise.correctIndex];
+      userAnswer = picked ? `${picked.hanzi} (${picked.pinyin})` : '';
+      correctAnswer = `${right.hanzi} (${right.pinyin})`;
+    } else if (exercise.type === 'radical_match') {
+      isCorrect = checkRadicalMatch(selectedAudioOption!, exercise.correctIndex);
+      const picked = exercise.options[selectedAudioOption!];
+      const right = exercise.options[exercise.correctIndex];
+      userAnswer = picked ? `${picked.radical} (${picked.label})` : '';
+      correctAnswer = `${right.radical} (${right.label})`;
+    } else if (exercise.type === 'shadowing_drill') {
+      isCorrect = true;
+      userAnswer = `Latihan tiru suara selesai (${shadowingListenedCount}x putar)`;
+      correctAnswer = `${exercise.targetHanzi} (${exercise.targetPinyin})`;
     } else if (exercise.type === 'sentence_builder') {
       const selectedTokens = selectedTileIds
         .map((id) => exercise.wordBank.find((w) => w.id === id)?.hanzi || '')
@@ -166,6 +226,7 @@ export const QuizStage: React.FC<QuizStageProps> = ({
     const outcome: QuizAttemptOutcome = {
       exerciseId: exercise.id,
       exerciseType: exercise.type,
+      skillDomain,
       isCorrect,
       vocabId: exercise.vocabId,
       xpEarned,
@@ -197,6 +258,7 @@ export const QuizStage: React.FC<QuizStageProps> = ({
     const outcome: QuizAttemptOutcome = {
       exerciseId: exercise.id,
       exerciseType: exercise.type,
+      skillDomain,
       isCorrect: true,
       vocabId: exercise.vocabId,
       xpEarned,
@@ -254,11 +316,18 @@ export const QuizStage: React.FC<QuizStageProps> = ({
     <div className="flex-1 flex flex-col justify-between gap-4 pb-6">
       <div className="space-y-4">
         {/* Stage & Question Meta */}
-        <div className="flex items-baseline justify-between px-1">
-          <p className="text-xs font-bold text-bamboo-600">
-            {stageBadge} · {typeLabel}
-          </p>
-          <span className="text-xs font-bold text-ink-500 tabular-nums">
+        <div className="flex items-center justify-between gap-2 px-1">
+          <div className="flex items-center gap-1.5 min-w-0 flex-wrap">
+            <p className="text-xs font-bold text-bamboo-600">
+              {stageBadge} · {typeLabel}
+            </p>
+            {isSpiralReview && (
+              <span className="text-[10px] font-extrabold text-honey-700 bg-honey-100 border border-honey-300 px-1.5 py-0.5 rounded-md">
+                Spiral Review
+              </span>
+            )}
+          </div>
+          <span className="text-xs font-bold text-ink-500 tabular-nums shrink-0">
             Soal {questionIndex + 1} / {exercises.length}
           </span>
         </div>
@@ -346,6 +415,61 @@ export const QuizStage: React.FC<QuizStageProps> = ({
                 onPlayAudio={() => handlePlayPromptAudio(exercise.character, undefined, false)}
                 onMoodChange={setMascotMood}
                 onPracticeComplete={handleStrokePracticeFinished}
+              />
+            )}
+
+            {exercise.type === 'minimal_pair_tone' && (
+              <MinimalPairToneBody
+                exercise={exercise}
+                selectedOption={selectedAudioOption}
+                isLocked={Boolean(feedback)}
+                isSpeaking={isSpeaking}
+                onSelect={setSelectedAudioOption}
+                onPlay={(slow) =>
+                  handlePlayPromptAudio(exercise.spokenText, exercise.audioUrl, slow)
+                }
+              />
+            )}
+
+            {exercise.type === 'shadowing_drill' && (
+              <ShadowingDrillBody
+                exercise={exercise}
+                listenedCount={shadowingListenedCount}
+                isReady={shadowingSelfChecked === 'ready'}
+                isLocked={Boolean(feedback)}
+                isSpeaking={isSpeaking}
+                onPlay={(slow) => {
+                  setShadowingListenedCount((c) => c + 1);
+                  handlePlayPromptAudio(exercise.targetHanzi, exercise.audioUrl, slow);
+                }}
+                onMarkReady={() => setShadowingSelfChecked('ready')}
+              />
+            )}
+
+            {exercise.type === 'conversational_turn' && (
+              <ConversationalTurnBody
+                exercise={exercise}
+                selectedOption={selectedAudioOption}
+                isLocked={Boolean(feedback)}
+                isSpeaking={isSpeaking}
+                onSelect={setSelectedAudioOption}
+                onPlayInterlocutor={() =>
+                  handlePlayPromptAudio(
+                    exercise.interlocutorLine.hanzi,
+                    exercise.interlocutorLine.audioUrl,
+                    false
+                  )
+                }
+              />
+            )}
+
+            {exercise.type === 'radical_match' && (
+              <RadicalMatchBody
+                exercise={exercise}
+                selectedOption={selectedAudioOption}
+                isLocked={Boolean(feedback)}
+                onSelect={setSelectedAudioOption}
+                onPlayChar={() => handlePlayPromptAudio(exercise.targetChar, undefined, false)}
               />
             )}
           </motion.div>
@@ -783,3 +907,332 @@ const HanziStrokePracticeBody: React.FC<{
     </div>
   </div>
 );
+
+/* ---------- Sub-component 5: Minimal Pair Tone / Aspiration ---------- */
+const MinimalPairToneBody: React.FC<{
+  exercise: MinimalPairToneExercise;
+  selectedOption: number | null;
+  isLocked: boolean;
+  isSpeaking: boolean;
+  onSelect: (index: number) => void;
+  onPlay: (slow: boolean) => void;
+}> = ({ exercise, selectedOption, isLocked, isSpeaking, onSelect, onPlay }) => (
+  <div className="space-y-3.5">
+    <div className="rounded-3xl bg-white border-2 border-cream-300 p-4 space-y-3 text-center">
+      <p className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-bamboo-700 bg-bamboo-50 border border-bamboo-200 px-2.5 py-1 rounded-xl">
+        <Ear className="w-3.5 h-3.5" />
+        {exercise.contrastLabel}
+      </p>
+      <div className="flex items-center justify-center gap-3">
+        <TactileButton
+          variant="bamboo"
+          size="lg"
+          onClick={() => onPlay(false)}
+          aria-label="Putar audio pasangan minimal"
+        >
+          <Volume2 className={`w-5 h-5 ${isSpeaking ? 'animate-pulse' : ''}`} />
+          <span>{isSpeaking ? 'Memutar...' : 'Dengar'}</span>
+        </TactileButton>
+        <TactileButton
+          variant="cream"
+          size="lg"
+          onClick={() => onPlay(true)}
+          aria-label="Putar audio pasangan minimal lebih pelan"
+        >
+          <Turtle className="w-5 h-5 text-bamboo-600" />
+          <span>Pelan</span>
+        </TactileButton>
+      </div>
+    </div>
+
+    <div className="grid grid-cols-2 gap-2.5" role="radiogroup" aria-label="Pilihan pasangan minimal">
+      {exercise.pairOptions.map((opt, idx) => {
+        const isSelected = selectedOption === idx;
+        const isCorrectReveal = isLocked && idx === exercise.correctIndex;
+        const isWrongPicked = isLocked && isSelected && idx !== exercise.correctIndex;
+
+        let cardClass = 'bg-white border-cream-300 text-ink-900 hover:bg-cream-50';
+        if (isCorrectReveal) {
+          cardClass = 'bg-bamboo-50 border-bamboo-500 text-bamboo-700';
+        } else if (isWrongPicked) {
+          cardClass = 'bg-coral-50 border-coral-500 text-coral-700';
+        } else if (isSelected) {
+          cardClass = 'bg-bamboo-50/70 border-bamboo-500 text-ink-900';
+        }
+
+        return (
+          <button
+            key={idx}
+            type="button"
+            disabled={isLocked}
+            onClick={() => onSelect(idx)}
+            aria-pressed={isSelected}
+            className={`rounded-3xl border-2 border-b-4 active:border-b-2 active:translate-y-[2px] p-4 flex flex-col items-center justify-center text-center gap-1 transition-all cursor-pointer disabled:cursor-default focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bamboo-500 ${cardClass}`}
+          >
+            <span className="font-hanzi text-3xl font-bold leading-tight">{opt.hanzi}</span>
+            <span className="text-sm font-extrabold text-bamboo-700">{opt.pinyin}</span>
+            <span className="text-[11px] font-semibold text-ink-500 leading-snug mt-0.5">
+              {opt.meaningId}
+            </span>
+          </button>
+        );
+      })}
+    </div>
+  </div>
+);
+
+/* ---------- Sub-component 6: Shadowing Drill ---------- */
+const ShadowingDrillBody: React.FC<{
+  exercise: ShadowingDrillExercise;
+  listenedCount: number;
+  isReady: boolean;
+  isLocked: boolean;
+  isSpeaking: boolean;
+  onPlay: (slow: boolean) => void;
+  onMarkReady: () => void;
+}> = ({
+  exercise,
+  listenedCount,
+  isReady,
+  isLocked,
+  isSpeaking,
+  onPlay,
+  onMarkReady,
+}) => (
+  <div className="space-y-3.5">
+    <div className="rounded-3xl bg-white border-2 border-cream-300 p-5 text-center space-y-3">
+      <div className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-bamboo-700 bg-bamboo-50 border border-bamboo-200 px-2.5 py-1 rounded-xl">
+        <Mic className="w-3.5 h-3.5" />
+        Dengarkan &amp; Tirukan Keras-Keras
+      </div>
+
+      <p className="font-hanzi text-3xl font-bold text-ink-900 leading-tight pt-1">
+        {exercise.targetHanzi}
+      </p>
+      <p className="text-sm font-extrabold text-bamboo-700">{exercise.targetPinyin}</p>
+      <p className="text-xs font-semibold text-ink-500">“{exercise.meaningId}”</p>
+
+      {/* Stress / Tone Tokens */}
+      <div className="flex items-center justify-center flex-wrap gap-1.5 pt-1">
+        {exercise.stressTokens.map((tok, i) => (
+          <span
+            key={`${tok}-${i}`}
+            className="text-xs font-extrabold text-honey-700 bg-honey-50 border border-honey-300 px-2.5 py-1 rounded-xl"
+          >
+            {tok}
+          </span>
+        ))}
+      </div>
+
+      <div className="flex items-center justify-center gap-2.5 pt-1">
+        <TactileButton
+          variant="bamboo"
+          size="md"
+          onClick={() => onPlay(false)}
+          aria-label="Putar audio shadowing kecepatan normal"
+        >
+          <Volume2 className={`w-4 h-4 ${isSpeaking ? 'animate-pulse' : ''}`} />
+          <span>Normal 1.0x</span>
+        </TactileButton>
+        <TactileButton
+          variant="cream"
+          size="md"
+          onClick={() => onPlay(true)}
+          aria-label="Putar audio shadowing kecepatan pelan"
+        >
+          <Turtle className="w-4 h-4 text-bamboo-600" />
+          <span>Pelan 0.75x</span>
+        </TactileButton>
+      </div>
+    </div>
+
+    <div className="rounded-2xl bg-honey-50 border border-honey-200 p-3.5 space-y-1.5 text-xs">
+      <p className="font-extrabold text-honey-700">Fokus Intonasi &amp; Napas</p>
+      <p className="text-ink-700 leading-relaxed">{exercise.prosodyFocus}</p>
+      <p className="text-[11px] font-semibold text-ink-500">
+        Langkah: 1) Putar audio · 2) Tirukan lantang · 3) Putar ulang bandingkan nadamu ({listenedCount}x diputar)
+      </p>
+    </div>
+
+    {!isLocked && (
+      <button
+        type="button"
+        onClick={onMarkReady}
+        className={`w-full min-h-[48px] rounded-2xl border-2 border-b-4 active:border-b-2 active:translate-y-[2px] px-4 py-2.5 text-xs font-extrabold flex items-center justify-center gap-2 transition-all cursor-pointer ${
+          isReady
+            ? 'bg-bamboo-50 border-bamboo-500 text-bamboo-700'
+            : 'bg-white border-cream-300 text-ink-700 hover:bg-cream-50'
+        }`}
+      >
+        <CheckCircle2 className={`w-4 h-4 ${isReady ? 'text-bamboo-600' : 'text-ink-400'}`} />
+        <span>
+          {isReady
+            ? 'Sudah kutirukan dengan lantang!'
+            : 'Tandai: Saya sudah menirukan & membandingkan'}
+        </span>
+      </button>
+    )}
+  </div>
+);
+
+/* ---------- Sub-component 7: Conversational Turn ---------- */
+const ConversationalTurnBody: React.FC<{
+  exercise: ConversationalTurnExercise;
+  selectedOption: number | null;
+  isLocked: boolean;
+  isSpeaking: boolean;
+  onSelect: (index: number) => void;
+  onPlayInterlocutor: () => void;
+}> = ({ exercise, selectedOption, isLocked, isSpeaking, onSelect, onPlayInterlocutor }) => (
+  <div className="space-y-3.5">
+    {/* Scenario Context + Interlocutor Bubble */}
+    <div className="rounded-3xl bg-white border-2 border-cream-300 p-4 space-y-2.5">
+      <div className="flex items-center justify-between gap-2 text-[11px]">
+        <span className="font-bold text-ink-500 truncate">{exercise.scenarioContext}</span>
+        <span className="shrink-0 font-extrabold text-bamboo-700 bg-bamboo-50 border border-bamboo-200 px-2 py-0.5 rounded-lg capitalize">
+          {exercise.register === 'spoken' ? 'Santai' : exercise.register === 'formal' ? 'Formal' : 'Netral'}
+        </span>
+      </div>
+
+      <div className="rounded-2xl bg-honey-50 border border-honey-200 p-3 flex items-center justify-between gap-3">
+        <div className="min-w-0">
+          <p className="text-[11px] font-extrabold text-honey-700">
+            {exercise.interlocutorName} berkata:
+          </p>
+          <p className="font-hanzi text-lg font-bold text-ink-900 mt-0.5">
+            {exercise.interlocutorLine.hanzi}
+          </p>
+          <p className="text-xs font-semibold text-bamboo-700">
+            {exercise.interlocutorLine.pinyin}
+          </p>
+          <p className="text-xs text-ink-600 mt-0.5">
+            “{exercise.interlocutorLine.meaningId}”
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onPlayInterlocutor}
+          aria-label={`Dengarkan ucapan ${exercise.interlocutorName}`}
+          className="w-11 h-11 rounded-2xl bg-white border-2 border-honey-300 flex items-center justify-center text-honey-700 shrink-0 cursor-pointer hover:bg-honey-100"
+        >
+          <Volume2 className={`w-5 h-5 ${isSpeaking ? 'animate-pulse' : ''}`} />
+        </button>
+      </div>
+    </div>
+
+    {/* Response Choices */}
+    <div className="space-y-2.5" role="radiogroup" aria-label="Pilihan balasan percakapan">
+      {exercise.responseOptions.map((opt, idx) => {
+        const isSelected = selectedOption === idx;
+        const isCorrectReveal = isLocked && idx === exercise.correctIndex;
+        const isWrongPicked = isLocked && isSelected && idx !== exercise.correctIndex;
+
+        let cardClass = 'bg-white border-cream-300 text-ink-900 hover:bg-cream-50';
+        if (isCorrectReveal) {
+          cardClass = 'bg-bamboo-50 border-bamboo-500 text-bamboo-700';
+        } else if (isWrongPicked) {
+          cardClass = 'bg-coral-50 border-coral-500 text-coral-700';
+        } else if (isSelected) {
+          cardClass = 'bg-bamboo-50/70 border-bamboo-500 text-ink-900';
+        }
+
+        return (
+          <button
+            key={idx}
+            type="button"
+            disabled={isLocked}
+            onClick={() => onSelect(idx)}
+            aria-pressed={isSelected}
+            className={`w-full rounded-2xl border-2 border-b-4 active:border-b-2 active:translate-y-[2px] px-4 py-3 text-left transition-all cursor-pointer disabled:cursor-default ${cardClass}`}
+          >
+            <div className="flex items-start gap-2.5">
+              <span
+                className={`w-7 h-7 rounded-xl border font-display text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${
+                  isSelected || isCorrectReveal
+                    ? 'bg-bamboo-500 border-bamboo-600 text-white'
+                    : 'bg-cream-100 border-cream-300 text-ink-600'
+                }`}
+              >
+                {OPTION_LETTERS[idx]}
+              </span>
+              <div className="min-w-0 flex-1">
+                <p className="font-hanzi text-base font-bold leading-snug">{opt.hanzi}</p>
+                <p className="text-xs font-semibold text-bamboo-700">{opt.pinyin}</p>
+                <p className="text-xs text-ink-600 mt-0.5">“{opt.meaningId}”</p>
+                {isLocked && (isSelected || isCorrectReveal) && (
+                  <p className="text-[11px] font-semibold text-ink-700 mt-1 pt-1 border-t border-cream-200">
+                    {opt.appropriatenessNote}
+                  </p>
+                )}
+              </div>
+            </div>
+          </button>
+        );
+      })}
+    </div>
+  </div>
+);
+
+/* ---------- Sub-component 8: Radical Match ---------- */
+const RadicalMatchBody: React.FC<{
+  exercise: RadicalMatchExercise;
+  selectedOption: number | null;
+  isLocked: boolean;
+  onSelect: (index: number) => void;
+  onPlayChar: () => void;
+}> = ({ exercise, selectedOption, isLocked, onSelect, onPlayChar }) => (
+  <div className="space-y-3.5">
+    <div className="rounded-3xl bg-white border-2 border-cream-300 p-5 flex items-center justify-between gap-4">
+      <div className="min-w-0">
+        <p className="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-bamboo-700 mb-1">
+          <Puzzle className="w-3.5 h-3.5" />
+          Identifikasi Radikal Makna
+        </p>
+        <p className="text-xs font-bold text-ink-500">
+          {exercise.pinyin} · “{exercise.meaningId}”
+        </p>
+      </div>
+      <button
+        type="button"
+        onClick={onPlayChar}
+        aria-label={`Dengarkan ${exercise.targetChar}`}
+        className="w-16 h-16 rounded-2xl bg-honey-50 border-2 border-honey-300 flex items-center justify-center font-hanzi text-4xl font-bold text-ink-900 shrink-0 cursor-pointer hover:bg-honey-100"
+      >
+        {exercise.targetChar}
+      </button>
+    </div>
+
+    <div className="grid grid-cols-2 gap-2.5" role="radiogroup" aria-label="Pilihan radikal Hanzi">
+      {exercise.options.map((opt, idx) => {
+        const isSelected = selectedOption === idx;
+        const isCorrectReveal = isLocked && idx === exercise.correctIndex;
+        const isWrongPicked = isLocked && isSelected && idx !== exercise.correctIndex;
+
+        let cardClass = 'bg-white border-cream-300 text-ink-900 hover:bg-cream-50';
+        if (isCorrectReveal) {
+          cardClass = 'bg-bamboo-50 border-bamboo-500 text-bamboo-700';
+        } else if (isWrongPicked) {
+          cardClass = 'bg-coral-50 border-coral-500 text-coral-700';
+        } else if (isSelected) {
+          cardClass = 'bg-bamboo-50/70 border-bamboo-500 text-ink-900';
+        }
+
+        return (
+          <button
+            key={idx}
+            type="button"
+            disabled={isLocked}
+            onClick={() => onSelect(idx)}
+            aria-pressed={isSelected}
+            className={`rounded-2xl border-2 border-b-4 active:border-b-2 active:translate-y-[2px] p-3.5 text-center flex flex-col items-center gap-1 transition-all cursor-pointer disabled:cursor-default ${cardClass}`}
+          >
+            <span className="font-hanzi text-3xl font-bold leading-none">{opt.radical}</span>
+            <span className="text-xs font-extrabold mt-0.5">{opt.label}</span>
+            <span className="text-[10px] font-medium text-ink-500 leading-snug">{opt.cue}</span>
+          </button>
+        );
+      })}
+    </div>
+  </div>
+);
+

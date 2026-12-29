@@ -6,7 +6,7 @@ import path from 'node:path';
 /**
  * Static verification suite for Hanyu Firestore Security Rules ("Dirty Dozen" invariants).
  * Ensures every security pillar and schema constraint from firebase-blueprint.json is present
- * and synchronized in firestore.rules.
+ * and synchronized in firestore.rules (including scalable unitProgress subcollection).
  */
 const rulesPath = path.resolve(process.cwd(), 'firestore.rules');
 const blueprintPath = path.resolve(process.cwd(), 'firebase-blueprint.json');
@@ -43,15 +43,26 @@ test('Dirty Dozen #7-12: Blueprint validation synchronicity, Master Gate, and Se
     assert.ok(rules.includes(`'${mode}'`), `Rule must whitelist pinyinMode '${mode}'`);
   }
 
-  // Max length synchronicity
+  // UnitProgress status enum synchronicity
+  const statusEnum: string[] = blueprint.entities.UnitProgress.properties.status.enum;
+  for (const status of statusEnum) {
+    assert.ok(rules.includes(`'${status}'`), `Rule must whitelist unitProgress status '${status}'`);
+  }
+
+  // Max length & bounds synchronicity
   assert.ok(rules.includes('<= 80'), 'displayName maxLength 80 enforced');
   assert.ok(rules.includes('<= 500'), 'mnemonic maxLength 500 enforced');
   assert.ok(rules.includes('<= 100'), 'completedNodes max array size 100 enforced');
+  assert.ok(rules.includes('sessions.size() <= 5'), 'unitProgress sessions bounded to 5');
   assert.ok(rules.includes('>= 1.3'), 'SM-2 easeFactor minimum 1.3 enforced');
+  assert.ok(rules.includes('bestAccuracy <= 100'), 'unitProgress bestAccuracy bounded to 100');
+  assert.ok(rules.includes('(!existing().canDoPassed || incoming().canDoPassed)'), 'canDoPassed is monotonic');
 
-  // Master Gate on srsItems subcollection
-  assert.match(rules, /exists\(\/databases\/\$\(database\)\/documents\/users\/\$\(userId\)\)/);
+  // Master Gate on srsItems and unitProgress subcollections
+  const masterGateMatches = rules.match(/exists\(\/databases\/\$\(database\)\/documents\/users\/\$\(userId\)\)/g) ?? [];
+  assert.ok(masterGateMatches.length >= 6, 'Master Gate must protect create/update/delete on both subcollections');
 
-  // Secure list query enforcer
-  assert.match(rules, /allow list:[\s\S]*resource\.data\.userId == request\.auth\.uid/);
+  // Secure list query enforcer on both subcollections
+  const secureListMatches = rules.match(/allow list:[\s\S]*?resource\.data\.userId == request\.auth\.uid/g) ?? [];
+  assert.ok(secureListMatches.length >= 2, 'Secure allow list must guard both srsItems and unitProgress');
 });

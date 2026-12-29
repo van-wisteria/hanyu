@@ -279,7 +279,7 @@ export const HanziTab: React.FC<HanziTabProps> = ({ mood, onChangeMood }) => {
                   animate={{ y: 0, opacity: 1 }}
                   exit={{ y: 40, opacity: 0 }}
                   transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-                  className="relative z-10 w-full max-w-[430px] max-h-[90dvh] bg-cream-50 rounded-t-3xl sm:rounded-3xl border-2 border-cream-300 shadow-2xl flex flex-col overflow-hidden"
+                  className="relative z-10 w-full max-w-lg max-h-[90dvh] bg-cream-50 rounded-t-3xl sm:rounded-3xl border-2 border-cream-300 shadow-2xl flex flex-col overflow-hidden"
                 >
                   {/* Modal Header */}
                   <div className="px-4 py-3.5 bg-white border-b border-cream-300 flex items-center justify-between gap-2.5 shrink-0">
